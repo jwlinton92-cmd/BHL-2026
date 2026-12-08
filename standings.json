@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-06T19:28:23+00:00",
+ "updated": "2026-12-08T00:43:07+00:00",
  "seasonId": 20262027,
  "seasonLabel": "2026-27",
- "gamesPlayedMax": 32,
+ "gamesPlayedMax": 33,
  "teams": [
   {
    "id": "wookie",
    "name": "Wookie",
-   "total": 549.35,
+   "total": 558.35,
    "breakdown": {
-    "forwards": 279.5,
-    "defense": 100.5,
+    "forwards": 289.0,
+    "defense": 100.0,
     "goalie": 128.1,
     "goon": 14.75,
     "rookie": 26.5
@@ -21,14 +21,14 @@
      "slot": "F",
      "nhlTeam": "SJS",
      "pos": "C",
-     "gp": 30,
-     "points": 52.0,
+     "gp": 31,
+     "points": 54.5,
      "counting": true,
      "missing": false,
      "line": {
       "G": 15,
-      "A": 24,
-      "+/-": -6,
+      "A": 26,
+      "+/-": -5,
       "GWG": 1,
       "PIM": 24,
       "SOG": 119
@@ -39,17 +39,17 @@
      "slot": "F",
      "nhlTeam": "EDM",
      "pos": "C",
-     "gp": 31,
-     "points": 96.0,
+     "gp": 32,
+     "points": 102.0,
      "counting": true,
      "missing": false,
      "line": {
-      "G": 27,
-      "A": 26,
-      "+/-": 24,
-      "GWG": 4,
+      "G": 28,
+      "A": 28,
+      "+/-": 26,
+      "GWG": 5,
       "PIM": 12,
-      "SOG": 114
+      "SOG": 117
      }
     },
     {
@@ -93,13 +93,13 @@
      "slot": "F",
      "nhlTeam": "OTT",
      "pos": "C",
-     "gp": 31,
-     "points": 58.5,
+     "gp": 32,
+     "points": 59.5,
      "counting": true,
      "missing": false,
      "line": {
       "G": 16,
-      "A": 20,
+      "A": 21,
       "+/-": 11,
       "GWG": 1,
       "PIM": 14,
@@ -111,17 +111,17 @@
      "slot": "F",
      "nhlTeam": "SJS",
      "pos": "C",
-     "gp": 32,
-     "points": 20.0,
+     "gp": 33,
+     "points": 22.0,
      "counting": false,
      "missing": false,
      "line": {
-      "G": 9,
+      "G": 10,
       "A": 12,
       "+/-": -20,
       "GWG": 0,
-      "PIM": 12,
-      "SOG": 71
+      "PIM": 14,
+      "SOG": 73
      }
     },
     {
@@ -129,17 +129,17 @@
      "slot": "D",
      "nhlTeam": "BUF",
      "pos": "D",
-     "gp": 26,
-     "points": 30.0,
+     "gp": 27,
+     "points": 29.5,
      "counting": true,
      "missing": false,
      "line": {
       "G": 7,
       "A": 14,
-      "+/-": 2,
+      "+/-": 1,
       "GWG": 1,
       "PIM": 16,
-      "SOG": 63
+      "SOG": 65
      }
     },
     {
@@ -239,7 +239,7 @@
      "slot": "GOON",
      "nhlTeam": "MTL",
      "pos": "D",
-     "gp": 29,
+     "gp": 30,
      "points": 14.75,
      "counting": true,
      "missing": false,
@@ -247,7 +247,7 @@
       "PIM": 59,
       "G": 1,
       "A": 4,
-      "+/-": 2
+      "+/-": 1
      }
     },
     {
@@ -274,13 +274,13 @@
   {
    "id": "miller",
    "name": "Miller",
-   "total": 479.7,
+   "total": 487.7,
    "breakdown": {
     "forwards": 197.0,
-    "defense": 141.0,
+    "defense": 146.5,
     "goalie": 107.2,
     "goon": 9.5,
-    "rookie": 25.0
+    "rookie": 27.5
    },
    "players": [
     {
@@ -288,7 +288,7 @@
      "slot": "F",
      "nhlTeam": "MTL",
      "pos": "R",
-     "gp": 30,
+     "gp": 31,
      "points": 35.0,
      "counting": false,
      "missing": false,
@@ -298,7 +298,7 @@
       "+/-": -2,
       "GWG": 3,
       "PIM": 10,
-      "SOG": 86
+      "SOG": 89
      }
     },
     {
@@ -324,7 +324,7 @@
      "slot": "F",
      "nhlTeam": "ANA",
      "pos": "C",
-     "gp": 25,
+     "gp": 26,
      "points": 36.0,
      "counting": true,
      "missing": false,
@@ -334,7 +334,7 @@
       "+/-": -4,
       "GWG": 1,
       "PIM": 8,
-      "SOG": 41
+      "SOG": 45
      }
     },
     {
@@ -396,17 +396,17 @@
      "slot": "D",
      "nhlTeam": "EDM",
      "pos": "D",
-     "gp": 31,
-     "points": 79.0,
+     "gp": 32,
+     "points": 80.0,
      "counting": true,
      "missing": false,
      "line": {
       "G": 13,
-      "A": 35,
+      "A": 36,
       "+/-": 28,
       "GWG": 4,
       "PIM": 12,
-      "SOG": 75
+      "SOG": 77
      }
     },
     {
@@ -414,17 +414,17 @@
      "slot": "D",
      "nhlTeam": "ANA",
      "pos": "D",
-     "gp": 30,
-     "points": 28.0,
+     "gp": 31,
+     "points": 30.5,
      "counting": true,
      "missing": false,
      "line": {
-      "G": 1,
+      "G": 2,
       "A": 30,
-      "+/-": -8,
+      "+/-": -7,
       "GWG": 0,
-      "PIM": 14,
-      "SOG": 26
+      "PIM": 16,
+      "SOG": 27
      }
     },
     {
@@ -432,17 +432,17 @@
      "slot": "D",
      "nhlTeam": "STL",
      "pos": "D",
-     "gp": 29,
-     "points": 34.0,
+     "gp": 30,
+     "points": 36.0,
      "counting": true,
      "missing": false,
      "line": {
       "G": 8,
-      "A": 13,
-      "+/-": 6,
+      "A": 14,
+      "+/-": 8,
       "GWG": 2,
       "PIM": 6,
-      "SOG": 59
+      "SOG": 60
      }
     },
     {
@@ -450,7 +450,7 @@
      "slot": "D",
      "nhlTeam": "COL",
      "pos": "D",
-     "gp": 28,
+     "gp": 29,
      "points": 25.0,
      "counting": false,
      "missing": false,
@@ -460,7 +460,7 @@
       "+/-": 20,
       "GWG": 0,
       "PIM": 8,
-      "SOG": 47
+      "SOG": 51
      }
     },
     {
@@ -522,17 +522,17 @@
      "slot": "ROOKIE",
      "nhlTeam": "SJS",
      "pos": "L",
-     "gp": 32,
-     "points": 25.0,
+     "gp": 33,
+     "points": 27.5,
      "counting": true,
      "missing": false,
      "line": {
-      "G": 9,
+      "G": 10,
       "A": 13,
-      "+/-": -16,
+      "+/-": -15,
       "GWG": 2,
       "PIM": 12,
-      "SOG": 49
+      "SOG": 52
      }
     }
    ],
@@ -541,13 +541,13 @@
   {
    "id": "wolfe",
    "name": "Wolfe",
-   "total": 451.35,
+   "total": 455.85,
    "breakdown": {
-    "forwards": 241.5,
-    "defense": 72.0,
+    "forwards": 244.0,
+    "defense": 74.5,
     "goalie": 104.6,
     "goon": 11.25,
-    "rookie": 22.0
+    "rookie": 21.5
    },
    "players": [
     {
@@ -555,17 +555,17 @@
      "slot": "F",
      "nhlTeam": "EDM",
      "pos": "C",
-     "gp": 31,
-     "points": 101.0,
+     "gp": 32,
+     "points": 104.0,
      "counting": true,
      "missing": false,
      "line": {
       "G": 18,
-      "A": 49,
-      "+/-": 30,
+      "A": 51,
+      "+/-": 32,
       "GWG": 1,
       "PIM": 14,
-      "SOG": 83
+      "SOG": 87
      }
     },
     {
@@ -591,17 +591,17 @@
      "slot": "F",
      "nhlTeam": "WPG",
      "pos": "L",
-     "gp": 31,
-     "points": 67.0,
+     "gp": 32,
+     "points": 66.5,
      "counting": true,
      "missing": false,
      "line": {
       "G": 22,
       "A": 17,
-      "+/-": 8,
+      "+/-": 7,
       "GWG": 2,
       "PIM": 6,
-      "SOG": 125
+      "SOG": 129
      }
     },
     {
@@ -699,17 +699,17 @@
      "slot": "D",
      "nhlTeam": "PIT",
      "pos": "D",
-     "gp": 29,
-     "points": 19.0,
+     "gp": 30,
+     "points": 21.5,
      "counting": true,
      "missing": false,
      "line": {
       "G": 3,
-      "A": 21,
-      "+/-": -16,
+      "A": 23,
+      "+/-": -15,
       "GWG": 0,
       "PIM": 8,
-      "SOG": 62
+      "SOG": 65
      }
     },
     {
@@ -789,14 +789,14 @@
      "slot": "ROOKIE",
      "nhlTeam": "NYI",
      "pos": "R",
-     "gp": 29,
-     "points": 22.0,
+     "gp": 30,
+     "points": 21.5,
      "counting": true,
      "missing": false,
      "line": {
       "G": 8,
       "A": 5,
-      "+/-": 0,
+      "+/-": -1,
       "GWG": 1,
       "PIM": 12,
       "SOG": 38
@@ -808,10 +808,10 @@
   {
    "id": "slobbin",
    "name": "Slobbin",
-   "total": 425.4,
+   "total": 427.4,
    "breakdown": {
-    "forwards": 205.5,
-    "defense": 73.0,
+    "forwards": 208.0,
+    "defense": 72.5,
     "goalie": 100.4,
     "goon": 21.0,
     "rookie": 25.5
@@ -840,17 +840,17 @@
      "slot": "F",
      "nhlTeam": "MTL",
      "pos": "C",
-     "gp": 24,
-     "points": 37.5,
+     "gp": 25,
+     "points": 39.5,
      "counting": true,
      "missing": false,
      "line": {
-      "G": 11,
+      "G": 12,
       "A": 12,
       "+/-": 5,
       "GWG": 1,
-      "PIM": 2,
-      "SOG": 62
+      "PIM": 4,
+      "SOG": 68
      }
     },
     {
@@ -858,17 +858,17 @@
      "slot": "F",
      "nhlTeam": "BUF",
      "pos": "C",
-     "gp": 29,
-     "points": 56.5,
+     "gp": 30,
+     "points": 55.5,
      "counting": true,
      "missing": false,
      "line": {
       "G": 17,
       "A": 15,
-      "+/-": 11,
+      "+/-": 9,
       "GWG": 2,
       "PIM": 12,
-      "SOG": 103
+      "SOG": 105
      }
     },
     {
@@ -876,17 +876,17 @@
      "slot": "F",
      "nhlTeam": "ANA",
      "pos": "L",
-     "gp": 29,
-     "points": 63.5,
+     "gp": 30,
+     "points": 65.0,
      "counting": true,
      "missing": false,
      "line": {
       "G": 25,
-      "A": 10,
-      "+/-": -3,
+      "A": 12,
+      "+/-": -4,
       "GWG": 5,
       "PIM": 8,
-      "SOG": 124
+      "SOG": 126
      }
     },
     {
@@ -905,17 +905,17 @@
      "slot": "F",
      "nhlTeam": "NYI",
      "pos": "C",
-     "gp": 29,
-     "points": 32.5,
+     "gp": 30,
+     "points": 32.0,
      "counting": false,
      "missing": false,
      "line": {
       "G": 9,
       "A": 15,
-      "+/-": -3,
+      "+/-": -4,
       "GWG": 1,
       "PIM": 6,
-      "SOG": 82
+      "SOG": 85
      }
     },
     {
@@ -923,17 +923,17 @@
      "slot": "D",
      "nhlTeam": "MTL",
      "pos": "D",
-     "gp": 30,
-     "points": 32.5,
+     "gp": 31,
+     "points": 32.0,
      "counting": true,
      "missing": false,
      "line": {
       "G": 5,
       "A": 21,
-      "+/-": 1,
+      "+/-": 0,
       "GWG": 1,
       "PIM": 16,
-      "SOG": 64
+      "SOG": 65
      }
     },
     {
@@ -951,7 +951,7 @@
       "+/-": -10,
       "GWG": 0,
       "PIM": 14,
-      "SOG": 82
+      "SOG": 81
      }
     },
     {
@@ -996,15 +996,15 @@
      "nhlTeam": "UTA",
      "pos": "G",
      "gp": 21,
-     "points": 66.9,
+     "points": 67.0,
      "counting": false,
      "missing": false,
      "line": {
       "W": 10,
       "OTL": 2,
-      "SV": 449,
+      "SV": 450,
       "GAA": 3.17374,
-      "SV%": 0.87524,
+      "SV%": 0.87548,
       "SO": 3,
       "GAA Bonus": 0
      }
@@ -1068,11 +1068,11 @@
   {
    "id": "bizzed",
    "name": "Bizzed",
-   "total": 413.35,
+   "total": 417.85,
    "breakdown": {
-    "forwards": 159.5,
-    "defense": 104.5,
-    "goalie": 103.6,
+    "forwards": 160.0,
+    "defense": 104.0,
+    "goalie": 108.1,
     "goon": 5.75,
     "rookie": 40.0
    },
@@ -1100,14 +1100,14 @@
      "slot": "F",
      "nhlTeam": "WPG",
      "pos": "C",
-     "gp": 31,
-     "points": 53.5,
+     "gp": 32,
+     "points": 54.0,
      "counting": true,
      "missing": false,
      "line": {
       "G": 10,
-      "A": 26,
-      "+/-": 11,
+      "A": 27,
+      "+/-": 10,
       "GWG": 2,
       "PIM": 18,
       "SOG": 68
@@ -1154,17 +1154,17 @@
      "slot": "F",
      "nhlTeam": "PIT",
      "pos": "C",
-     "gp": 29,
-     "points": 18.5,
+     "gp": 30,
+     "points": 24.0,
      "counting": false,
      "missing": false,
      "line": {
-      "G": 7,
+      "G": 9,
       "A": 12,
-      "+/-": -15,
-      "GWG": 0,
+      "+/-": -14,
+      "GWG": 1,
       "PIM": 16,
-      "SOG": 58
+      "SOG": 62
      }
     },
     {
@@ -1208,17 +1208,17 @@
      "slot": "D",
      "nhlTeam": "NYI",
      "pos": "D",
-     "gp": 29,
-     "points": 34.5,
+     "gp": 30,
+     "points": 34.0,
      "counting": true,
      "missing": false,
      "line": {
       "G": 9,
       "A": 17,
-      "+/-": -5,
+      "+/-": -6,
       "GWG": 2,
       "PIM": 20,
-      "SOG": 97
+      "SOG": 102
      }
     },
     {
@@ -1262,16 +1262,16 @@
      "slot": "G",
      "nhlTeam": "NYI",
      "pos": "G",
-     "gp": 20,
-     "points": 103.6,
+     "gp": 21,
+     "points": 108.1,
      "counting": true,
      "missing": false,
      "line": {
       "W": 12,
-      "OTL": 2,
-      "SV": 526,
-      "GAA": 2.47965,
-      "SV%": 0.91478,
+      "OTL": 3,
+      "SV": 561,
+      "GAA": 2.39875,
+      "SV%": 0.91816,
       "SO": 1,
       "GAA Bonus": 25
      }
@@ -1281,16 +1281,16 @@
      "slot": "G",
      "nhlTeam": "SJS",
      "pos": "G",
-     "gp": 21,
-     "points": 70.5,
+     "gp": 22,
+     "points": 74.5,
      "counting": false,
      "missing": false,
      "line": {
       "W": 8,
-      "OTL": 1,
-      "SV": 535,
-      "GAA": 3.23076,
-      "SV%": 0.89018,
+      "OTL": 2,
+      "SV": 565,
+      "GAA": 3.21229,
+      "SV%": 0.89116,
       "SO": 0,
       "GAA Bonus": 0
      }
@@ -1335,13 +1335,13 @@
   {
    "id": "rock",
    "name": "Rock",
-   "total": 388.85,
+   "total": 397.85,
    "breakdown": {
-    "forwards": 218.5,
-    "defense": 84.0,
+    "forwards": 222.0,
+    "defense": 87.5,
     "goalie": 56.1,
     "goon": 15.25,
-    "rookie": 15.0
+    "rookie": 17.0
    },
    "players": [
     {
@@ -1439,17 +1439,17 @@
      "slot": "F",
      "nhlTeam": "NSH",
      "pos": "L",
-     "gp": 29,
-     "points": 50.0,
+     "gp": 30,
+     "points": 53.5,
      "counting": true,
      "missing": false,
      "line": {
       "G": 12,
-      "A": 19,
-      "+/-": 10,
+      "A": 23,
+      "+/-": 9,
       "GWG": 2,
       "PIM": 10,
-      "SOG": 78
+      "SOG": 81
      }
     },
     {
@@ -1475,17 +1475,17 @@
      "slot": "D",
      "nhlTeam": "NSH",
      "pos": "D",
-     "gp": 29,
-     "points": 32.5,
+     "gp": 30,
+     "points": 36.0,
      "counting": true,
      "missing": false,
      "line": {
-      "G": 4,
-      "A": 24,
-      "+/-": -1,
+      "G": 6,
+      "A": 25,
+      "+/-": -4,
       "GWG": 1,
       "PIM": 16,
-      "SOG": 77
+      "SOG": 86
      }
     },
     {
@@ -1583,17 +1583,17 @@
      "slot": "ROOKIE",
      "nhlTeam": "CHI",
      "pos": "C",
-     "gp": 29,
-     "points": 15.0,
+     "gp": 30,
+     "points": 17.0,
      "counting": true,
      "missing": false,
      "line": {
-      "G": 5,
+      "G": 6,
       "A": 9,
       "+/-": -10,
       "GWG": 1,
       "PIM": 4,
-      "SOG": 48
+      "SOG": 50
      }
     }
    ],
@@ -1602,13 +1602,13 @@
   {
    "id": "marlin",
    "name": "Marlin",
-   "total": 380.4,
+   "total": 395.6,
    "breakdown": {
     "forwards": 249.5,
-    "defense": 70.5,
-    "goalie": 60.4,
+    "defense": 71.0,
+    "goalie": 62.1,
     "goon": 0,
-    "rookie": 0
+    "rookie": 13.0
    },
    "players": [
     {
@@ -1706,7 +1706,7 @@
      "slot": "F",
      "nhlTeam": "MTL",
      "pos": "L",
-     "gp": 30,
+     "gp": 31,
      "points": 18.5,
      "counting": false,
      "missing": false,
@@ -1716,7 +1716,7 @@
       "+/-": -5,
       "GWG": 0,
       "PIM": 20,
-      "SOG": 64
+      "SOG": 69
      }
     },
     {
@@ -1742,14 +1742,14 @@
      "slot": "D",
      "nhlTeam": "OTT",
      "pos": "D",
-     "gp": 23,
-     "points": 19.0,
+     "gp": 24,
+     "points": 19.5,
      "counting": true,
      "missing": false,
      "line": {
       "G": 2,
       "A": 15,
-      "+/-": -2,
+      "+/-": -1,
       "GWG": 1,
       "PIM": 8,
       "SOG": 42
@@ -1815,16 +1815,16 @@
      "slot": "G",
      "nhlTeam": "BUF",
      "pos": "G",
-     "gp": 17,
-     "points": 60.4,
+     "gp": 18,
+     "points": 62.1,
      "counting": true,
      "missing": false,
      "line": {
       "W": 9,
       "OTL": 3,
-      "SV": 394,
-      "GAA": 3.16946,
-      "SV%": 0.88738,
+      "SV": 411,
+      "GAA": 3.22339,
+      "SV%": 0.88387,
       "SO": 1,
       "GAA Bonus": 0
      }
@@ -1845,282 +1845,29 @@
      "slot": "ROOKIE",
      "nhlTeam": "PHI",
      "pos": "R",
-     "gp": 0,
-     "points": 0,
+     "gp": 32,
+     "points": 13.0,
      "counting": true,
      "missing": false,
-     "line": {}
+     "line": {
+      "G": 4,
+      "A": 7,
+      "+/-": -6,
+      "GWG": 1,
+      "PIM": 32,
+      "SOG": 51
+     }
     }
    ],
    "rank": 7
   },
   {
-   "id": "greedo",
-   "name": "Greedo",
-   "total": 367.4,
-   "breakdown": {
-    "forwards": 176.0,
-    "defense": 115.5,
-    "goalie": 64.9,
-    "goon": 3.0,
-    "rookie": 8.0
-   },
-   "players": [
-    {
-     "name": "David Pastrnak",
-     "slot": "F",
-     "nhlTeam": "BOS",
-     "pos": "R",
-     "gp": 26,
-     "points": 46.5,
-     "counting": true,
-     "missing": false,
-     "line": {
-      "G": 11,
-      "A": 22,
-      "+/-": 3,
-      "GWG": 1,
-      "PIM": 8,
-      "SOG": 89
-     }
-    },
-    {
-     "name": "Brady Tkachuk",
-     "slot": "F",
-     "nhlTeam": "FLA",
-     "pos": "L",
-     "gp": 30,
-     "points": 41.5,
-     "counting": true,
-     "missing": false,
-     "line": {
-      "G": 13,
-      "A": 15,
-      "+/-": -1,
-      "GWG": 1,
-      "PIM": 60,
-      "SOG": 99
-     }
-    },
-    {
-     "name": "Aleksander Barkov",
-     "slot": "F",
-     "nhlTeam": "FLA",
-     "pos": "C",
-     "gp": 8,
-     "points": 7.0,
-     "counting": false,
-     "missing": false,
-     "line": {
-      "G": 1,
-      "A": 3,
-      "+/-": 4,
-      "GWG": 0,
-      "PIM": 2,
-      "SOG": 7
-     }
-    },
-    {
-     "name": "Mikko Rantanen",
-     "slot": "F",
-     "nhlTeam": "DAL",
-     "pos": "R",
-     "gp": 29,
-     "points": 61.5,
-     "counting": true,
-     "missing": false,
-     "line": {
-      "G": 15,
-      "A": 22,
-      "+/-": 13,
-      "GWG": 3,
-      "PIM": 20,
-      "SOG": 63
-     }
-    },
-    {
-     "name": "Brayden Point",
-     "slot": "F",
-     "nhlTeam": "TBL",
-     "pos": "C",
-     "gp": 25,
-     "points": 26.5,
-     "counting": true,
-     "missing": false,
-     "line": {
-      "G": 5,
-      "A": 15,
-      "+/-": 3,
-      "GWG": 0,
-      "PIM": 8,
-      "SOG": 51
-     }
-    },
-    {
-     "name": "John Tavares",
-     "slot": "F",
-     "nhlTeam": "TOR",
-     "pos": "C",
-     "gp": 0,
-     "points": 0,
-     "counting": false,
-     "missing": false,
-     "line": {}
-    },
-    {
-     "name": "Cale Makar",
-     "slot": "D",
-     "nhlTeam": "COL",
-     "pos": "D",
-     "gp": 25,
-     "points": 40.5,
-     "counting": true,
-     "missing": false,
-     "line": {
-      "G": 7,
-      "A": 22,
-      "+/-": 9,
-      "GWG": 0,
-      "PIM": 2,
-      "SOG": 70
-     }
-    },
-    {
-     "name": "Jaccob Slavin",
-     "slot": "D",
-     "nhlTeam": "CAR",
-     "pos": "D",
-     "gp": 29,
-     "points": 17.5,
-     "counting": false,
-     "missing": false,
-     "line": {
-      "G": 2,
-      "A": 6,
-      "+/-": 11,
-      "GWG": 2,
-      "PIM": 2,
-      "SOG": 46
-     }
-    },
-    {
-     "name": "Devon Toews",
-     "slot": "D",
-     "nhlTeam": "COL",
-     "pos": "D",
-     "gp": 29,
-     "points": 45.5,
-     "counting": true,
-     "missing": false,
-     "line": {
-      "G": 10,
-      "A": 14,
-      "+/-": 23,
-      "GWG": 0,
-      "PIM": 10,
-      "SOG": 57
-     }
-    },
-    {
-     "name": "Brandon Montour",
-     "slot": "D",
-     "nhlTeam": "SEA",
-     "pos": "D",
-     "gp": 26,
-     "points": 29.5,
-     "counting": true,
-     "missing": false,
-     "line": {
-      "G": 6,
-      "A": 15,
-      "+/-": 3,
-      "GWG": 1,
-      "PIM": 49,
-      "SOG": 49
-     }
-    },
-    {
-     "name": "Logan Thompson",
-     "slot": "G",
-     "nhlTeam": "WSH",
-     "pos": "G",
-     "gp": 20,
-     "points": 64.9,
-     "counting": true,
-     "missing": false,
-     "line": {
-      "W": 10,
-      "OTL": 0,
-      "SV": 449,
-      "GAA": 3.15288,
-      "SV%": 0.8856,
-      "SO": 1,
-      "GAA Bonus": 0
-     }
-    },
-    {
-     "name": "Jakub Dobes",
-     "slot": "G",
-     "nhlTeam": "MTL",
-     "pos": "G",
-     "gp": 11,
-     "points": 33.8,
-     "counting": false,
-     "missing": false,
-     "line": {
-      "W": 4,
-      "OTL": 2,
-      "SV": 238,
-      "GAA": 3.59116,
-      "SV%": 0.8592,
-      "SO": 0,
-      "GAA Bonus": 0
-     }
-    },
-    {
-     "name": "Matt Rempe",
-     "slot": "GOON",
-     "nhlTeam": "NYR",
-     "pos": "C",
-     "gp": 12,
-     "points": 3.0,
-     "counting": true,
-     "missing": false,
-     "line": {
-      "PIM": 12,
-      "G": 0,
-      "A": 0,
-      "+/-": 0
-     }
-    },
-    {
-     "name": "Konsta Helenius",
-     "slot": "ROOKIE",
-     "nhlTeam": "BUF",
-     "pos": "C",
-     "gp": 14,
-     "points": 8.0,
-     "counting": true,
-     "missing": false,
-     "line": {
-      "G": 2,
-      "A": 4,
-      "+/-": 0,
-      "GWG": 0,
-      "PIM": 2,
-      "SOG": 15
-     }
-    }
-   ],
-   "rank": 8
-  },
-  {
    "id": "lints",
    "name": "Linton",
-   "total": 357.6,
+   "total": 377.6,
    "breakdown": {
-    "forwards": 186.5,
-    "defense": 49.5,
+    "forwards": 187.0,
+    "defense": 69.0,
     "goalie": 97.1,
     "goon": 7.5,
     "rookie": 17.0
@@ -2131,17 +1878,17 @@
      "slot": "F",
      "nhlTeam": "COL",
      "pos": "C",
-     "gp": 25,
-     "points": 51.0,
+     "gp": 26,
+     "points": 51.5,
      "counting": true,
      "missing": false,
      "line": {
       "G": 11,
       "A": 19,
-      "+/-": 14,
+      "+/-": 15,
       "GWG": 3,
       "PIM": 8,
-      "SOG": 59
+      "SOG": 62
      }
     },
     {
@@ -2239,17 +1986,17 @@
      "slot": "D",
      "nhlTeam": "WPG",
      "pos": "D",
-     "gp": 16,
-     "points": 20.5,
+     "gp": 17,
+     "points": 19.5,
      "counting": true,
      "missing": false,
      "line": {
       "G": 2,
       "A": 9,
-      "+/-": 13,
+      "+/-": 11,
       "GWG": 1,
       "PIM": 6,
-      "SOG": 38
+      "SOG": 39
      }
     },
     {
@@ -2275,20 +2022,27 @@
      "slot": "D",
      "nhlTeam": "UTA",
      "pos": "D",
-     "gp": 0,
-     "points": 0,
-     "counting": false,
+     "gp": 28,
+     "points": 33.5,
+     "counting": true,
      "missing": false,
-     "line": {}
+     "line": {
+      "G": 7,
+      "A": 19,
+      "+/-": -1,
+      "GWG": 1,
+      "PIM": 31,
+      "SOG": 69
+     }
     },
     {
      "name": "Brent Burns",
      "slot": "D",
      "nhlTeam": "COL",
      "pos": "D",
-     "gp": 29,
+     "gp": 30,
      "points": 13.0,
-     "counting": true,
+     "counting": false,
      "missing": false,
      "line": {
       "G": 1,
@@ -2296,7 +2050,7 @@
       "+/-": 4,
       "GWG": 0,
       "PIM": 14,
-      "SOG": 39
+      "SOG": 41
      }
     },
     {
@@ -2323,16 +2077,16 @@
      "slot": "G",
      "nhlTeam": "CHI",
      "pos": "G",
-     "gp": 23,
-     "points": 80.7,
+     "gp": 24,
+     "points": 83.8,
      "counting": false,
      "missing": false,
      "line": {
       "W": 10,
       "OTL": 1,
-      "SV": 597,
-      "GAA": 3.30907,
-      "SV%": 0.89104,
+      "SV": 628,
+      "GAA": 3.29857,
+      "SV%": 0.89204,
       "SO": 0,
       "GAA Bonus": 0
      }
@@ -2342,7 +2096,7 @@
      "slot": "GOON",
      "nhlTeam": "ANA",
      "pos": "L",
-     "gp": 13,
+     "gp": 14,
      "points": 7.5,
      "counting": true,
      "missing": false,
@@ -2350,7 +2104,7 @@
       "PIM": 30,
       "G": 4,
       "A": 2,
-      "+/-": -1
+      "+/-": 0
      }
     },
     {
@@ -2372,6 +2126,273 @@
      }
     }
    ],
+   "rank": 8
+  },
+  {
+   "id": "greedo",
+   "name": "Greedo",
+   "total": 375.4,
+   "breakdown": {
+    "forwards": 176.0,
+    "defense": 122.0,
+    "goalie": 64.9,
+    "goon": 3.0,
+    "rookie": 9.5
+   },
+   "players": [
+    {
+     "name": "David Pastrnak",
+     "slot": "F",
+     "nhlTeam": "BOS",
+     "pos": "R",
+     "gp": 26,
+     "points": 46.5,
+     "counting": true,
+     "missing": false,
+     "line": {
+      "G": 11,
+      "A": 22,
+      "+/-": 3,
+      "GWG": 1,
+      "PIM": 8,
+      "SOG": 89
+     }
+    },
+    {
+     "name": "Brady Tkachuk",
+     "slot": "F",
+     "nhlTeam": "FLA",
+     "pos": "L",
+     "gp": 30,
+     "points": 41.5,
+     "counting": true,
+     "missing": false,
+     "line": {
+      "G": 13,
+      "A": 15,
+      "+/-": -1,
+      "GWG": 1,
+      "PIM": 60,
+      "SOG": 99
+     }
+    },
+    {
+     "name": "Aleksander Barkov",
+     "slot": "F",
+     "nhlTeam": "FLA",
+     "pos": "C",
+     "gp": 8,
+     "points": 7.0,
+     "counting": false,
+     "missing": false,
+     "line": {
+      "G": 1,
+      "A": 3,
+      "+/-": 4,
+      "GWG": 0,
+      "PIM": 2,
+      "SOG": 7
+     }
+    },
+    {
+     "name": "Mikko Rantanen",
+     "slot": "F",
+     "nhlTeam": "DAL",
+     "pos": "R",
+     "gp": 29,
+     "points": 61.5,
+     "counting": true,
+     "missing": false,
+     "line": {
+      "G": 15,
+      "A": 22,
+      "+/-": 13,
+      "GWG": 3,
+      "PIM": 20,
+      "SOG": 63
+     }
+    },
+    {
+     "name": "Brayden Point",
+     "slot": "F",
+     "nhlTeam": "TBL",
+     "pos": "C",
+     "gp": 25,
+     "points": 26.5,
+     "counting": true,
+     "missing": false,
+     "line": {
+      "G": 5,
+      "A": 15,
+      "+/-": 3,
+      "GWG": 0,
+      "PIM": 8,
+      "SOG": 51
+     }
+    },
+    {
+     "name": "John Tavares",
+     "slot": "F",
+     "nhlTeam": "TOR",
+     "pos": "C",
+     "gp": 21,
+     "points": 10.0,
+     "counting": false,
+     "missing": false,
+     "line": {
+      "G": 5,
+      "A": 7,
+      "+/-": -14,
+      "GWG": 0,
+      "PIM": 8,
+      "SOG": 46
+     }
+    },
+    {
+     "name": "Cale Makar",
+     "slot": "D",
+     "nhlTeam": "COL",
+     "pos": "D",
+     "gp": 26,
+     "points": 41.5,
+     "counting": true,
+     "missing": false,
+     "line": {
+      "G": 7,
+      "A": 23,
+      "+/-": 9,
+      "GWG": 0,
+      "PIM": 2,
+      "SOG": 77
+     }
+    },
+    {
+     "name": "Jaccob Slavin",
+     "slot": "D",
+     "nhlTeam": "CAR",
+     "pos": "D",
+     "gp": 29,
+     "points": 17.5,
+     "counting": false,
+     "missing": false,
+     "line": {
+      "G": 2,
+      "A": 6,
+      "+/-": 11,
+      "GWG": 2,
+      "PIM": 2,
+      "SOG": 46
+     }
+    },
+    {
+     "name": "Devon Toews",
+     "slot": "D",
+     "nhlTeam": "COL",
+     "pos": "D",
+     "gp": 30,
+     "points": 45.0,
+     "counting": true,
+     "missing": false,
+     "line": {
+      "G": 10,
+      "A": 14,
+      "+/-": 22,
+      "GWG": 0,
+      "PIM": 10,
+      "SOG": 57
+     }
+    },
+    {
+     "name": "Brandon Montour",
+     "slot": "D",
+     "nhlTeam": "SEA",
+     "pos": "D",
+     "gp": 27,
+     "points": 35.5,
+     "counting": true,
+     "missing": false,
+     "line": {
+      "G": 8,
+      "A": 16,
+      "+/-": 5,
+      "GWG": 1,
+      "PIM": 49,
+      "SOG": 52
+     }
+    },
+    {
+     "name": "Logan Thompson",
+     "slot": "G",
+     "nhlTeam": "WSH",
+     "pos": "G",
+     "gp": 20,
+     "points": 64.9,
+     "counting": true,
+     "missing": false,
+     "line": {
+      "W": 10,
+      "OTL": 0,
+      "SV": 449,
+      "GAA": 3.15288,
+      "SV%": 0.8856,
+      "SO": 1,
+      "GAA Bonus": 0
+     }
+    },
+    {
+     "name": "Jakub Dobes",
+     "slot": "G",
+     "nhlTeam": "MTL",
+     "pos": "G",
+     "gp": 12,
+     "points": 35.4,
+     "counting": false,
+     "missing": false,
+     "line": {
+      "W": 4,
+      "OTL": 2,
+      "SV": 254,
+      "GAA": 3.47081,
+      "SV%": 0.86101,
+      "SO": 0,
+      "GAA Bonus": 0
+     }
+    },
+    {
+     "name": "Matt Rempe",
+     "slot": "GOON",
+     "nhlTeam": "NYR",
+     "pos": "C",
+     "gp": 12,
+     "points": 3.0,
+     "counting": true,
+     "missing": false,
+     "line": {
+      "PIM": 12,
+      "G": 0,
+      "A": 0,
+      "+/-": 0
+     }
+    },
+    {
+     "name": "Konsta Helenius",
+     "slot": "ROOKIE",
+     "nhlTeam": "BUF",
+     "pos": "C",
+     "gp": 15,
+     "points": 9.5,
+     "counting": true,
+     "missing": false,
+     "line": {
+      "G": 3,
+      "A": 4,
+      "+/-": -1,
+      "GWG": 0,
+      "PIM": 2,
+      "SOG": 16
+     }
+    }
+   ],
    "rank": 9
   }
  ],
@@ -2383,6 +2404,15 @@
    "gp": 26,
    "points": 128.1,
    "owner": "Wookie",
+   "counting": true
+  },
+  {
+   "name": "Ilya Sorokin",
+   "slot": "G",
+   "nhlTeam": "NYI",
+   "gp": 21,
+   "points": 108.1,
+   "owner": "Bizzed",
    "counting": true
   },
   {
@@ -2404,21 +2434,21 @@
    "counting": true
   },
   {
-   "name": "Ilya Sorokin",
-   "slot": "G",
-   "nhlTeam": "NYI",
-   "gp": 20,
-   "points": 103.6,
-   "owner": "Bizzed",
-   "counting": true
-  },
-  {
    "name": "Connor McDavid",
    "slot": "F",
    "nhlTeam": "EDM",
-   "gp": 31,
-   "points": 101.0,
+   "gp": 32,
+   "points": 104.0,
    "owner": "Wolfe",
+   "counting": true
+  },
+  {
+   "name": "Leon Draisaitl",
+   "slot": "F",
+   "nhlTeam": "EDM",
+   "gp": 32,
+   "points": 102.0,
+   "owner": "Wookie",
    "counting": true
   },
   {
@@ -2440,15 +2470,6 @@
    "counting": true
   },
   {
-   "name": "Leon Draisaitl",
-   "slot": "F",
-   "nhlTeam": "EDM",
-   "gp": 31,
-   "points": 96.0,
-   "owner": "Wookie",
-   "counting": true
-  },
-  {
    "name": "Kirill Kaprizov",
    "slot": "F",
    "nhlTeam": "MIN",
@@ -2467,6 +2488,15 @@
    "counting": false
   },
   {
+   "name": "Spencer Knight",
+   "slot": "G",
+   "nhlTeam": "CHI",
+   "gp": 24,
+   "points": 83.8,
+   "owner": "Linton",
+   "counting": false
+  },
+  {
    "name": "Connor Hellebuyck",
    "slot": "G",
    "nhlTeam": "NJD",
@@ -2476,22 +2506,22 @@
    "counting": false
   },
   {
-   "name": "Spencer Knight",
-   "slot": "G",
-   "nhlTeam": "CHI",
-   "gp": 23,
-   "points": 80.7,
-   "owner": "Linton",
-   "counting": false
-  },
-  {
    "name": "Evan Bouchard",
    "slot": "D",
    "nhlTeam": "EDM",
-   "gp": 31,
-   "points": 79.0,
+   "gp": 32,
+   "points": 80.0,
    "owner": "Miller",
    "counting": true
+  },
+  {
+   "name": "Yaroslav Askarov",
+   "slot": "G",
+   "nhlTeam": "SJS",
+   "gp": 22,
+   "points": 74.5,
+   "owner": "Bizzed",
+   "counting": false
   },
   {
    "name": "Jack Hughes",
@@ -2512,15 +2542,6 @@
    "counting": true
   },
   {
-   "name": "Yaroslav Askarov",
-   "slot": "G",
-   "nhlTeam": "SJS",
-   "gp": 21,
-   "points": 70.5,
-   "owner": "Bizzed",
-   "counting": false
-  },
-  {
    "name": "Brandon Bussi",
    "slot": "G",
    "nhlTeam": "CAR",
@@ -2530,22 +2551,31 @@
    "counting": false
   },
   {
-   "name": "Kyle Connor",
-   "slot": "F",
-   "nhlTeam": "WPG",
-   "gp": 31,
-   "points": 67.0,
-   "owner": "Wolfe",
-   "counting": true
-  },
-  {
    "name": "Karel Vejmelka",
    "slot": "G",
    "nhlTeam": "UTA",
    "gp": 21,
-   "points": 66.9,
+   "points": 67.0,
    "owner": "Slobbin",
    "counting": false
+  },
+  {
+   "name": "Kyle Connor",
+   "slot": "F",
+   "nhlTeam": "WPG",
+   "gp": 32,
+   "points": 66.5,
+   "owner": "Wolfe",
+   "counting": true
+  },
+  {
+   "name": "Cutter Gauthier",
+   "slot": "F",
+   "nhlTeam": "ANA",
+   "gp": 30,
+   "points": 65.0,
+   "owner": "Slobbin",
+   "counting": true
   },
   {
    "name": "Logan Thompson",
@@ -2554,15 +2584,6 @@
    "gp": 20,
    "points": 64.9,
    "owner": "Greedo",
-   "counting": true
-  },
-  {
-   "name": "Cutter Gauthier",
-   "slot": "F",
-   "nhlTeam": "ANA",
-   "gp": 29,
-   "points": 63.5,
-   "owner": "Slobbin",
    "counting": true
   },
   {
@@ -2584,6 +2605,15 @@
    "counting": true
   },
   {
+   "name": "Ukko-Pekka Luukkonen",
+   "slot": "G",
+   "nhlTeam": "BUF",
+   "gp": 18,
+   "points": 62.1,
+   "owner": "Marlin",
+   "counting": true
+  },
+  {
    "name": "Mikko Rantanen",
    "slot": "F",
    "nhlTeam": "DAL",
@@ -2593,12 +2623,12 @@
    "counting": true
   },
   {
-   "name": "Ukko-Pekka Luukkonen",
-   "slot": "G",
-   "nhlTeam": "BUF",
-   "gp": 17,
-   "points": 60.4,
-   "owner": "Marlin",
+   "name": "Tim St\u00fctzle",
+   "slot": "F",
+   "nhlTeam": "OTT",
+   "gp": 32,
+   "points": 59.5,
+   "owner": "Wookie",
    "counting": true
   },
   {
@@ -2611,30 +2641,21 @@
    "counting": true
   },
   {
-   "name": "Tim St\u00fctzle",
-   "slot": "F",
-   "nhlTeam": "OTT",
-   "gp": 31,
-   "points": 58.5,
-   "owner": "Wookie",
-   "counting": true
-  },
-  {
-   "name": "Tage Thompson",
-   "slot": "F",
-   "nhlTeam": "BUF",
-   "gp": 29,
-   "points": 56.5,
-   "owner": "Slobbin",
-   "counting": true
-  },
-  {
    "name": "Igor Shesterkin",
    "slot": "G",
    "nhlTeam": "NYR",
    "gp": 5,
    "points": 56.1,
    "owner": "Rock",
+   "counting": true
+  },
+  {
+   "name": "Tage Thompson",
+   "slot": "F",
+   "nhlTeam": "BUF",
+   "gp": 30,
+   "points": 55.5,
+   "owner": "Slobbin",
    "counting": true
   },
   {
@@ -2656,11 +2677,20 @@
    "counting": true
   },
   {
+   "name": "Macklin Celebrini",
+   "slot": "F",
+   "nhlTeam": "SJS",
+   "gp": 31,
+   "points": 54.5,
+   "owner": "Wookie",
+   "counting": true
+  },
+  {
    "name": "Mark Scheifele",
    "slot": "F",
    "nhlTeam": "WPG",
-   "gp": 31,
-   "points": 53.5,
+   "gp": 32,
+   "points": 54.0,
    "owner": "Bizzed",
    "counting": true
   },
@@ -2674,20 +2704,20 @@
    "counting": true
   },
   {
-   "name": "Macklin Celebrini",
+   "name": "Filip Forsberg",
    "slot": "F",
-   "nhlTeam": "SJS",
+   "nhlTeam": "NSH",
    "gp": 30,
-   "points": 52.0,
-   "owner": "Wookie",
+   "points": 53.5,
+   "owner": "Rock",
    "counting": true
   },
   {
    "name": "Martin Necas",
    "slot": "F",
    "nhlTeam": "COL",
-   "gp": 25,
-   "points": 51.0,
+   "gp": 26,
+   "points": 51.5,
    "owner": "Linton",
    "counting": true
   },
@@ -2708,15 +2738,6 @@
    "points": 50.3,
    "owner": "Rock",
    "counting": false
-  },
-  {
-   "name": "Filip Forsberg",
-   "slot": "F",
-   "nhlTeam": "NSH",
-   "gp": 29,
-   "points": 50.0,
-   "owner": "Rock",
-   "counting": true
   },
   {
    "name": "Wyatt Johnston",
@@ -2767,8 +2788,8 @@
    "name": "Devon Toews",
    "slot": "D",
    "nhlTeam": "COL",
-   "gp": 29,
-   "points": 45.5,
+   "gp": 30,
+   "points": 45.0,
    "owner": "Greedo",
    "counting": true
   },
@@ -2809,21 +2830,21 @@
    "counting": true
   },
   {
+   "name": "Cale Makar",
+   "slot": "D",
+   "nhlTeam": "COL",
+   "gp": 26,
+   "points": 41.5,
+   "owner": "Greedo",
+   "counting": true
+  },
+  {
    "name": "Lucas Raymond",
    "slot": "F",
    "nhlTeam": "DET",
    "gp": 29,
    "points": 41.0,
    "owner": "Wolfe",
-   "counting": true
-  },
-  {
-   "name": "Cale Makar",
-   "slot": "D",
-   "nhlTeam": "COL",
-   "gp": 25,
-   "points": 40.5,
-   "owner": "Greedo",
    "counting": true
   },
   {
@@ -2854,21 +2875,21 @@
    "counting": true
   },
   {
+   "name": "Nick Suzuki",
+   "slot": "F",
+   "nhlTeam": "MTL",
+   "gp": 25,
+   "points": 39.5,
+   "owner": "Slobbin",
+   "counting": true
+  },
+  {
    "name": "Shayne Gostisbehere",
    "slot": "D",
    "nhlTeam": "CAR",
    "gp": 29,
    "points": 37.5,
    "owner": "Wookie",
-   "counting": true
-  },
-  {
-   "name": "Nick Suzuki",
-   "slot": "F",
-   "nhlTeam": "MTL",
-   "gp": 24,
-   "points": 37.5,
-   "owner": "Slobbin",
    "counting": true
   },
   {
@@ -2893,9 +2914,27 @@
    "name": "Leo Carlsson",
    "slot": "F",
    "nhlTeam": "ANA",
-   "gp": 25,
+   "gp": 26,
    "points": 36.0,
    "owner": "Miller",
+   "counting": true
+  },
+  {
+   "name": "Philip Broberg",
+   "slot": "D",
+   "nhlTeam": "STL",
+   "gp": 30,
+   "points": 36.0,
+   "owner": "Miller",
+   "counting": true
+  },
+  {
+   "name": "Roman Josi",
+   "slot": "D",
+   "nhlTeam": "NSH",
+   "gp": 30,
+   "points": 36.0,
+   "owner": "Rock",
    "counting": true
   },
   {
@@ -2908,10 +2947,28 @@
    "counting": true
   },
   {
+   "name": "Brandon Montour",
+   "slot": "D",
+   "nhlTeam": "SEA",
+   "gp": 27,
+   "points": 35.5,
+   "owner": "Greedo",
+   "counting": true
+  },
+  {
+   "name": "Jakub Dobes",
+   "slot": "G",
+   "nhlTeam": "MTL",
+   "gp": 12,
+   "points": 35.4,
+   "owner": "Greedo",
+   "counting": false
+  },
+  {
    "name": "Cole Caufield",
    "slot": "F",
    "nhlTeam": "MTL",
-   "gp": 30,
+   "gp": 31,
    "points": 35.0,
    "owner": "Miller",
    "counting": false
@@ -2920,28 +2977,10 @@
    "name": "Matthew Schaefer",
    "slot": "D",
    "nhlTeam": "NYI",
-   "gp": 29,
-   "points": 34.5,
+   "gp": 30,
+   "points": 34.0,
    "owner": "Bizzed",
    "counting": true
-  },
-  {
-   "name": "Philip Broberg",
-   "slot": "D",
-   "nhlTeam": "STL",
-   "gp": 29,
-   "points": 34.0,
-   "owner": "Miller",
-   "counting": true
-  },
-  {
-   "name": "Jakub Dobes",
-   "slot": "G",
-   "nhlTeam": "MTL",
-   "gp": 11,
-   "points": 33.8,
-   "owner": "Greedo",
-   "counting": false
   },
   {
    "name": "Miro Heiskanen",
@@ -2950,6 +2989,15 @@
    "gp": 24,
    "points": 33.5,
    "owner": "Marlin",
+   "counting": true
+  },
+  {
+   "name": "Mikhail Sergachev",
+   "slot": "D",
+   "nhlTeam": "UTA",
+   "gp": 28,
+   "points": 33.5,
+   "owner": "Linton",
    "counting": true
   },
   {
@@ -2983,8 +3031,8 @@
    "name": "Bo Horvat",
    "slot": "F",
    "nhlTeam": "NYI",
-   "gp": 29,
-   "points": 32.5,
+   "gp": 30,
+   "points": 32.0,
    "owner": "Slobbin",
    "counting": false
   },
@@ -2992,27 +3040,18 @@
    "name": "Lane Hutson",
    "slot": "D",
    "nhlTeam": "MTL",
-   "gp": 30,
-   "points": 32.5,
+   "gp": 31,
+   "points": 32.0,
    "owner": "Slobbin",
    "counting": true
   },
   {
-   "name": "Roman Josi",
+   "name": "Jackson LaCombe",
    "slot": "D",
-   "nhlTeam": "NSH",
-   "gp": 29,
-   "points": 32.5,
-   "owner": "Rock",
-   "counting": true
-  },
-  {
-   "name": "Rasmus Dahlin",
-   "slot": "D",
-   "nhlTeam": "BUF",
-   "gp": 26,
-   "points": 30.0,
-   "owner": "Wookie",
+   "nhlTeam": "ANA",
+   "gp": 31,
+   "points": 30.5,
+   "owner": "Miller",
    "counting": true
   },
   {
@@ -3025,6 +3064,15 @@
    "counting": false
   },
   {
+   "name": "Rasmus Dahlin",
+   "slot": "D",
+   "nhlTeam": "BUF",
+   "gp": 27,
+   "points": 29.5,
+   "owner": "Wookie",
+   "counting": true
+  },
+  {
    "name": "John Carlson",
    "slot": "D",
    "nhlTeam": "TBL",
@@ -3034,20 +3082,11 @@
    "counting": true
   },
   {
-   "name": "Brandon Montour",
-   "slot": "D",
-   "nhlTeam": "SEA",
-   "gp": 26,
-   "points": 29.5,
-   "owner": "Greedo",
-   "counting": true
-  },
-  {
-   "name": "Jackson LaCombe",
-   "slot": "D",
-   "nhlTeam": "ANA",
-   "gp": 30,
-   "points": 28.0,
+   "name": "Ivar Stenberg",
+   "slot": "ROOKIE",
+   "nhlTeam": "SJS",
+   "gp": 33,
+   "points": 27.5,
    "owner": "Miller",
    "counting": true
   },
@@ -3091,19 +3130,19 @@
    "name": "Sam Malinski",
    "slot": "D",
    "nhlTeam": "COL",
-   "gp": 28,
+   "gp": 29,
    "points": 25.0,
    "owner": "Miller",
    "counting": false
   },
   {
-   "name": "Ivar Stenberg",
-   "slot": "ROOKIE",
-   "nhlTeam": "SJS",
-   "gp": 32,
-   "points": 25.0,
-   "owner": "Miller",
-   "counting": true
+   "name": "Sidney Crosby",
+   "slot": "F",
+   "nhlTeam": "PIT",
+   "gp": 30,
+   "points": 24.0,
+   "owner": "Bizzed",
+   "counting": false
   },
   {
    "name": "Connor Bedard",
@@ -3115,13 +3154,13 @@
    "counting": false
   },
   {
-   "name": "Victor Eklund",
-   "slot": "ROOKIE",
-   "nhlTeam": "NYI",
-   "gp": 29,
+   "name": "Will Smith",
+   "slot": "F",
+   "nhlTeam": "SJS",
+   "gp": 33,
    "points": 22.0,
-   "owner": "Wolfe",
-   "counting": true
+   "owner": "Wookie",
+   "counting": false
   },
   {
    "name": "Thomas Harley",
@@ -3130,6 +3169,24 @@
    "gp": 29,
    "points": 22.0,
    "owner": "Rock",
+   "counting": true
+  },
+  {
+   "name": "Erik Karlsson",
+   "slot": "D",
+   "nhlTeam": "PIT",
+   "gp": 30,
+   "points": 21.5,
+   "owner": "Wolfe",
+   "counting": true
+  },
+  {
+   "name": "Victor Eklund",
+   "slot": "ROOKIE",
+   "nhlTeam": "NYI",
+   "gp": 30,
+   "points": 21.5,
+   "owner": "Wolfe",
    "counting": true
   },
   {
@@ -3160,24 +3217,6 @@
    "counting": true
   },
   {
-   "name": "Josh Morrissey",
-   "slot": "D",
-   "nhlTeam": "WPG",
-   "gp": 16,
-   "points": 20.5,
-   "owner": "Linton",
-   "counting": true
-  },
-  {
-   "name": "Will Smith",
-   "slot": "F",
-   "nhlTeam": "SJS",
-   "gp": 32,
-   "points": 20.0,
-   "owner": "Wookie",
-   "counting": false
-  },
-  {
    "name": "Dylan Guenther",
    "slot": "F",
    "nhlTeam": "UTA",
@@ -3187,12 +3226,21 @@
    "counting": false
   },
   {
-   "name": "Erik Karlsson",
+   "name": "Jake Sanderson",
    "slot": "D",
-   "nhlTeam": "PIT",
-   "gp": 29,
-   "points": 19.0,
-   "owner": "Wolfe",
+   "nhlTeam": "OTT",
+   "gp": 24,
+   "points": 19.5,
+   "owner": "Marlin",
+   "counting": true
+  },
+  {
+   "name": "Josh Morrissey",
+   "slot": "D",
+   "nhlTeam": "WPG",
+   "gp": 17,
+   "points": 19.5,
+   "owner": "Linton",
    "counting": true
   },
   {
@@ -3214,28 +3262,10 @@
    "counting": false
   },
   {
-   "name": "Jake Sanderson",
-   "slot": "D",
-   "nhlTeam": "OTT",
-   "gp": 23,
-   "points": 19.0,
-   "owner": "Marlin",
-   "counting": true
-  },
-  {
-   "name": "Sidney Crosby",
-   "slot": "F",
-   "nhlTeam": "PIT",
-   "gp": 29,
-   "points": 18.5,
-   "owner": "Bizzed",
-   "counting": false
-  },
-  {
    "name": "Juraj Slafkovsk\u00fd",
    "slot": "F",
    "nhlTeam": "MTL",
-   "gp": 30,
+   "gp": 31,
    "points": 18.5,
    "owner": "Marlin",
    "counting": false
@@ -3257,6 +3287,15 @@
    "points": 17.5,
    "owner": "Greedo",
    "counting": false
+  },
+  {
+   "name": "Anton Frondell",
+   "slot": "ROOKIE",
+   "nhlTeam": "CHI",
+   "gp": 30,
+   "points": 17.0,
+   "owner": "Rock",
+   "counting": true
   },
   {
    "name": "Ilya Protas",
@@ -3286,19 +3325,10 @@
    "counting": true
   },
   {
-   "name": "Anton Frondell",
-   "slot": "ROOKIE",
-   "nhlTeam": "CHI",
-   "gp": 29,
-   "points": 15.0,
-   "owner": "Rock",
-   "counting": true
-  },
-  {
    "name": "Arber Xhekaj",
    "slot": "GOON",
    "nhlTeam": "MTL",
-   "gp": 29,
+   "gp": 30,
    "points": 14.75,
    "owner": "Wookie",
    "counting": true
@@ -3331,13 +3361,22 @@
    "counting": true
   },
   {
+   "name": "Porter Martone",
+   "slot": "ROOKIE",
+   "nhlTeam": "PHI",
+   "gp": 32,
+   "points": 13.0,
+   "owner": "Marlin",
+   "counting": true
+  },
+  {
    "name": "Brent Burns",
    "slot": "D",
    "nhlTeam": "COL",
-   "gp": 29,
+   "gp": 30,
    "points": 13.0,
    "owner": "Linton",
-   "counting": true
+   "counting": false
   },
   {
    "name": "MacKenzie Weegar",
@@ -3385,12 +3424,30 @@
    "counting": false
   },
   {
+   "name": "John Tavares",
+   "slot": "F",
+   "nhlTeam": "TOR",
+   "gp": 21,
+   "points": 10.0,
+   "owner": "Greedo",
+   "counting": false
+  },
+  {
    "name": "Logan Stanley",
    "slot": "GOON",
    "nhlTeam": "NYI",
    "gp": 27,
    "points": 9.5,
    "owner": "Miller",
+   "counting": true
+  },
+  {
+   "name": "Konsta Helenius",
+   "slot": "ROOKIE",
+   "nhlTeam": "BUF",
+   "gp": 15,
+   "points": 9.5,
+   "owner": "Greedo",
    "counting": true
   },
   {
@@ -3403,19 +3460,10 @@
    "counting": false
   },
   {
-   "name": "Konsta Helenius",
-   "slot": "ROOKIE",
-   "nhlTeam": "BUF",
-   "gp": 14,
-   "points": 8.0,
-   "owner": "Greedo",
-   "counting": true
-  },
-  {
    "name": "A.J. Greer",
    "slot": "GOON",
    "nhlTeam": "ANA",
-   "gp": 13,
+   "gp": 14,
    "points": 7.5,
    "owner": "Linton",
    "counting": true
@@ -3471,8 +3519,15 @@
    "name": "Artturi Lehkonen",
    "nhlTeam": "COL",
    "pos": "L",
-   "gp": 29,
+   "gp": 30,
    "points": 64.0
+  },
+  {
+   "name": "Vasily Podkolzin",
+   "nhlTeam": "EDM",
+   "pos": "R",
+   "gp": 32,
+   "points": 56.5
   },
   {
    "name": "Joel Eriksson Ek",
@@ -3482,38 +3537,38 @@
    "points": 55.0
   },
   {
-   "name": "Vasily Podkolzin",
-   "nhlTeam": "EDM",
-   "pos": "R",
-   "gp": 31,
-   "points": 54.0
-  },
-  {
    "name": "Beckett Sennecke",
    "nhlTeam": "ANA",
    "pos": "R",
-   "gp": 26,
-   "points": 50.5
-  },
-  {
-   "name": "Zach Benson",
-   "nhlTeam": "BUF",
-   "pos": "L",
    "gp": 27,
-   "points": 49.0
+   "points": 51.5
   },
   {
    "name": "Jimmy Snuggerud",
    "nhlTeam": "STL",
    "pos": "R",
-   "gp": 26,
-   "points": 48.5
+   "gp": 27,
+   "points": 49.0
+  },
+  {
+   "name": "Zach Benson",
+   "nhlTeam": "BUF",
+   "pos": "L",
+   "gp": 28,
+   "points": 48.0
   },
   {
    "name": "Alex Tuch",
    "nhlTeam": "WSH",
    "pos": "R",
    "gp": 27,
+   "points": 47.5
+  },
+  {
+   "name": "Steven Stamkos",
+   "nhlTeam": "NSH",
+   "pos": "C",
+   "gp": 30,
    "points": 47.5
   },
   {
@@ -3524,18 +3579,18 @@
    "points": 47.0
   },
   {
-   "name": "Steven Stamkos",
-   "nhlTeam": "NSH",
-   "pos": "C",
-   "gp": 29,
-   "points": 46.5
-  },
-  {
    "name": "Brock Nelson",
    "nhlTeam": "COL",
    "pos": "C",
-   "gp": 29,
+   "gp": 30,
    "points": 46.5
+  },
+  {
+   "name": "Mikael Granlund",
+   "nhlTeam": "ANA",
+   "pos": "C",
+   "gp": 30,
+   "points": 46.0
   },
   {
    "name": "Andrei Svechnikov",
@@ -3552,11 +3607,11 @@
    "points": 45.5
   },
   {
-   "name": "Mikael Granlund",
-   "nhlTeam": "ANA",
-   "pos": "C",
-   "gp": 29,
-   "points": 44.5
+   "name": "Jack Quinn",
+   "nhlTeam": "BUF",
+   "pos": "R",
+   "gp": 30,
+   "points": 45.5
   },
   {
    "name": "Carter Verhaeghe",
@@ -3576,7 +3631,7 @@
    "name": "Simon Holmstrom",
    "nhlTeam": "NYI",
    "pos": "R",
-   "gp": 29,
+   "gp": 30,
    "points": 41.5
   },
   {
@@ -3594,11 +3649,11 @@
    "points": 41.5
   },
   {
-   "name": "Jack Quinn",
-   "nhlTeam": "BUF",
-   "pos": "R",
-   "gp": 29,
-   "points": 41.5
+   "name": "Cole Perfetti",
+   "nhlTeam": "WPG",
+   "pos": "C",
+   "gp": 32,
+   "points": 41.0
   },
   {
    "name": "Tomas Hertl",
@@ -3639,7 +3694,7 @@
    "name": "Drake Batherson",
    "nhlTeam": "OTT",
    "pos": "R",
-   "gp": 31,
+   "gp": 32,
    "points": 39.5
   },
   {
@@ -3664,10 +3719,31 @@
    "points": 38.0
   },
   {
-   "name": "Cole Perfetti",
-   "nhlTeam": "WPG",
+   "name": "Ryan O'Reilly",
+   "nhlTeam": "NSH",
    "pos": "C",
-   "gp": 31,
+   "gp": 30,
+   "points": 37.5
+  },
+  {
+   "name": "Evgeni Malkin",
+   "nhlTeam": "PIT",
+   "pos": "C",
+   "gp": 26,
+   "points": 37.5
+  },
+  {
+   "name": "Jake Neighbours",
+   "nhlTeam": "STL",
+   "pos": "L",
+   "gp": 30,
+   "points": 37.5
+  },
+  {
+   "name": "Nazem Kadri",
+   "nhlTeam": "COL",
+   "pos": "C",
+   "gp": 30,
    "points": 37.5
   },
   {
@@ -3676,13 +3752,6 @@
    "pos": "D",
    "gp": 30,
    "points": 36.5
-  },
-  {
-   "name": "Ryan O'Reilly",
-   "nhlTeam": "NSH",
-   "pos": "C",
-   "gp": 29,
-   "points": 36.0
   },
   {
    "name": "JJ Peterka",
@@ -3706,32 +3775,11 @@
    "points": 35.5
   },
   {
-   "name": "Evgeni Malkin",
-   "nhlTeam": "PIT",
-   "pos": "C",
-   "gp": 25,
-   "points": 35.0
-  },
-  {
    "name": "Shane Pinto",
    "nhlTeam": "OTT",
    "pos": "C",
-   "gp": 31,
+   "gp": 32,
    "points": 35.0
-  },
-  {
-   "name": "Nazem Kadri",
-   "nhlTeam": "COL",
-   "pos": "C",
-   "gp": 29,
-   "points": 35.0
-  },
-  {
-   "name": "Jake Neighbours",
-   "nhlTeam": "STL",
-   "pos": "L",
-   "gp": 29,
-   "points": 34.5
   },
   {
    "name": "Trevor Connelly",
@@ -3739,6 +3787,13 @@
    "pos": "L",
    "gp": 31,
    "points": 34.5
+  },
+  {
+   "name": "Gabriel Landeskog",
+   "nhlTeam": "COL",
+   "pos": "L",
+   "gp": 30,
+   "points": 34.0
   },
   {
    "name": "Sean Walker",
@@ -3772,14 +3827,14 @@
    "name": "Tommy Novak",
    "nhlTeam": "PIT",
    "pos": "C",
-   "gp": 29,
+   "gp": 30,
    "points": 33.5
   },
   {
    "name": "Roman Kantserov",
    "nhlTeam": "CHI",
    "pos": "R",
-   "gp": 30,
+   "gp": 31,
    "points": 33.5
   },
   {
@@ -3793,7 +3848,7 @@
    "name": "Michael Amadio",
    "nhlTeam": "OTT",
    "pos": "R",
-   "gp": 31,
+   "gp": 32,
    "points": 33.0
   },
   {
@@ -3809,13 +3864,6 @@
    "pos": "L",
    "gp": 28,
    "points": 33.0
-  },
-  {
-   "name": "William Karlsson",
-   "nhlTeam": "VGK",
-   "pos": "C",
-   "gp": 31,
-   "points": 32.5
   }
  ],
  "unmatched": [],
@@ -3826,24 +3874,9 @@
    "slot": "F"
   },
   {
-   "team": "Linton",
-   "name": "Mikhail Sergachev",
-   "slot": "D"
-  },
-  {
-   "team": "Greedo",
-   "name": "John Tavares",
-   "slot": "F"
-  },
-  {
    "team": "Marlin",
    "name": "Max Domi",
    "slot": "GOON"
-  },
-  {
-   "team": "Marlin",
-   "name": "Porter Martone",
-   "slot": "ROOKIE"
   }
  ],
  "scoring": {
