@@ -342,15 +342,35 @@ def main():
                 })
     leaders.sort(key=lambda x: x["points"], reverse=True)
 
-    # Best unrostered skaters, for waiver-wire arguments at the bar.
+    # Best unrostered players, for waiver-wire arguments at the bar. Kept per
+    # slot (not just the top N overall) so the Players page's position filter
+    # still has a deep list for D, G and goons in "Best available" mode.
     rostered = {norm(n) for n in owner}
-    free = []
+    free_sk, free_g = [], []
     for k, st in skaters.items():
         if k in rostered or st["gp"] < 1:
             continue
-        free.append({"name": st["name"], "nhlTeam": st["team"], "pos": st["pos"],
-                     "gp": st["gp"], "points": score_skater(st, rules)})
-    free.sort(key=lambda x: x["points"], reverse=True)
+        free_sk.append({"name": st["name"], "nhlTeam": st["team"], "pos": st["pos"],
+                        "slot": "D" if st["pos"] == "D" else "F", "gp": st["gp"],
+                        "points": score_skater(st, rules),
+                        "goonPoints": score_goon(st, rules)})
+    for k, st in goalies.items():
+        if k in rostered or st["gp"] < 1:
+            continue
+        free_g.append({"name": st["name"], "nhlTeam": st["team"], "pos": "G",
+                       "slot": "G", "gp": st["gp"],
+                       "points": score_goalie(st, rules), "goonPoints": 0})
+
+    def top(rows, n, key="points"):
+        return sorted(rows, key=lambda x: x[key], reverse=True)[:n]
+
+    keep = {}
+    for p in (top([p for p in free_sk if p["slot"] == "F"], 60) +
+              top([p for p in free_sk if p["slot"] == "D"], 60) +
+              top(free_g, 30) +
+              top(free_sk, 60, "goonPoints")):
+        keep[p["name"] + "|" + p["nhlTeam"]] = p
+    free = sorted(keep.values(), key=lambda x: x["points"], reverse=True)
 
     # ---- draftable player pool -------------------------------------------
     # Every NHL player, valued under BHL rules on the season just played. This
@@ -390,7 +410,7 @@ def main():
         "gamesPlayedMax": max([s["gp"] for s in skaters.values()] or [0]),
         "teams": teams_out,
         "leaders": leaders,
-        "freeAgents": free[:50],
+        "freeAgents": free,
         "unmatched": unmatched,
         "notPlayed": not_played,
         "scoring": rules,
