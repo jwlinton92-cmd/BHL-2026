@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:50:31+00:00",
+ "updated": "2026-12-11T01:14:18+00:00",
  "seasonId": 20262027,
  "seasonLabel": "2026-27",
  "gamesPlayedMax": 35,
@@ -3546,354 +3546,1795 @@
  ],
  "freeAgents": [
   {
+   "name": "Linus Ullmark",
+   "nhlTeam": "OTT",
+   "pos": "G",
+   "slot": "G",
+   "gp": 19,
+   "points": 114.6,
+   "goonPoints": 0
+  },
+  {
+   "name": "Pyotr Kochetkov",
+   "nhlTeam": "CAR",
+   "pos": "G",
+   "slot": "G",
+   "gp": 18,
+   "points": 104.7,
+   "goonPoints": 0
+  },
+  {
+   "name": "Devon Levi",
+   "nhlTeam": "EDM",
+   "pos": "G",
+   "slot": "G",
+   "gp": 19,
+   "points": 85.3,
+   "goonPoints": 0
+  },
+  {
+   "name": "Adin Hill",
+   "nhlTeam": "VGK",
+   "pos": "G",
+   "slot": "G",
+   "gp": 16,
+   "points": 84.4,
+   "goonPoints": 0
+  },
+  {
+   "name": "Stuart Skinner",
+   "nhlTeam": "WPG",
+   "pos": "G",
+   "slot": "G",
+   "gp": 22,
+   "points": 75.2,
+   "goonPoints": 0
+  },
+  {
+   "name": "Jacob Markstrom",
+   "nhlTeam": "FLA",
+   "pos": "G",
+   "slot": "G",
+   "gp": 18,
+   "points": 74.1,
+   "goonPoints": 0
+  },
+  {
+   "name": "Dylan Garand",
+   "nhlTeam": "NYR",
+   "pos": "G",
+   "slot": "G",
+   "gp": 20,
+   "points": 70.5,
+   "goonPoints": 0
+  },
+  {
+   "name": "Brandon Bussi",
+   "nhlTeam": "CAR",
+   "pos": "G",
+   "slot": "G",
+   "gp": 12,
+   "points": 70.2,
+   "goonPoints": 0
+  },
+  {
+   "name": "Carter Hart",
+   "nhlTeam": "VGK",
+   "pos": "G",
+   "slot": "G",
+   "gp": 17,
+   "points": 69.1,
+   "goonPoints": 0
+  },
+  {
+   "name": "Cam Talbot",
+   "nhlTeam": "CBJ",
+   "pos": "G",
+   "slot": "G",
+   "gp": 16,
+   "points": 67.6,
+   "goonPoints": 0
+  },
+  {
+   "name": "Leevi Merilainen",
+   "nhlTeam": "VAN",
+   "pos": "G",
+   "slot": "G",
+   "gp": 23,
+   "points": 67.4,
+   "goonPoints": 0
+  },
+  {
+   "name": "Anthony Stolarz",
+   "nhlTeam": "TOR",
+   "pos": "G",
+   "slot": "G",
+   "gp": 15,
+   "points": 66.7,
+   "goonPoints": 0
+  },
+  {
+   "name": "Darcy Kuemper",
+   "nhlTeam": "LAK",
+   "pos": "G",
+   "slot": "G",
+   "gp": 18,
+   "points": 66.4,
+   "goonPoints": 0
+  },
+  {
+   "name": "Daniil Tarasov",
+   "nhlTeam": "DET",
+   "pos": "G",
+   "slot": "G",
+   "gp": 14,
+   "points": 65.1,
+   "goonPoints": 0
+  },
+  {
    "name": "Nico Hischier",
    "nhlTeam": "NJD",
    "pos": "C",
+   "slot": "F",
    "gp": 32,
-   "points": 60.0
+   "points": 60.0,
+   "goonPoints": 2.0
   },
   {
    "name": "Vasily Podkolzin",
    "nhlTeam": "EDM",
    "pos": "R",
+   "slot": "F",
    "gp": 33,
-   "points": 56.5
+   "points": 56.5,
+   "goonPoints": 8.75
+  },
+  {
+   "name": "Tristan Jarry",
+   "nhlTeam": "EDM",
+   "pos": "G",
+   "slot": "G",
+   "gp": 12,
+   "points": 56.1,
+   "goonPoints": 0
+  },
+  {
+   "name": "Igor Shesterkin",
+   "nhlTeam": "NYR",
+   "pos": "G",
+   "slot": "G",
+   "gp": 5,
+   "points": 56.1,
+   "goonPoints": 0
+  },
+  {
+   "name": "Arturs Silovs",
+   "nhlTeam": "PIT",
+   "pos": "G",
+   "slot": "G",
+   "gp": 18,
+   "points": 55.8,
+   "goonPoints": 0
+  },
+  {
+   "name": "Joseph Woll",
+   "nhlTeam": "PHI",
+   "pos": "G",
+   "slot": "G",
+   "gp": 18,
+   "points": 55.8,
+   "goonPoints": 0
+  },
+  {
+   "name": "Dustin Wolf",
+   "nhlTeam": "CGY",
+   "pos": "G",
+   "slot": "G",
+   "gp": 18,
+   "points": 55.8,
+   "goonPoints": 0
   },
   {
    "name": "Jimmy Snuggerud",
    "nhlTeam": "STL",
    "pos": "R",
+   "slot": "F",
    "gp": 28,
-   "points": 54.5
+   "points": 54.5,
+   "goonPoints": 1.5
+  },
+  {
+   "name": "Michael DiPietro",
+   "nhlTeam": "BOS",
+   "pos": "G",
+   "slot": "G",
+   "gp": 8,
+   "points": 53.8,
+   "goonPoints": 0
+  },
+  {
+   "name": "Akira Schmid",
+   "nhlTeam": "FLA",
+   "pos": "G",
+   "slot": "G",
+   "gp": 13,
+   "points": 53.2,
+   "goonPoints": 0
+  },
+  {
+   "name": "Nico Daws",
+   "nhlTeam": "WPG",
+   "pos": "G",
+   "slot": "G",
+   "gp": 13,
+   "points": 52.7,
+   "goonPoints": 0
+  },
+  {
+   "name": "Devin Cooley",
+   "nhlTeam": "CGY",
+   "pos": "G",
+   "slot": "G",
+   "gp": 15,
+   "points": 52.3,
+   "goonPoints": 0
   },
   {
    "name": "Arseny Gritsyuk",
    "nhlTeam": "NJD",
    "pos": "R",
+   "slot": "F",
    "gp": 32,
-   "points": 52.0
+   "points": 52.0,
+   "goonPoints": 1.0
   },
   {
    "name": "Beckett Sennecke",
    "nhlTeam": "ANA",
    "pos": "R",
+   "slot": "F",
    "gp": 28,
-   "points": 51.0
+   "points": 51.0,
+   "goonPoints": 7.0
   },
   {
    "name": "Alex Tuch",
    "nhlTeam": "WSH",
    "pos": "R",
+   "slot": "F",
    "gp": 28,
-   "points": 49.5
+   "points": 49.5,
+   "goonPoints": 2.0
   },
   {
    "name": "Steven Stamkos",
    "nhlTeam": "NSH",
    "pos": "C",
+   "slot": "F",
    "gp": 31,
-   "points": 48.5
+   "points": 48.5,
+   "goonPoints": 2.5
+  },
+  {
+   "name": "Lukas Dostal",
+   "nhlTeam": "ANA",
+   "pos": "G",
+   "slot": "G",
+   "gp": 18,
+   "points": 48.5,
+   "goonPoints": 0
+  },
+  {
+   "name": "Dan Vladar",
+   "nhlTeam": "PHI",
+   "pos": "G",
+   "slot": "G",
+   "gp": 15,
+   "points": 48.4,
+   "goonPoints": 0
   },
   {
    "name": "Zach Benson",
    "nhlTeam": "BUF",
    "pos": "L",
+   "slot": "F",
    "gp": 28,
-   "points": 48.0
+   "points": 48.0,
+   "goonPoints": 7.5
+  },
+  {
+   "name": "Joey Daccord",
+   "nhlTeam": "SEA",
+   "pos": "G",
+   "slot": "G",
+   "gp": 17,
+   "points": 47.8,
+   "goonPoints": 0
   },
   {
    "name": "Brock Nelson",
    "nhlTeam": "COL",
    "pos": "C",
+   "slot": "F",
    "gp": 31,
-   "points": 47.5
+   "points": 47.5,
+   "goonPoints": 3.5
   },
   {
    "name": "Connor Brown",
    "nhlTeam": "NJD",
    "pos": "R",
+   "slot": "F",
    "gp": 24,
-   "points": 47.0
+   "points": 47.0,
+   "goonPoints": 0.0
+  },
+  {
+   "name": "Jake Allen",
+   "nhlTeam": "NJD",
+   "pos": "G",
+   "slot": "G",
+   "gp": 13,
+   "points": 46.3,
+   "goonPoints": 0
+  },
+  {
+   "name": "Alex Nedeljkovic",
+   "nhlTeam": "SJS",
+   "pos": "G",
+   "slot": "G",
+   "gp": 13,
+   "points": 46.1,
+   "goonPoints": 0
+  },
+  {
+   "name": "Philipp Grubauer",
+   "nhlTeam": "SEA",
+   "pos": "G",
+   "slot": "G",
+   "gp": 15,
+   "points": 45.8,
+   "goonPoints": 0
   },
   {
    "name": "Mikael Granlund",
    "nhlTeam": "ANA",
    "pos": "C",
+   "slot": "F",
    "gp": 31,
-   "points": 45.5
+   "points": 45.5,
+   "goonPoints": 1.5
   },
   {
    "name": "Jack Quinn",
    "nhlTeam": "BUF",
    "pos": "R",
+   "slot": "F",
    "gp": 30,
-   "points": 45.5
+   "points": 45.5,
+   "goonPoints": 3.25
   },
   {
    "name": "Carter Verhaeghe",
    "nhlTeam": "FLA",
    "pos": "C",
+   "slot": "F",
    "gp": 31,
-   "points": 45.0
+   "points": 45.0,
+   "goonPoints": 4.0
+  },
+  {
+   "name": "Sergei Murashov",
+   "nhlTeam": "PIT",
+   "pos": "G",
+   "slot": "G",
+   "gp": 13,
+   "points": 44.7,
+   "goonPoints": 0
   },
   {
    "name": "Timo Meier",
    "nhlTeam": "NJD",
    "pos": "R",
+   "slot": "F",
    "gp": 32,
-   "points": 41.5
+   "points": 41.5,
+   "goonPoints": 7.75
   },
   {
    "name": "Drake Batherson",
    "nhlTeam": "OTT",
    "pos": "R",
+   "slot": "F",
    "gp": 33,
-   "points": 41.5
+   "points": 41.5,
+   "goonPoints": 4.0
   },
   {
    "name": "Tomas Hertl",
    "nhlTeam": "VGK",
    "pos": "C",
+   "slot": "F",
    "gp": 32,
-   "points": 41.5
+   "points": 41.5,
+   "goonPoints": 2.5
   },
   {
    "name": "Cole Perfetti",
    "nhlTeam": "WPG",
    "pos": "C",
+   "slot": "F",
    "gp": 33,
-   "points": 41.0
+   "points": 41.0,
+   "goonPoints": 1.5
   },
   {
    "name": "Kent Johnson",
    "nhlTeam": "CBJ",
    "pos": "C",
+   "slot": "F",
    "gp": 28,
-   "points": 41.0
+   "points": 41.0,
+   "goonPoints": 1.5
   },
   {
    "name": "Mark Stone",
    "nhlTeam": "VGK",
    "pos": "R",
+   "slot": "F",
    "gp": 28,
-   "points": 40.5
+   "points": 40.5,
+   "goonPoints": 2.75
   },
   {
    "name": "Sam Bennett",
    "nhlTeam": "FLA",
    "pos": "C",
+   "slot": "F",
    "gp": 31,
-   "points": 40.5
+   "points": 40.5,
+   "goonPoints": 7.5
   },
   {
    "name": "Roope Hintz",
    "nhlTeam": "DAL",
    "pos": "C",
+   "slot": "F",
    "gp": 30,
-   "points": 40.0
+   "points": 40.0,
+   "goonPoints": 4.75
   },
   {
    "name": "Evgeni Malkin",
    "nhlTeam": "PIT",
    "pos": "C",
+   "slot": "F",
    "gp": 27,
-   "points": 39.5
+   "points": 39.5,
+   "goonPoints": 3.0
   },
   {
    "name": "Jake Neighbours",
    "nhlTeam": "STL",
    "pos": "L",
+   "slot": "F",
    "gp": 31,
-   "points": 39.0
+   "points": 39.0,
+   "goonPoints": 5.0
   },
   {
    "name": "Elias Lindholm",
    "nhlTeam": "BOS",
    "pos": "C",
+   "slot": "F",
    "gp": 26,
-   "points": 38.5
+   "points": 38.5,
+   "goonPoints": 2.5
   },
   {
    "name": "Alexis Lafreni\u00e8re",
    "nhlTeam": "NYR",
    "pos": "L",
+   "slot": "F",
    "gp": 31,
-   "points": 38.0
+   "points": 38.0,
+   "goonPoints": 5.0
   },
   {
    "name": "Nazem Kadri",
    "nhlTeam": "COL",
    "pos": "C",
+   "slot": "F",
    "gp": 31,
-   "points": 37.5
+   "points": 37.5,
+   "goonPoints": 6.5
   },
   {
    "name": "Luke Evangelista",
    "nhlTeam": "NJD",
    "pos": "R",
+   "slot": "F",
    "gp": 29,
-   "points": 37.5
+   "points": 37.5,
+   "goonPoints": 2.5
   },
   {
    "name": "Michael Amadio",
    "nhlTeam": "OTT",
    "pos": "R",
+   "slot": "F",
    "gp": 33,
-   "points": 37.0
+   "points": 37.0,
+   "goonPoints": 3.0
   },
   {
    "name": "Shane Pinto",
    "nhlTeam": "OTT",
    "pos": "C",
+   "slot": "F",
    "gp": 33,
-   "points": 37.0
+   "points": 37.0,
+   "goonPoints": 4.25
   },
   {
    "name": "Ryan O'Reilly",
    "nhlTeam": "NSH",
    "pos": "C",
+   "slot": "F",
    "gp": 31,
-   "points": 36.5
+   "points": 36.5,
+   "goonPoints": 4.0
   },
   {
    "name": "J.T. Miller",
    "nhlTeam": "NYR",
    "pos": "C",
+   "slot": "F",
    "gp": 31,
-   "points": 36.0
+   "points": 36.0,
+   "goonPoints": 8.75
   },
   {
    "name": "Ryan Leonard",
    "nhlTeam": "WSH",
    "pos": "R",
+   "slot": "F",
    "gp": 28,
-   "points": 36.0
+   "points": 36.0,
+   "goonPoints": 6.0
   },
   {
    "name": "Trevor Connelly",
    "nhlTeam": "VGK",
    "pos": "L",
+   "slot": "F",
    "gp": 32,
-   "points": 36.0
+   "points": 36.0,
+   "goonPoints": 1.0
   },
   {
    "name": "William Karlsson",
    "nhlTeam": "VGK",
    "pos": "C",
+   "slot": "F",
    "gp": 32,
-   "points": 35.5
+   "points": 35.5,
+   "goonPoints": 0.0
   },
   {
    "name": "Morgan Geekie",
    "nhlTeam": "BOS",
    "pos": "C",
+   "slot": "F",
    "gp": 29,
-   "points": 35.5
+   "points": 35.5,
+   "goonPoints": 3.0
   },
   {
    "name": "Tommy Novak",
    "nhlTeam": "PIT",
    "pos": "C",
+   "slot": "F",
    "gp": 31,
-   "points": 35.0
+   "points": 35.0,
+   "goonPoints": 2.0
   },
   {
    "name": "Mattias Ekholm",
    "nhlTeam": "EDM",
    "pos": "D",
+   "slot": "D",
    "gp": 31,
-   "points": 34.5
+   "points": 34.5,
+   "goonPoints": 9.0
   },
   {
    "name": "JJ Peterka",
    "nhlTeam": "BOS",
    "pos": "R",
+   "slot": "F",
    "gp": 29,
-   "points": 34.0
+   "points": 34.0,
+   "goonPoints": 1.5
   },
   {
    "name": "Boone Jenner",
    "nhlTeam": "WSH",
    "pos": "C",
+   "slot": "F",
    "gp": 28,
-   "points": 34.0
+   "points": 34.0,
+   "goonPoints": 1.0
   },
   {
    "name": "Nikolaj Ehlers",
    "nhlTeam": "CAR",
    "pos": "L",
+   "slot": "F",
    "gp": 23,
-   "points": 33.5
+   "points": 33.5,
+   "goonPoints": 0.0
   },
   {
    "name": "Alex Laferriere",
    "nhlTeam": "LAK",
    "pos": "R",
+   "slot": "F",
    "gp": 28,
-   "points": 33.5
+   "points": 33.5,
+   "goonPoints": 4.0
   },
   {
    "name": "Brock Boeser",
    "nhlTeam": "VAN",
    "pos": "R",
+   "slot": "F",
    "gp": 33,
-   "points": 33.5
+   "points": 33.5,
+   "goonPoints": 3.5
   },
   {
    "name": "Vincent Trocheck",
    "nhlTeam": "UTA",
    "pos": "C",
+   "slot": "F",
    "gp": 32,
-   "points": 33.5
+   "points": 33.5,
+   "goonPoints": 4.75
   },
   {
    "name": "Jack Roslovic",
    "nhlTeam": "TOR",
    "pos": "C",
+   "slot": "F",
    "gp": 29,
-   "points": 33.5
+   "points": 33.5,
+   "goonPoints": 3.0
   },
   {
    "name": "Matty Beniers",
    "nhlTeam": "SEA",
    "pos": "C",
+   "slot": "F",
    "gp": 29,
-   "points": 33.0
+   "points": 33.0,
+   "goonPoints": 2.0
   },
   {
    "name": "Jesper Bratt",
    "nhlTeam": "NJD",
    "pos": "L",
+   "slot": "F",
    "gp": 28,
-   "points": 33.0
+   "points": 33.0,
+   "goonPoints": 0.0
   },
   {
    "name": "Dylan Cozens",
    "nhlTeam": "OTT",
    "pos": "C",
+   "slot": "F",
    "gp": 33,
-   "points": 33.0
-  },
-  {
-   "name": "Gabriel Landeskog",
-   "nhlTeam": "COL",
-   "pos": "L",
-   "gp": 31,
-   "points": 32.5
+   "points": 33.0,
+   "goonPoints": 11.0
   },
   {
    "name": "Casey Mittelstadt",
    "nhlTeam": "BOS",
    "pos": "C",
+   "slot": "F",
    "gp": 29,
-   "points": 32.5
+   "points": 32.5,
+   "goonPoints": 3.0
   },
   {
    "name": "Matvei Michkov",
    "nhlTeam": "PHI",
    "pos": "R",
+   "slot": "F",
    "gp": 31,
-   "points": 32.5
+   "points": 32.5,
+   "goonPoints": 3.5
+  },
+  {
+   "name": "Claude Giroux",
+   "nhlTeam": "OTT",
+   "pos": "R",
+   "slot": "F",
+   "gp": 33,
+   "points": 32.0,
+   "goonPoints": 2.0
+  },
+  {
+   "name": "Gabriel Vilardi",
+   "nhlTeam": "WPG",
+   "pos": "C",
+   "slot": "F",
+   "gp": 33,
+   "points": 32.0,
+   "goonPoints": 2.5
+  },
+  {
+   "name": "Ivan Barbashev",
+   "nhlTeam": "VGK",
+   "pos": "L",
+   "slot": "F",
+   "gp": 32,
+   "points": 32.0,
+   "goonPoints": 3.0
+  },
+  {
+   "name": "Dylan Holloway",
+   "nhlTeam": "STL",
+   "pos": "L",
+   "slot": "F",
+   "gp": 31,
+   "points": 31.5,
+   "goonPoints": 0.0
+  },
+  {
+   "name": "William Nylander",
+   "nhlTeam": "TOR",
+   "pos": "R",
+   "slot": "F",
+   "gp": 32,
+   "points": 31.5,
+   "goonPoints": 1.5
+  },
+  {
+   "name": "Fraser Minten",
+   "nhlTeam": "BOS",
+   "pos": "C",
+   "slot": "F",
+   "gp": 29,
+   "points": 31.0,
+   "goonPoints": 6.0
+  },
+  {
+   "name": "Mika Zibanejad",
+   "nhlTeam": "NYR",
+   "pos": "C",
+   "slot": "F",
+   "gp": 30,
+   "points": 31.0,
+   "goonPoints": 2.5
+  },
+  {
+   "name": "Berkly Catton",
+   "nhlTeam": "SEA",
+   "pos": "C",
+   "slot": "F",
+   "gp": 24,
+   "points": 30.5,
+   "goonPoints": 3.5
+  },
+  {
+   "name": "Easton Cowan",
+   "nhlTeam": "TOR",
+   "pos": "R",
+   "slot": "F",
+   "gp": 32,
+   "points": 30.5,
+   "goonPoints": 4.5
+  },
+  {
+   "name": "Joel Farabee",
+   "nhlTeam": "CGY",
+   "pos": "L",
+   "slot": "F",
+   "gp": 32,
+   "points": 30.5,
+   "goonPoints": 4.75
+  },
+  {
+   "name": "Owen Power",
+   "nhlTeam": "BUF",
+   "pos": "D",
+   "slot": "D",
+   "gp": 30,
+   "points": 30.5,
+   "goonPoints": 3.0
+  },
+  {
+   "name": "Pavel Zacha",
+   "nhlTeam": "BOS",
+   "pos": "C",
+   "slot": "F",
+   "gp": 28,
+   "points": 29.5,
+   "goonPoints": 2.5
+  },
+  {
+   "name": "Emmitt Finnie",
+   "nhlTeam": "DET",
+   "pos": "C",
+   "slot": "F",
+   "gp": 30,
+   "points": 29.5,
+   "goonPoints": 2.0
+  },
+  {
+   "name": "Thomas Chabot",
+   "nhlTeam": "OTT",
+   "pos": "D",
+   "slot": "D",
+   "gp": 29,
+   "points": 28.0,
+   "goonPoints": 5.0
+  },
+  {
+   "name": "Tristan Luneau",
+   "nhlTeam": "ANA",
+   "pos": "D",
+   "slot": "D",
+   "gp": 32,
+   "points": 27.5,
+   "goonPoints": 1.5
+  },
+  {
+   "name": "Mattias Samuelsson",
+   "nhlTeam": "BUF",
+   "pos": "D",
+   "slot": "D",
+   "gp": 28,
+   "points": 26.5,
+   "goonPoints": 6.75
+  },
+  {
+   "name": "Justin Barron",
+   "nhlTeam": "STL",
+   "pos": "D",
+   "slot": "D",
+   "gp": 28,
+   "points": 26.5,
+   "goonPoints": 1.5
+  },
+  {
+   "name": "Brayden Schenn",
+   "nhlTeam": "NYI",
+   "pos": "C",
+   "slot": "F",
+   "gp": 30,
+   "points": 25.5,
+   "goonPoints": 9.0
+  },
+  {
+   "name": "Dylan Samberg",
+   "nhlTeam": "WPG",
+   "pos": "D",
+   "slot": "D",
+   "gp": 33,
+   "points": 24.5,
+   "goonPoints": 3.0
+  },
+  {
+   "name": "Tye Kartye",
+   "nhlTeam": "NYR",
+   "pos": "L",
+   "slot": "F",
+   "gp": 31,
+   "points": 24.5,
+   "goonPoints": 6.75
+  },
+  {
+   "name": "Will Cuylle",
+   "nhlTeam": "NYR",
+   "pos": "L",
+   "slot": "F",
+   "gp": 31,
+   "points": 23.5,
+   "goonPoints": 8.0
+  },
+  {
+   "name": "Brett Pesce",
+   "nhlTeam": "NJD",
+   "pos": "D",
+   "slot": "D",
+   "gp": 28,
+   "points": 22.5,
+   "goonPoints": 3.5
+  },
+  {
+   "name": "Josh Anderson",
+   "nhlTeam": "MTL",
+   "pos": "R",
+   "slot": "F",
+   "gp": 23,
+   "points": 22.5,
+   "goonPoints": 6.75
+  },
+  {
+   "name": "Jamie Drysdale",
+   "nhlTeam": "PHI",
+   "pos": "D",
+   "slot": "D",
+   "gp": 33,
+   "points": 22.0,
+   "goonPoints": 2.5
+  },
+  {
+   "name": "Mason Lohrei",
+   "nhlTeam": "BOS",
+   "pos": "D",
+   "slot": "D",
+   "gp": 28,
+   "points": 21.5,
+   "goonPoints": 0.5
+  },
+  {
+   "name": "Damon Severson",
+   "nhlTeam": "CBJ",
+   "pos": "D",
+   "slot": "D",
+   "gp": 26,
+   "points": 21.5,
+   "goonPoints": 5.5
+  },
+  {
+   "name": "Shea Theodore",
+   "nhlTeam": "VGK",
+   "pos": "D",
+   "slot": "D",
+   "gp": 32,
+   "points": 21.0,
+   "goonPoints": 1.0
+  },
+  {
+   "name": "K'Andre Miller",
+   "nhlTeam": "CAR",
+   "pos": "D",
+   "slot": "D",
+   "gp": 29,
+   "points": 21.0,
+   "goonPoints": 3.0
+  },
+  {
+   "name": "Jeff Malott",
+   "nhlTeam": "ANA",
+   "pos": "L",
+   "slot": "F",
+   "gp": 31,
+   "points": 21.0,
+   "goonPoints": 9.5
+  },
+  {
+   "name": "Charle-Edouard D'Astous",
+   "nhlTeam": "TBL",
+   "pos": "D",
+   "slot": "D",
+   "gp": 28,
+   "points": 20.5,
+   "goonPoints": 4.0
+  },
+  {
+   "name": "Sam Rinzel",
+   "nhlTeam": "CHI",
+   "pos": "D",
+   "slot": "D",
+   "gp": 31,
+   "points": 20.5,
+   "goonPoints": 5.0
+  },
+  {
+   "name": "Jamie Benn",
+   "nhlTeam": "DAL",
+   "pos": "L",
+   "slot": "F",
+   "gp": 30,
+   "points": 20.5,
+   "goonPoints": 6.75
+  },
+  {
+   "name": "Jonas Siegenthaler",
+   "nhlTeam": "NJD",
+   "pos": "D",
+   "slot": "D",
+   "gp": 32,
+   "points": 20.0,
+   "goonPoints": 2.0
+  },
+  {
+   "name": "Kris Letang",
+   "nhlTeam": "PIT",
+   "pos": "D",
+   "slot": "D",
+   "gp": 31,
+   "points": 20.0,
+   "goonPoints": 3.5
+  },
+  {
+   "name": "Brayden McNabb",
+   "nhlTeam": "VGK",
+   "pos": "D",
+   "slot": "D",
+   "gp": 32,
+   "points": 19.5,
+   "goonPoints": 3.5
+  },
+  {
+   "name": "Neal Pionk",
+   "nhlTeam": "WPG",
+   "pos": "D",
+   "slot": "D",
+   "gp": 33,
+   "points": 19.5,
+   "goonPoints": 4.0
+  },
+  {
+   "name": "Jared Spurgeon",
+   "nhlTeam": "MIN",
+   "pos": "D",
+   "slot": "D",
+   "gp": 24,
+   "points": 19.0,
+   "goonPoints": 1.5
+  },
+  {
+   "name": "Vince Dunn",
+   "nhlTeam": "SEA",
+   "pos": "D",
+   "slot": "D",
+   "gp": 29,
+   "points": 19.0,
+   "goonPoints": 3.0
+  },
+  {
+   "name": "Brett Howden",
+   "nhlTeam": "VGK",
+   "pos": "C",
+   "slot": "F",
+   "gp": 32,
+   "points": 19.0,
+   "goonPoints": 6.5
+  },
+  {
+   "name": "Aaron Ekblad",
+   "nhlTeam": "FLA",
+   "pos": "D",
+   "slot": "D",
+   "gp": 29,
+   "points": 18.5,
+   "goonPoints": 4.0
+  },
+  {
+   "name": "Jordan Spence",
+   "nhlTeam": "OTT",
+   "pos": "D",
+   "slot": "D",
+   "gp": 33,
+   "points": 18.0,
+   "goonPoints": 4.0
+  },
+  {
+   "name": "Mason Marchment",
+   "nhlTeam": "SJS",
+   "pos": "L",
+   "slot": "F",
+   "gp": 33,
+   "points": 18.0,
+   "goonPoints": 8.75
+  },
+  {
+   "name": "Logan Mailloux",
+   "nhlTeam": "STL",
+   "pos": "D",
+   "slot": "D",
+   "gp": 14,
+   "points": 17.5,
+   "goonPoints": 0.5
+  },
+  {
+   "name": "Jayden Struble",
+   "nhlTeam": "NSH",
+   "pos": "D",
+   "slot": "D",
+   "gp": 30,
+   "points": 17.0,
+   "goonPoints": 1.75
+  },
+  {
+   "name": "Jalen Chatfield",
+   "nhlTeam": "CAR",
+   "pos": "D",
+   "slot": "D",
+   "gp": 30,
+   "points": 17.0,
+   "goonPoints": 2.0
+  },
+  {
+   "name": "Ryker Evans",
+   "nhlTeam": "SEA",
+   "pos": "D",
+   "slot": "D",
+   "gp": 29,
+   "points": 17.0,
+   "goonPoints": 4.5
+  },
+  {
+   "name": "Dmitri Simashev",
+   "nhlTeam": "UTA",
+   "pos": "D",
+   "slot": "D",
+   "gp": 32,
+   "points": 16.5,
+   "goonPoints": 3.0
+  },
+  {
+   "name": "Kaedan Korczak",
+   "nhlTeam": "PIT",
+   "pos": "D",
+   "slot": "D",
+   "gp": 31,
+   "points": 16.5,
+   "goonPoints": 3.0
+  },
+  {
+   "name": "Martin Pospisil",
+   "nhlTeam": "CGY",
+   "pos": "C",
+   "slot": "F",
+   "gp": 29,
+   "points": 16.5,
+   "goonPoints": 8.75
+  },
+  {
+   "name": "Niko Mikkola",
+   "nhlTeam": "FLA",
+   "pos": "D",
+   "slot": "D",
+   "gp": 31,
+   "points": 16.0,
+   "goonPoints": 4.5
+  },
+  {
+   "name": "Andrew Peeke",
+   "nhlTeam": "UTA",
+   "pos": "D",
+   "slot": "D",
+   "gp": 32,
+   "points": 16.0,
+   "goonPoints": 8.75
+  },
+  {
+   "name": "Stian Solberg",
+   "nhlTeam": "ANA",
+   "pos": "D",
+   "slot": "D",
+   "gp": 10,
+   "points": 16.0,
+   "goonPoints": 0.5
+  },
+  {
+   "name": "Drew Doughty",
+   "nhlTeam": "LAK",
+   "pos": "D",
+   "slot": "D",
+   "gp": 27,
+   "points": 16.0,
+   "goonPoints": 6.0
+  },
+  {
+   "name": "Tyler Kleven",
+   "nhlTeam": "OTT",
+   "pos": "D",
+   "slot": "D",
+   "gp": 32,
+   "points": 16.0,
+   "goonPoints": 4.75
+  },
+  {
+   "name": "Artem Zub",
+   "nhlTeam": "OTT",
+   "pos": "D",
+   "slot": "D",
+   "gp": 25,
+   "points": 16.0,
+   "goonPoints": 4.0
+  },
+  {
+   "name": "Fedor Svechkov",
+   "nhlTeam": "COL",
+   "pos": "C",
+   "slot": "F",
+   "gp": 27,
+   "points": 16.0,
+   "goonPoints": 7.25
+  },
+  {
+   "name": "Troy Stecher",
+   "nhlTeam": "TOR",
+   "pos": "D",
+   "slot": "D",
+   "gp": 32,
+   "points": 15.5,
+   "goonPoints": 4.25
+  },
+  {
+   "name": "Pavel Mintyukov",
+   "nhlTeam": "ANA",
+   "pos": "D",
+   "slot": "D",
+   "gp": 28,
+   "points": 15.0,
+   "goonPoints": 2.75
+  },
+  {
+   "name": "William Borgen",
+   "nhlTeam": "BOS",
+   "pos": "D",
+   "slot": "D",
+   "gp": 29,
+   "points": 15.0,
+   "goonPoints": 3.5
+  },
+  {
+   "name": "Dmitry Orlov",
+   "nhlTeam": "SJS",
+   "pos": "D",
+   "slot": "D",
+   "gp": 35,
+   "points": 15.0,
+   "goonPoints": 2.0
+  },
+  {
+   "name": "Erik Cernak",
+   "nhlTeam": "TBL",
+   "pos": "D",
+   "slot": "D",
+   "gp": 20,
+   "points": 14.5,
+   "goonPoints": 2.5
+  },
+  {
+   "name": "Jonas Brodin",
+   "nhlTeam": "MIN",
+   "pos": "D",
+   "slot": "D",
+   "gp": 33,
+   "points": 14.5,
+   "goonPoints": 4.0
+  },
+  {
+   "name": "Colton Parayko",
+   "nhlTeam": "STL",
+   "pos": "D",
+   "slot": "D",
+   "gp": 29,
+   "points": 14.0,
+   "goonPoints": 4.5
+  },
+  {
+   "name": "Matt Kiersted",
+   "nhlTeam": "MIN",
+   "pos": "D",
+   "slot": "D",
+   "gp": 24,
+   "points": 14.0,
+   "goonPoints": 1.0
+  },
+  {
+   "name": "Trevor Zegras",
+   "nhlTeam": "PHI",
+   "pos": "C",
+   "slot": "F",
+   "gp": 33,
+   "points": 14.0,
+   "goonPoints": 7.5
+  },
+  {
+   "name": "Morgan Rielly",
+   "nhlTeam": "TOR",
+   "pos": "D",
+   "slot": "D",
+   "gp": 28,
+   "points": 13.5,
+   "goonPoints": 4.0
+  },
+  {
+   "name": "Olen Zellweger",
+   "nhlTeam": "BUF",
+   "pos": "D",
+   "slot": "D",
+   "gp": 29,
+   "points": 13.5,
+   "goonPoints": 3.0
+  },
+  {
+   "name": "Olli Maatta",
+   "nhlTeam": "MIN",
+   "pos": "D",
+   "slot": "D",
+   "gp": 18,
+   "points": 12.5,
+   "goonPoints": 1.5
+  },
+  {
+   "name": "Declan Chisholm",
+   "nhlTeam": "NJD",
+   "pos": "D",
+   "slot": "D",
+   "gp": 29,
+   "points": 12.5,
+   "goonPoints": 2.5
+  },
+  {
+   "name": "Brent Burns",
+   "nhlTeam": "COL",
+   "pos": "D",
+   "slot": "D",
+   "gp": 31,
+   "points": 12.5,
+   "goonPoints": 3.5
+  },
+  {
+   "name": "Ryan Shea",
+   "nhlTeam": "EDM",
+   "pos": "D",
+   "slot": "D",
+   "gp": 33,
+   "points": 12.5,
+   "goonPoints": 1.5
+  },
+  {
+   "name": "Victor Hedman",
+   "nhlTeam": "TBL",
+   "pos": "D",
+   "slot": "D",
+   "gp": 24,
+   "points": 12.5,
+   "goonPoints": 0.5
+  },
+  {
+   "name": "Samuel Girard",
+   "nhlTeam": "PIT",
+   "pos": "D",
+   "slot": "D",
+   "gp": 28,
+   "points": 12.5,
+   "goonPoints": 3.0
+  },
+  {
+   "name": "Jack McBain",
+   "nhlTeam": "UTA",
+   "pos": "C",
+   "slot": "F",
+   "gp": 32,
+   "points": 12.5,
+   "goonPoints": 9.25
+  },
+  {
+   "name": "Nils Lundkvist",
+   "nhlTeam": "DAL",
+   "pos": "D",
+   "slot": "D",
+   "gp": 30,
+   "points": 12.0,
+   "goonPoints": 6.0
+  },
+  {
+   "name": "Erik Gustafsson",
+   "nhlTeam": "LAK",
+   "pos": "D",
+   "slot": "D",
+   "gp": 16,
+   "points": 12.0,
+   "goonPoints": 1.0
+  },
+  {
+   "name": "Jack St. Ivany",
+   "nhlTeam": "WSH",
+   "pos": "D",
+   "slot": "D",
+   "gp": 21,
+   "points": 12.0,
+   "goonPoints": 1.5
+  },
+  {
+   "name": "Ryan McDonagh",
+   "nhlTeam": "TBL",
+   "pos": "D",
+   "slot": "D",
+   "gp": 29,
+   "points": 12.0,
+   "goonPoints": 1.0
+  },
+  {
+   "name": "Kaiden Guhle",
+   "nhlTeam": "MTL",
+   "pos": "D",
+   "slot": "D",
+   "gp": 23,
+   "points": 12.0,
+   "goonPoints": 5.25
+  },
+  {
+   "name": "Alexander Nikishin",
+   "nhlTeam": "CAR",
+   "pos": "D",
+   "slot": "D",
+   "gp": 11,
+   "points": 12.0,
+   "goonPoints": 2.75
+  },
+  {
+   "name": "Hampus Lindholm",
+   "nhlTeam": "BOS",
+   "pos": "D",
+   "slot": "D",
+   "gp": 29,
+   "points": 11.5,
+   "goonPoints": 7.0
+  },
+  {
+   "name": "Simon Nemec",
+   "nhlTeam": "CGY",
+   "pos": "D",
+   "slot": "D",
+   "gp": 32,
+   "points": 11.5,
+   "goonPoints": 1.5
+  },
+  {
+   "name": "Rasmus Andersson",
+   "nhlTeam": "VGK",
+   "pos": "D",
+   "slot": "D",
+   "gp": 32,
+   "points": 11.5,
+   "goonPoints": 6.0
+  },
+  {
+   "name": "Nick Cousins",
+   "nhlTeam": "OTT",
+   "pos": "C",
+   "slot": "F",
+   "gp": 29,
+   "points": 11.0,
+   "goonPoints": 13.75
+  },
+  {
+   "name": "Zack MacEwen",
+   "nhlTeam": "TOR",
+   "pos": "R",
+   "slot": "F",
+   "gp": 23,
+   "points": 10.0,
+   "goonPoints": 7.0
+  },
+  {
+   "name": "Scott Laughton",
+   "nhlTeam": "LAK",
+   "pos": "C",
+   "slot": "F",
+   "gp": 25,
+   "points": 9.0,
+   "goonPoints": 8.0
+  },
+  {
+   "name": "Jacob Trouba",
+   "nhlTeam": "SJS",
+   "pos": "D",
+   "slot": "D",
+   "gp": 31,
+   "points": 8.5,
+   "goonPoints": 7.75
+  },
+  {
+   "name": "Wyatt Kaiser",
+   "nhlTeam": "CHI",
+   "pos": "D",
+   "slot": "D",
+   "gp": 29,
+   "points": 8.5,
+   "goonPoints": 6.75
+  },
+  {
+   "name": "Jacob Middleton",
+   "nhlTeam": "CGY",
+   "pos": "D",
+   "slot": "D",
+   "gp": 32,
+   "points": 8.0,
+   "goonPoints": 8.75
+  },
+  {
+   "name": "Brandon Carlo",
+   "nhlTeam": "STL",
+   "pos": "D",
+   "slot": "D",
+   "gp": 28,
+   "points": 8.0,
+   "goonPoints": 7.75
+  },
+  {
+   "name": "Kiefer Sherwood",
+   "nhlTeam": "SJS",
+   "pos": "L",
+   "slot": "F",
+   "gp": 27,
+   "points": 8.0,
+   "goonPoints": 7.5
+  },
+  {
+   "name": "Jamie Oleksiak",
+   "nhlTeam": "VAN",
+   "pos": "D",
+   "slot": "D",
+   "gp": 31,
+   "points": 8.0,
+   "goonPoints": 6.75
+  },
+  {
+   "name": "Zayne Parekh",
+   "nhlTeam": "CGY",
+   "pos": "D",
+   "slot": "D",
+   "gp": 32,
+   "points": 8.0,
+   "goonPoints": 6.5
+  },
+  {
+   "name": "Nicolas Deslauriers",
+   "nhlTeam": "CAR",
+   "pos": "L",
+   "slot": "F",
+   "gp": 17,
+   "points": 8.0,
+   "goonPoints": 6.5
+  },
+  {
+   "name": "Jeremy Lauzon",
+   "nhlTeam": "VGK",
+   "pos": "D",
+   "slot": "D",
+   "gp": 32,
+   "points": 7.5,
+   "goonPoints": 13.0
+  },
+  {
+   "name": "Scott Sabourin",
+   "nhlTeam": "TBL",
+   "pos": "R",
+   "slot": "F",
+   "gp": 13,
+   "points": 6.0,
+   "goonPoints": 8.5
+  },
+  {
+   "name": "Mathieu Olivier",
+   "nhlTeam": "CBJ",
+   "pos": "R",
+   "slot": "F",
+   "gp": 22,
+   "points": 6.0,
+   "goonPoints": 8.0
+  },
+  {
+   "name": "Florian Xhekaj",
+   "nhlTeam": "MTL",
+   "pos": "L",
+   "slot": "F",
+   "gp": 17,
+   "points": 5.5,
+   "goonPoints": 12.25
+  },
+  {
+   "name": "Nicolas Hague",
+   "nhlTeam": "NSH",
+   "pos": "D",
+   "slot": "D",
+   "gp": 23,
+   "points": 5.5,
+   "goonPoints": 7.25
+  },
+  {
+   "name": "Brenden Dillon",
+   "nhlTeam": "NJD",
+   "pos": "D",
+   "slot": "D",
+   "gp": 19,
+   "points": 5.0,
+   "goonPoints": 9.25
+  },
+  {
+   "name": "Max Crozier",
+   "nhlTeam": "TBL",
+   "pos": "D",
+   "slot": "D",
+   "gp": 18,
+   "points": 5.0,
+   "goonPoints": 6.5
+  },
+  {
+   "name": "Hayden Hodgson",
+   "nhlTeam": "OTT",
+   "pos": "R",
+   "slot": "F",
+   "gp": 14,
+   "points": 4.5,
+   "goonPoints": 7.25
+  },
+  {
+   "name": "Darnell Nurse",
+   "nhlTeam": "SJS",
+   "pos": "D",
+   "slot": "D",
+   "gp": 34,
+   "points": 4.0,
+   "goonPoints": 8.75
+  },
+  {
+   "name": "Zack Ostapchuk",
+   "nhlTeam": "SJS",
+   "pos": "C",
+   "slot": "F",
+   "gp": 31,
+   "points": 2.5,
+   "goonPoints": 10.5
+  },
+  {
+   "name": "Nic Dowd",
+   "nhlTeam": "VGK",
+   "pos": "C",
+   "slot": "F",
+   "gp": 31,
+   "points": 2.5,
+   "goonPoints": 6.75
+  },
+  {
+   "name": "Liam O'Brien",
+   "nhlTeam": "UTA",
+   "pos": "C",
+   "slot": "F",
+   "gp": 17,
+   "points": 2.0,
+   "goonPoints": 11.25
+  },
+  {
+   "name": "Tyrel Bauer",
+   "nhlTeam": "WPG",
+   "pos": "D",
+   "slot": "D",
+   "gp": 24,
+   "points": 1.5,
+   "goonPoints": 10.5
+  },
+  {
+   "name": "Connor Murphy",
+   "nhlTeam": "EDM",
+   "pos": "D",
+   "slot": "D",
+   "gp": 33,
+   "points": 1.5,
+   "goonPoints": 9.75
+  },
+  {
+   "name": "Ben Chiarot",
+   "nhlTeam": "DET",
+   "pos": "D",
+   "slot": "D",
+   "gp": 30,
+   "points": 1.5,
+   "goonPoints": 8.5
+  },
+  {
+   "name": "Barclay Goodrow",
+   "nhlTeam": "SJS",
+   "pos": "C",
+   "slot": "F",
+   "gp": 34,
+   "points": 1.5,
+   "goonPoints": 7.0
+  },
+  {
+   "name": "Jeff Viel",
+   "nhlTeam": "TBL",
+   "pos": "L",
+   "slot": "F",
+   "gp": 26,
+   "points": 1.0,
+   "goonPoints": 9.75
+  },
+  {
+   "name": "Trent Frederic",
+   "nhlTeam": "EDM",
+   "pos": "C",
+   "slot": "F",
+   "gp": 30,
+   "points": 1.0,
+   "goonPoints": 7.75
+  },
+  {
+   "name": "Luke Schenn",
+   "nhlTeam": "VAN",
+   "pos": "D",
+   "slot": "D",
+   "gp": 21,
+   "points": 0.5,
+   "goonPoints": 8.25
+  },
+  {
+   "name": "Drew O'Connor",
+   "nhlTeam": "VAN",
+   "pos": "L",
+   "slot": "F",
+   "gp": 33,
+   "points": -0.5,
+   "goonPoints": 8.5
+  },
+  {
+   "name": "Dillon Boucher",
+   "nhlTeam": "CHI",
+   "pos": "L",
+   "slot": "F",
+   "gp": 9,
+   "points": -0.5,
+   "goonPoints": 7.25
+  },
+  {
+   "name": "Ross Johnston",
+   "nhlTeam": "STL",
+   "pos": "L",
+   "slot": "F",
+   "gp": 18,
+   "points": -1.0,
+   "goonPoints": 9.0
+  },
+  {
+   "name": "Garnet Hathaway",
+   "nhlTeam": "FLA",
+   "pos": "R",
+   "slot": "F",
+   "gp": 26,
+   "points": -2.0,
+   "goonPoints": 9.0
+  },
+  {
+   "name": "Ty Dellandrea",
+   "nhlTeam": "SJS",
+   "pos": "C",
+   "slot": "F",
+   "gp": 25,
+   "points": -2.0,
+   "goonPoints": 6.5
+  },
+  {
+   "name": "Bokondji Imama",
+   "nhlTeam": "FLA",
+   "pos": "L",
+   "slot": "F",
+   "gp": 29,
+   "points": -4.0,
+   "goonPoints": 10.75
+  },
+  {
+   "name": "Erik Gudbranson",
+   "nhlTeam": "CBJ",
+   "pos": "D",
+   "slot": "D",
+   "gp": 21,
+   "points": -4.5,
+   "goonPoints": 7.75
   }
  ],
  "unmatched": [],
