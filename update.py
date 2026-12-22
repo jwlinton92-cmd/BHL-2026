@@ -16,6 +16,7 @@ import re
 import sys
 import time
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
@@ -53,6 +54,11 @@ def fetch_json(url: str, tries: int = 4):
             req = urllib.request.Request(url, headers=UA)
             with urllib.request.urlopen(req, timeout=45) as r:
                 return json.loads(r.read().decode("utf-8"))
+        except urllib.error.HTTPError as exc:
+            body = exc.read().decode("utf-8", "replace")[:300]
+            last = f"{exc} {body}"
+            if 400 <= exc.code < 500:
+                break  # the request itself is wrong; retrying won't help
         except Exception as exc:  # noqa: BLE001
             last = exc
             wait = 2 ** attempt
@@ -71,20 +77,30 @@ def season_filter(season_id: int) -> str:
     return f"gameTypeId=2 and seasonId<={season_id} and seasonId>={season_id}"
 
 
+def summary_url(endpoint: str, season_id: int, start: int, limit: int) -> str:
+    """URL for a stats/rest summary report, in the form the NHL's own stats
+    site sends: these six parameters, in this order, with a sort, spaces as
+    %20. Since Dec 2026 the API refuses other shapes (no sort, other order,
+    limit over 100) with 400 "Unsupported request"."""
+    sort = json.dumps([{"property": "playerId", "direction": "ASC"}],
+                      separators=(",", ":"))
+    params = [
+        ("isAggregate", "false"),
+        ("isGame", "false"),
+        ("sort", sort),
+        ("start", str(start)),
+        ("limit", str(limit)),
+        ("cayenneExp", season_filter(season_id)),
+    ]
+    query = "&".join(f"{k}={urllib.parse.quote(v, safe='=:,')}" for k, v in params)
+    return f"{NHL_STATS}/{endpoint}/summary?{query}"
+
+
 def fetch_all(endpoint: str, season_id: int):
     """Page through a stats/rest summary endpoint for a full season."""
     rows, start = [], 0
     while True:
-        params = {
-            "isAggregate": "false",
-            "isGame": "false",
-            # Stable order, so paging 100 at a time can't skip or repeat players.
-            "sort": json.dumps([{"property": "playerId", "direction": "ASC"}]),
-            "start": str(start),
-            "limit": str(PAGE),
-            "cayenneExp": season_filter(season_id),
-        }
-        url = f"{NHL_STATS}/{endpoint}/summary?" + urllib.parse.urlencode(params)
+        url = summary_url(endpoint, season_id, start, PAGE)
         payload = fetch_json(url)
         batch = payload.get("data", [])
         rows.extend(batch)
@@ -112,16 +128,7 @@ def resolve_season() -> int:
         y = now.year if now.month >= 9 else now.year - 1
         current = int(f"{y}{y + 1}")
 
-    # urlencode the query — the cayenneExp filter contains spaces, which a raw
-    # f-string leaves in the URL and urllib then rejects as control characters.
-    probe_params = urllib.parse.urlencode({
-        "isAggregate": "false",
-        "isGame": "false",
-        "start": "0",
-        "limit": "1",
-        "cayenneExp": season_filter(current),
-    })
-    probe = fetch_json(f"{NHL_STATS}/skater/summary?{probe_params}")
+    probe = fetch_json(summary_url("skater", current, 0, 1))
     if probe.get("total", 0) > 0:
         log(f"season: {current} (live)")
         return current
