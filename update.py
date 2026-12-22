@@ -61,6 +61,16 @@ def fetch_json(url: str, tries: int = 4):
     raise RuntimeError(f"failed to fetch {url}: {last}")
 
 
+def season_filter(season_id: int) -> str:
+    """Regular-season filter for one season.
+
+    Since Dec 17, 2026 the NHL stats API answers 400 "Unsupported request
+    (SEASON)" to an exact match (seasonId=X), so ask for the one-season range
+    X..X instead, which it still accepts.
+    """
+    return f"gameTypeId=2 and seasonId<={season_id} and seasonId>={season_id}"
+
+
 def fetch_all(endpoint: str, season_id: int):
     """Page through a stats/rest summary endpoint for a full season."""
     rows, start = [], 0
@@ -68,9 +78,11 @@ def fetch_all(endpoint: str, season_id: int):
         params = {
             "isAggregate": "false",
             "isGame": "false",
+            # Stable order, so paging 100 at a time can't skip or repeat players.
+            "sort": json.dumps([{"property": "playerId", "direction": "ASC"}]),
             "start": str(start),
             "limit": str(PAGE),
-            "cayenneExp": f"seasonId={season_id} and gameTypeId=2",
+            "cayenneExp": season_filter(season_id),
         }
         url = f"{NHL_STATS}/{endpoint}/summary?" + urllib.parse.urlencode(params)
         payload = fetch_json(url)
@@ -107,7 +119,7 @@ def resolve_season() -> int:
         "isGame": "false",
         "start": "0",
         "limit": "1",
-        "cayenneExp": f"seasonId={current} and gameTypeId=2",
+        "cayenneExp": season_filter(current),
     })
     probe = fetch_json(f"{NHL_STATS}/skater/summary?{probe_params}")
     if probe.get("total", 0) > 0:
