@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:06:20+00:00",
+ "updated": "2026-12-24T17:53:27+00:00",
  "seasonId": 20262027,
  "seasonLabel": "2026-27",
  "gamesPlayedMax": 40,
@@ -274,10 +274,10 @@
   {
    "id": "wolfe",
    "name": "Wolfe",
-   "total": 606.85,
+   "total": 607.85,
    "breakdown": {
     "forwards": 335.5,
-    "defense": 103.0,
+    "defense": 104.0,
     "goalie": 122.1,
     "goon": 17.75,
     "rookie": 28.5
@@ -397,12 +397,12 @@
      "nhlTeam": "CBJ",
      "pos": "D",
      "gp": 36,
-     "points": 52.5,
+     "points": 53.5,
      "counting": true,
      "missing": false,
      "line": {
       "G": 9,
-      "A": 24,
+      "A": 25,
       "+/-": 17,
       "GWG": 2,
       "PIM": 8,
@@ -2860,21 +2860,21 @@
    "counting": false
   },
   {
+   "name": "Zach Werenski",
+   "slot": "D",
+   "nhlTeam": "CBJ",
+   "gp": 36,
+   "points": 53.5,
+   "owner": "Wolfe",
+   "counting": true
+  },
+  {
    "name": "Cole Hutson",
    "slot": "ROOKIE",
    "nhlTeam": "WSH",
    "gp": 34,
    "points": 53.0,
    "owner": "Bizzed",
-   "counting": true
-  },
-  {
-   "name": "Zach Werenski",
-   "slot": "D",
-   "nhlTeam": "CBJ",
-   "gp": 36,
-   "points": 52.5,
-   "owner": "Wolfe",
    "counting": true
   },
   {

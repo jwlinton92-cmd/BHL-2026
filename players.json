@@ -1,6 +1,6 @@
 {
  "seasonId": 20262027,
- "updated": "2026-12-23T18:06:20+00:00",
+ "updated": "2026-12-24T17:53:27+00:00",
  "players": [
   {
    "name": "Jesper Wallstedt",
@@ -1203,6 +1203,20 @@
    "goonFp": 0
   },
   {
+   "name": "Zach Werenski",
+   "team": "CBJ",
+   "pos": "D",
+   "slot": "D",
+   "gp": 36,
+   "g": 9,
+   "a": 25,
+   "pm": 17,
+   "pim": 8,
+   "gwg": 2,
+   "fp": 53.5,
+   "goonFp": 2.0
+  },
+  {
    "name": "Alexis Lafreni\u00e8re",
    "team": "NYR",
    "pos": "L",
@@ -1242,20 +1256,6 @@
    "gaa": 2.88628,
    "fp": 52.7,
    "goonFp": 0
-  },
-  {
-   "name": "Zach Werenski",
-   "team": "CBJ",
-   "pos": "D",
-   "slot": "D",
-   "gp": 36,
-   "g": 9,
-   "a": 24,
-   "pm": 17,
-   "pim": 8,
-   "gwg": 2,
-   "fp": 52.5,
-   "goonFp": 2.0
   },
   {
    "name": "Artemi Panarin",
