@@ -1,18 +1,18 @@
 {
  "seasonId": 20262027,
- "updated": "2027-01-01T18:58:32+00:00",
+ "updated": "2027-01-02T17:30:32+00:00",
  "players": [
   {
    "name": "Jesper Wallstedt",
    "team": "MIN",
    "pos": "G",
    "slot": "G",
-   "gp": 33,
-   "w": 20,
+   "gp": 34,
+   "w": 21,
    "otl": 6,
-   "sv": 743,
-   "gaa": 2.43441,
-   "fp": 145.3,
+   "sv": 769,
+   "gaa": 2.42142,
+   "fp": 149.9,
    "goonFp": 0
   },
   {
@@ -239,6 +239,20 @@
    "goonFp": 0
   },
   {
+   "name": "Kirill Kaprizov",
+   "team": "MIN",
+   "pos": "L",
+   "slot": "F",
+   "gp": 39,
+   "g": 23,
+   "a": 37,
+   "pm": 21,
+   "pim": 8,
+   "gwg": 5,
+   "fp": 98.5,
+   "goonFp": 2.0
+  },
+  {
    "name": "Evan Bouchard",
    "team": "EDM",
    "pos": "D",
@@ -253,30 +267,42 @@
    "goonFp": 4.0
   },
   {
-   "name": "Kirill Kaprizov",
-   "team": "MIN",
-   "pos": "L",
-   "slot": "F",
-   "gp": 38,
-   "g": 23,
-   "a": 35,
-   "pm": 20,
-   "pim": 8,
-   "gwg": 5,
-   "fp": 96.0,
-   "goonFp": 2.0
-  },
-  {
    "name": "Connor Hellebuyck",
    "team": "NJD",
    "pos": "G",
    "slot": "G",
-   "gp": 23,
+   "gp": 24,
    "w": 16,
    "otl": 0,
-   "sv": 521,
-   "gaa": 2.56782,
-   "fp": 94.1,
+   "sv": 539,
+   "gaa": 2.54648,
+   "fp": 95.9,
+   "goonFp": 0
+  },
+  {
+   "name": "Joseph Woll",
+   "team": "PHI",
+   "pos": "G",
+   "slot": "G",
+   "gp": 25,
+   "w": 10,
+   "otl": 3,
+   "sv": 625,
+   "gaa": 2.84718,
+   "fp": 95.5,
+   "goonFp": 0
+  },
+  {
+   "name": "Jeremy Swayman",
+   "team": "BOS",
+   "pos": "G",
+   "slot": "G",
+   "gp": 28,
+   "w": 13,
+   "otl": 1,
+   "sv": 665,
+   "gaa": 3.2529,
+   "fp": 93.5,
    "goonFp": 0
   },
   {
@@ -290,32 +316,6 @@
    "sv": 690,
    "gaa": 3.46117,
    "fp": 92.0,
-   "goonFp": 0
-  },
-  {
-   "name": "Joseph Woll",
-   "team": "PHI",
-   "pos": "G",
-   "slot": "G",
-   "gp": 24,
-   "w": 9,
-   "otl": 3,
-   "sv": 603,
-   "gaa": 2.92434,
-   "fp": 91.3,
-   "goonFp": 0
-  },
-  {
-   "name": "Jeremy Swayman",
-   "team": "BOS",
-   "pos": "G",
-   "slot": "G",
-   "gp": 27,
-   "w": 13,
-   "otl": 1,
-   "sv": 640,
-   "gaa": 3.25941,
-   "fp": 91.0,
    "goonFp": 0
   },
   {
@@ -346,6 +346,20 @@
    "goonFp": 5.5
   },
   {
+   "name": "Cutter Gauthier",
+   "team": "ANA",
+   "pos": "L",
+   "slot": "F",
+   "gp": 41,
+   "g": 32,
+   "a": 16,
+   "pm": 1,
+   "pim": 8,
+   "gwg": 8,
+   "fp": 88.5,
+   "goonFp": 2.0
+  },
+  {
    "name": "Dustin Wolf",
    "team": "CGY",
    "pos": "G",
@@ -357,20 +371,6 @@
    "gaa": 3.23149,
    "fp": 87.5,
    "goonFp": 0
-  },
-  {
-   "name": "Cutter Gauthier",
-   "team": "ANA",
-   "pos": "L",
-   "slot": "F",
-   "gp": 40,
-   "g": 32,
-   "a": 15,
-   "pm": 0,
-   "pim": 8,
-   "gwg": 8,
-   "fp": 87.0,
-   "goonFp": 2.0
   },
   {
    "name": "Yaroslav Askarov",
@@ -416,13 +416,13 @@
    "team": "NJD",
    "pos": "C",
    "slot": "F",
-   "gp": 41,
+   "gp": 42,
    "g": 18,
-   "a": 34,
-   "pm": 17,
+   "a": 35,
+   "pm": 16,
    "pim": 4,
    "gwg": 6,
-   "fp": 84.5,
+   "fp": 85.0,
    "goonFp": 1.0
   },
   {
@@ -496,7 +496,7 @@
    "team": "MIN",
    "pos": "L",
    "slot": "F",
-   "gp": 41,
+   "gp": 42,
    "g": 19,
    "a": 27,
    "pm": 22,
@@ -564,7 +564,7 @@
    "team": "SJS",
    "pos": "C",
    "slot": "F",
-   "gp": 41,
+   "gp": 42,
    "g": 17,
    "a": 41,
    "pm": 1,
@@ -655,6 +655,33 @@
    "goonFp": 0
   },
   {
+   "name": "Filip Forsberg",
+   "team": "NSH",
+   "pos": "L",
+   "slot": "F",
+   "gp": 41,
+   "g": 15,
+   "a": 30,
+   "pm": 16,
+   "pim": 12,
+   "gwg": 4,
+   "fp": 72.0,
+   "goonFp": 3.0
+  },
+  {
+   "name": "Alex Nedeljkovic",
+   "team": "SJS",
+   "pos": "G",
+   "slot": "G",
+   "gp": 19,
+   "w": 11,
+   "otl": 1,
+   "sv": 488,
+   "gaa": 3.11879,
+   "fp": 71.8,
+   "goonFp": 0
+  },
+  {
    "name": "Arturs Silovs",
    "team": "PIT",
    "pos": "G",
@@ -666,20 +693,6 @@
    "gaa": 3.48102,
    "fp": 71.4,
    "goonFp": 0
-  },
-  {
-   "name": "Filip Forsberg",
-   "team": "NSH",
-   "pos": "L",
-   "slot": "F",
-   "gp": 40,
-   "g": 15,
-   "a": 29,
-   "pm": 16,
-   "pim": 12,
-   "gwg": 4,
-   "fp": 71.0,
-   "goonFp": 3.0
   },
   {
    "name": "Jake Guentzel",
@@ -710,6 +723,20 @@
    "goonFp": 2.0
   },
   {
+   "name": "Quinn Hughes",
+   "team": "MIN",
+   "pos": "D",
+   "slot": "D",
+   "gp": 36,
+   "g": 12,
+   "a": 35,
+   "pm": 14,
+   "pim": 14,
+   "gwg": 4,
+   "fp": 70.0,
+   "goonFp": 3.5
+  },
+  {
    "name": "Jackson Blake",
    "team": "CAR",
    "pos": "R",
@@ -722,19 +749,6 @@
    "gwg": 2,
    "fp": 69.5,
    "goonFp": 4.5
-  },
-  {
-   "name": "Alex Nedeljkovic",
-   "team": "SJS",
-   "pos": "G",
-   "slot": "G",
-   "gp": 18,
-   "w": 11,
-   "otl": 1,
-   "sv": 465,
-   "gaa": 3.1754,
-   "fp": 69.5,
-   "goonFp": 0
   },
   {
    "name": "Philipp Grubauer",
@@ -777,17 +791,31 @@
    "goonFp": 6.0
   },
   {
+   "name": "Matthew Tkachuk",
+   "team": "FLA",
+   "pos": "L",
+   "slot": "F",
+   "gp": 39,
+   "g": 12,
+   "a": 38,
+   "pm": 7,
+   "pim": 58,
+   "gwg": 1,
+   "fp": 66.5,
+   "goonFp": 14.5
+  },
+  {
    "name": "Nico Hischier",
    "team": "NJD",
    "pos": "C",
    "slot": "F",
-   "gp": 41,
+   "gp": 42,
    "g": 20,
    "a": 16,
-   "pm": 13,
+   "pm": 11,
    "pim": 13,
    "gwg": 4,
-   "fp": 66.5,
+   "fp": 65.5,
    "goonFp": 3.25
   },
   {
@@ -833,18 +861,17 @@
    "goonFp": 2.0
   },
   {
-   "name": "Arseny Gritsyuk",
-   "team": "NJD",
-   "pos": "R",
-   "slot": "F",
-   "gp": 41,
-   "g": 16,
-   "a": 22,
-   "pm": 19,
-   "pim": 6,
-   "gwg": 1,
-   "fp": 64.5,
-   "goonFp": 1.5
+   "name": "Akira Schmid",
+   "team": "FLA",
+   "pos": "G",
+   "slot": "G",
+   "gp": 16,
+   "w": 7,
+   "otl": 4,
+   "sv": 361,
+   "gaa": 2.84021,
+   "fp": 64.1,
+   "goonFp": 0
   },
   {
    "name": "Auston Matthews",
@@ -875,6 +902,20 @@
    "goonFp": 1.5
   },
   {
+   "name": "Arseny Gritsyuk",
+   "team": "NJD",
+   "pos": "R",
+   "slot": "F",
+   "gp": 42,
+   "g": 16,
+   "a": 22,
+   "pm": 17,
+   "pim": 6,
+   "gwg": 1,
+   "fp": 63.5,
+   "goonFp": 1.5
+  },
+  {
    "name": "Logan Stankoven",
    "team": "CAR",
    "pos": "C",
@@ -893,14 +934,14 @@
    "team": "ANA",
    "pos": "R",
    "slot": "F",
-   "gp": 37,
+   "gp": 38,
    "g": 18,
    "a": 23,
    "pm": 1,
-   "pim": 32,
+   "pim": 34,
    "gwg": 4,
    "fp": 63.5,
-   "goonFp": 8.0
+   "goonFp": 8.5
   },
   {
    "name": "Mark Scheifele",
@@ -917,32 +958,18 @@
    "goonFp": 4.5
   },
   {
-   "name": "Matthew Tkachuk",
+   "name": "Carter Verhaeghe",
    "team": "FLA",
-   "pos": "L",
+   "pos": "C",
    "slot": "F",
-   "gp": 38,
-   "g": 11,
-   "a": 37,
-   "pm": 6,
-   "pim": 58,
-   "gwg": 1,
+   "gp": 41,
+   "g": 17,
+   "a": 18,
+   "pm": 14,
+   "pim": 16,
+   "gwg": 4,
    "fp": 63.0,
-   "goonFp": 14.5
-  },
-  {
-   "name": "Quinn Hughes",
-   "team": "MIN",
-   "pos": "D",
-   "slot": "D",
-   "gp": 35,
-   "g": 10,
-   "a": 34,
-   "pm": 12,
-   "pim": 14,
-   "gwg": 3,
-   "fp": 63.0,
-   "goonFp": 3.5
+   "goonFp": 4.0
   },
   {
    "name": "Sergei Bobrovsky",
@@ -1017,26 +1044,26 @@
    "team": "NSH",
    "pos": "C",
    "slot": "F",
-   "gp": 40,
+   "gp": 41,
    "g": 20,
    "a": 22,
    "pm": -4,
-   "pim": 14,
+   "pim": 16,
    "gwg": 1,
    "fp": 61.0,
-   "goonFp": 3.5
+   "goonFp": 4.0
   },
   {
-   "name": "Akira Schmid",
-   "team": "FLA",
+   "name": "Sergei Murashov",
+   "team": "PIT",
    "pos": "G",
    "slot": "G",
-   "gp": 15,
-   "w": 7,
-   "otl": 3,
-   "sv": 338,
-   "gaa": 2.84419,
-   "fp": 60.8,
+   "gp": 18,
+   "w": 6,
+   "otl": 2,
+   "sv": 470,
+   "gaa": 3.31894,
+   "fp": 61.0,
    "goonFp": 0
   },
   {
@@ -1044,28 +1071,14 @@
    "team": "FLA",
    "pos": "C",
    "slot": "F",
-   "gp": 40,
+   "gp": 41,
    "g": 19,
    "a": 19,
-   "pm": 7,
+   "pm": 6,
    "pim": 14,
    "gwg": 0,
-   "fp": 60.5,
-   "goonFp": 3.5
-  },
-  {
-   "name": "Brady Tkachuk",
-   "team": "FLA",
-   "pos": "L",
-   "slot": "F",
-   "gp": 40,
-   "g": 18,
-   "a": 20,
-   "pm": 2,
-   "pim": 87,
-   "gwg": 3,
    "fp": 60.0,
-   "goonFp": 21.75
+   "goonFp": 3.5
   },
   {
    "name": "Nikita Kucherov",
@@ -1082,20 +1095,6 @@
    "goonFp": 2.0
   },
   {
-   "name": "Carter Verhaeghe",
-   "team": "FLA",
-   "pos": "C",
-   "slot": "F",
-   "gp": 40,
-   "g": 16,
-   "a": 17,
-   "pm": 13,
-   "pim": 16,
-   "gwg": 4,
-   "fp": 59.5,
-   "goonFp": 4.0
-  },
-  {
    "name": "Artemi Panarin",
    "team": "LAK",
    "pos": "L",
@@ -1108,6 +1107,20 @@
    "gwg": 1,
    "fp": 59.5,
    "goonFp": 3.5
+  },
+  {
+   "name": "Brady Tkachuk",
+   "team": "FLA",
+   "pos": "L",
+   "slot": "F",
+   "gp": 41,
+   "g": 18,
+   "a": 20,
+   "pm": 1,
+   "pim": 87,
+   "gwg": 3,
+   "fp": 59.5,
+   "goonFp": 21.75
   },
   {
    "name": "Semyon Varlamov",
@@ -1127,7 +1140,7 @@
    "team": "MIN",
    "pos": "C",
    "slot": "F",
-   "gp": 41,
+   "gp": 42,
    "g": 14,
    "a": 18,
    "pm": 18,
@@ -1169,27 +1182,14 @@
    "team": "NJD",
    "pos": "D",
    "slot": "D",
-   "gp": 40,
+   "gp": 41,
    "g": 14,
-   "a": 15,
-   "pm": 27,
+   "a": 16,
+   "pm": 26,
    "pim": 14,
    "gwg": 2,
-   "fp": 58.5,
+   "fp": 59.0,
    "goonFp": 3.5
-  },
-  {
-   "name": "Sergei Murashov",
-   "team": "PIT",
-   "pos": "G",
-   "slot": "G",
-   "gp": 17,
-   "w": 6,
-   "otl": 2,
-   "sv": 443,
-   "gaa": 3.27751,
-   "fp": 58.3,
-   "goonFp": 0
   },
   {
    "name": "Mitch Marner",
@@ -1260,6 +1260,20 @@
    "gwg": 1,
    "fp": 57.0,
    "goonFp": 4.5
+  },
+  {
+   "name": "Leo Carlsson",
+   "team": "ANA",
+   "pos": "C",
+   "slot": "F",
+   "gp": 37,
+   "g": 13,
+   "a": 29,
+   "pm": 0,
+   "pim": 8,
+   "gwg": 2,
+   "fp": 57.0,
+   "goonFp": 2.0
   },
   {
    "name": "Joey Daccord",
@@ -1394,20 +1408,6 @@
    "goonFp": 5.5
   },
   {
-   "name": "Leo Carlsson",
-   "team": "ANA",
-   "pos": "C",
-   "slot": "F",
-   "gp": 36,
-   "g": 12,
-   "a": 29,
-   "pm": -1,
-   "pim": 8,
-   "gwg": 2,
-   "fp": 54.5,
-   "goonFp": 2.0
-  },
-  {
    "name": "Brock Nelson",
    "team": "COL",
    "pos": "C",
@@ -1422,6 +1422,20 @@
    "goonFp": 4.0
   },
   {
+   "name": "Timo Meier",
+   "team": "NJD",
+   "pos": "R",
+   "slot": "F",
+   "gp": 42,
+   "g": 17,
+   "a": 13,
+   "pm": 8,
+   "pim": 42,
+   "gwg": 3,
+   "fp": 54.0,
+   "goonFp": 10.5
+  },
+  {
    "name": "Cale Makar",
    "team": "COL",
    "pos": "D",
@@ -1434,6 +1448,33 @@
    "gwg": 1,
    "fp": 53.5,
    "goonFp": 1.0
+  },
+  {
+   "name": "Drew Commesso",
+   "team": "CHI",
+   "pos": "G",
+   "slot": "G",
+   "gp": 9,
+   "w": 4,
+   "otl": 0,
+   "sv": 205,
+   "gaa": 2.47729,
+   "fp": 53.5,
+   "goonFp": 0
+  },
+  {
+   "name": "Mikael Granlund",
+   "team": "ANA",
+   "pos": "C",
+   "slot": "F",
+   "gp": 41,
+   "g": 11,
+   "a": 30,
+   "pm": 0,
+   "pim": 10,
+   "gwg": 1,
+   "fp": 53.0,
+   "goonFp": 2.5
   },
   {
    "name": "Mark Stone",
@@ -1478,6 +1519,20 @@
    "goonFp": 5.0
   },
   {
+   "name": "David Pastrnak",
+   "team": "BOS",
+   "pos": "R",
+   "slot": "F",
+   "gp": 35,
+   "g": 12,
+   "a": 28,
+   "pm": -1,
+   "pim": 20,
+   "gwg": 1,
+   "fp": 52.5,
+   "goonFp": 5.0
+  },
+  {
    "name": "Adrian Kempe",
    "team": "LAK",
    "pos": "R",
@@ -1490,20 +1545,6 @@
    "gwg": 0,
    "fp": 52.5,
    "goonFp": 8.5
-  },
-  {
-   "name": "Timo Meier",
-   "team": "NJD",
-   "pos": "R",
-   "slot": "F",
-   "gp": 41,
-   "g": 16,
-   "a": 13,
-   "pm": 9,
-   "pim": 42,
-   "gwg": 3,
-   "fp": 52.5,
-   "goonFp": 10.5
   },
   {
    "name": "Jake Allen",
@@ -1628,46 +1669,46 @@
    "goonFp": 0
   },
   {
-   "name": "David Pastrnak",
-   "team": "BOS",
-   "pos": "R",
+   "name": "Blake Coleman",
+   "team": "MIN",
+   "pos": "L",
    "slot": "F",
-   "gp": 34,
-   "g": 12,
-   "a": 27,
-   "pm": -2,
-   "pim": 20,
-   "gwg": 1,
+   "gp": 42,
+   "g": 14,
+   "a": 12,
+   "pm": 14,
+   "pim": 26,
+   "gwg": 4,
    "fp": 51.0,
-   "goonFp": 5.0
+   "goonFp": 6.5
   },
   {
    "name": "Seth Jones",
    "team": "FLA",
    "pos": "D",
    "slot": "D",
-   "gp": 40,
+   "gp": 41,
    "g": 7,
    "a": 31,
-   "pm": 7,
+   "pm": 8,
    "pim": 18,
    "gwg": 2,
-   "fp": 50.5,
+   "fp": 51.0,
    "goonFp": 4.5
   },
   {
-   "name": "Mikael Granlund",
-   "team": "ANA",
+   "name": "Sam Bennett",
+   "team": "FLA",
    "pos": "C",
    "slot": "F",
-   "gp": 40,
-   "g": 11,
-   "a": 28,
-   "pm": -2,
-   "pim": 10,
-   "gwg": 1,
+   "gp": 41,
+   "g": 14,
+   "a": 14,
+   "pm": 12,
+   "pim": 34,
+   "gwg": 2,
    "fp": 50.0,
-   "goonFp": 2.5
+   "goonFp": 8.5
   },
   {
    "name": "Alex DeBrincat",
@@ -1688,7 +1729,7 @@
    "team": "SJS",
    "pos": "C",
    "slot": "F",
-   "gp": 43,
+   "gp": 44,
    "g": 19,
    "a": 17,
    "pm": -12,
@@ -1726,18 +1767,18 @@
    "goonFp": 2.5
   },
   {
-   "name": "Blake Coleman",
-   "team": "MIN",
-   "pos": "L",
-   "slot": "F",
+   "name": "Roman Josi",
+   "team": "NSH",
+   "pos": "D",
+   "slot": "D",
    "gp": 41,
-   "g": 14,
-   "a": 11,
-   "pm": 12,
-   "pim": 26,
-   "gwg": 4,
+   "g": 9,
+   "a": 31,
+   "pm": -2,
+   "pim": 18,
+   "gwg": 1,
    "fp": 49.0,
-   "goonFp": 6.5
+   "goonFp": 4.5
   },
   {
    "name": "Kent Johnson",
@@ -1758,7 +1799,7 @@
    "team": "NJD",
    "pos": "R",
    "slot": "F",
-   "gp": 33,
+   "gp": 34,
    "g": 14,
    "a": 11,
    "pm": 13,
@@ -1766,20 +1807,6 @@
    "gwg": 3,
    "fp": 48.5,
    "goonFp": 0.0
-  },
-  {
-   "name": "Sam Bennett",
-   "team": "FLA",
-   "pos": "C",
-   "slot": "F",
-   "gp": 40,
-   "g": 14,
-   "a": 13,
-   "pm": 11,
-   "pim": 32,
-   "gwg": 2,
-   "fp": 48.5,
-   "goonFp": 8.0
   },
   {
    "name": "Seth Jarvis",
@@ -1794,20 +1821,6 @@
    "gwg": 0,
    "fp": 48.0,
    "goonFp": 3.75
-  },
-  {
-   "name": "Roman Josi",
-   "team": "NSH",
-   "pos": "D",
-   "slot": "D",
-   "gp": 40,
-   "g": 9,
-   "a": 30,
-   "pm": -3,
-   "pim": 18,
-   "gwg": 1,
-   "fp": 47.5,
-   "goonFp": 4.5
   },
   {
    "name": "J.T. Miller",
@@ -1838,6 +1851,20 @@
    "goonFp": 3.5
   },
   {
+   "name": "JJ Peterka",
+   "team": "BOS",
+   "pos": "R",
+   "slot": "F",
+   "gp": 41,
+   "g": 12,
+   "a": 19,
+   "pm": 5,
+   "pim": 6,
+   "gwg": 2,
+   "fp": 47.5,
+   "goonFp": 1.5
+  },
+  {
    "name": "Matty Beniers",
    "team": "SEA",
    "pos": "C",
@@ -1850,20 +1877,6 @@
    "gwg": 2,
    "fp": 47.5,
    "goonFp": 2.0
-  },
-  {
-   "name": "Ivar Stenberg",
-   "team": "SJS",
-   "pos": "L",
-   "slot": "F",
-   "gp": 42,
-   "g": 15,
-   "a": 19,
-   "pm": -9,
-   "pim": 12,
-   "gwg": 3,
-   "fp": 47.5,
-   "goonFp": 3.0
   },
   {
    "name": "Ville Husso",
@@ -1907,6 +1920,20 @@
    "goonFp": 8.0
   },
   {
+   "name": "Ivar Stenberg",
+   "team": "SJS",
+   "pos": "L",
+   "slot": "F",
+   "gp": 43,
+   "g": 15,
+   "a": 19,
+   "pm": -10,
+   "pim": 12,
+   "gwg": 3,
+   "fp": 47.0,
+   "goonFp": 3.0
+  },
+  {
    "name": "Cole Perfetti",
    "team": "WPG",
    "pos": "C",
@@ -1946,20 +1973,6 @@
    "gwg": 1,
    "fp": 46.0,
    "goonFp": 0.0
-  },
-  {
-   "name": "JJ Peterka",
-   "team": "BOS",
-   "pos": "R",
-   "slot": "F",
-   "gp": 40,
-   "g": 12,
-   "a": 18,
-   "pm": 4,
-   "pim": 6,
-   "gwg": 2,
-   "fp": 46.0,
-   "goonFp": 1.5
   },
   {
    "name": "Ryan Leonard",
@@ -2030,6 +2043,19 @@
    "gwg": 2,
    "fp": 45.5,
    "goonFp": 3.0
+  },
+  {
+   "name": "Justus Annunen",
+   "team": "NSH",
+   "pos": "G",
+   "slot": "G",
+   "gp": 13,
+   "w": 7,
+   "otl": 2,
+   "sv": 293,
+   "gaa": 3.51039,
+   "fp": 45.3,
+   "goonFp": 0
   },
   {
    "name": "Jordan Binnington",
@@ -2141,20 +2167,6 @@
    "goonFp": 0
   },
   {
-   "name": "Luke Evangelista",
-   "team": "NJD",
-   "pos": "R",
-   "slot": "F",
-   "gp": 38,
-   "g": 9,
-   "a": 20,
-   "pm": 11,
-   "pim": 22,
-   "gwg": 0,
-   "fp": 43.5,
-   "goonFp": 5.5
-  },
-  {
    "name": "Charlie Coyle",
    "team": "CBJ",
    "pos": "C",
@@ -2252,6 +2264,20 @@
    "goonFp": 1.0
   },
   {
+   "name": "Luke Evangelista",
+   "team": "NJD",
+   "pos": "R",
+   "slot": "F",
+   "gp": 39,
+   "g": 9,
+   "a": 20,
+   "pm": 9,
+   "pim": 22,
+   "gwg": 0,
+   "fp": 42.5,
+   "goonFp": 5.5
+  },
+  {
    "name": "Boone Jenner",
    "team": "WSH",
    "pos": "C",
@@ -2322,6 +2348,20 @@
    "goonFp": 1.5
   },
   {
+   "name": "Matvei Michkov",
+   "team": "PHI",
+   "pos": "R",
+   "slot": "F",
+   "gp": 39,
+   "g": 16,
+   "a": 13,
+   "pm": -9,
+   "pim": 18,
+   "gwg": 1,
+   "fp": 41.5,
+   "goonFp": 4.5
+  },
+  {
    "name": "Nazem Kadri",
    "team": "COL",
    "pos": "C",
@@ -2364,11 +2404,25 @@
    "goonFp": 3.0
   },
   {
+   "name": "Morgan Geekie",
+   "team": "BOS",
+   "pos": "C",
+   "slot": "F",
+   "gp": 41,
+   "g": 12,
+   "a": 22,
+   "pm": -12,
+   "pim": 19,
+   "gwg": 1,
+   "fp": 41.0,
+   "goonFp": 4.75
+  },
+  {
    "name": "Denver Barkey",
    "team": "PHI",
    "pos": "C",
    "slot": "F",
-   "gp": 37,
+   "gp": 38,
    "g": 9,
    "a": 17,
    "pm": 6,
@@ -2418,20 +2472,6 @@
    "goonFp": 13.25
   },
   {
-   "name": "Morgan Geekie",
-   "team": "BOS",
-   "pos": "C",
-   "slot": "F",
-   "gp": 40,
-   "g": 12,
-   "a": 22,
-   "pm": -13,
-   "pim": 19,
-   "gwg": 1,
-   "fp": 40.5,
-   "goonFp": 4.75
-  },
-  {
    "name": "Brandon Hagel",
    "team": "TBL",
    "pos": "L",
@@ -2444,33 +2484,6 @@
    "gwg": 2,
    "fp": 40.0,
    "goonFp": 1.5
-  },
-  {
-   "name": "Matvei Michkov",
-   "team": "PHI",
-   "pos": "R",
-   "slot": "F",
-   "gp": 38,
-   "g": 16,
-   "a": 12,
-   "pm": -10,
-   "pim": 18,
-   "gwg": 1,
-   "fp": 40.0,
-   "goonFp": 4.5
-  },
-  {
-   "name": "Justus Annunen",
-   "team": "NSH",
-   "pos": "G",
-   "slot": "G",
-   "gp": 12,
-   "w": 6,
-   "otl": 2,
-   "sv": 258,
-   "gaa": 3.59281,
-   "fp": 39.8,
-   "goonFp": 0
   },
   {
    "name": "Jordan Martinook",
@@ -2529,20 +2542,6 @@
    "goonFp": 11.5
   },
   {
-   "name": "Tommy Novak",
-   "team": "PIT",
-   "pos": "C",
-   "slot": "F",
-   "gp": 40,
-   "g": 14,
-   "a": 11,
-   "pm": -2,
-   "pim": 10,
-   "gwg": 1,
-   "fp": 39.0,
-   "goonFp": 2.5
-  },
-  {
    "name": "Morgan Barron",
    "team": "WPG",
    "pos": "C",
@@ -2561,7 +2560,7 @@
    "team": "ANA",
    "pos": "D",
    "slot": "D",
-   "gp": 41,
+   "gp": 42,
    "g": 3,
    "a": 37,
    "pm": -8,
@@ -2627,6 +2626,34 @@
    "goonFp": 1.5
   },
   {
+   "name": "Pavel Zacha",
+   "team": "BOS",
+   "pos": "C",
+   "slot": "F",
+   "gp": 40,
+   "g": 10,
+   "a": 19,
+   "pm": -7,
+   "pim": 14,
+   "gwg": 3,
+   "fp": 38.5,
+   "goonFp": 3.5
+  },
+  {
+   "name": "Tommy Novak",
+   "team": "PIT",
+   "pos": "C",
+   "slot": "F",
+   "gp": 41,
+   "g": 14,
+   "a": 11,
+   "pm": -3,
+   "pim": 10,
+   "gwg": 1,
+   "fp": 38.5,
+   "goonFp": 2.5
+  },
+  {
    "name": "Easton Cowan",
    "team": "TOR",
    "pos": "R",
@@ -2669,20 +2696,6 @@
    "goonFp": 6.25
   },
   {
-   "name": "Pavel Zacha",
-   "team": "BOS",
-   "pos": "C",
-   "slot": "F",
-   "gp": 39,
-   "g": 10,
-   "a": 19,
-   "pm": -8,
-   "pim": 14,
-   "gwg": 3,
-   "fp": 38.0,
-   "goonFp": 3.5
-  },
-  {
    "name": "Brock Boeser",
    "team": "VAN",
    "pos": "R",
@@ -2697,34 +2710,6 @@
    "goonFp": 3.5
   },
   {
-   "name": "Casey Mittelstadt",
-   "team": "BOS",
-   "pos": "C",
-   "slot": "F",
-   "gp": 40,
-   "g": 12,
-   "a": 11,
-   "pm": 4,
-   "pim": 16,
-   "gwg": 1,
-   "fp": 38.0,
-   "goonFp": 4.0
-  },
-  {
-   "name": "Fraser Minten",
-   "team": "BOS",
-   "pos": "C",
-   "slot": "F",
-   "gp": 40,
-   "g": 13,
-   "a": 9,
-   "pm": 2,
-   "pim": 33,
-   "gwg": 2,
-   "fp": 38.0,
-   "goonFp": 8.25
-  },
-  {
    "name": "Mattias Ekholm",
    "team": "EDM",
    "pos": "D",
@@ -2737,6 +2722,48 @@
    "gwg": 0,
    "fp": 37.5,
    "goonFp": 9.5
+  },
+  {
+   "name": "Casey Mittelstadt",
+   "team": "BOS",
+   "pos": "C",
+   "slot": "F",
+   "gp": 41,
+   "g": 12,
+   "a": 11,
+   "pm": 3,
+   "pim": 16,
+   "gwg": 1,
+   "fp": 37.5,
+   "goonFp": 4.0
+  },
+  {
+   "name": "Tristan Luneau",
+   "team": "ANA",
+   "pos": "D",
+   "slot": "D",
+   "gp": 42,
+   "g": 7,
+   "a": 17,
+   "pm": 11,
+   "pim": 10,
+   "gwg": 1,
+   "fp": 37.5,
+   "goonFp": 2.5
+  },
+  {
+   "name": "Fraser Minten",
+   "team": "BOS",
+   "pos": "C",
+   "slot": "F",
+   "gp": 41,
+   "g": 13,
+   "a": 9,
+   "pm": 1,
+   "pim": 33,
+   "gwg": 2,
+   "fp": 37.5,
+   "goonFp": 8.25
   },
   {
    "name": "Kaapo Kakko",
@@ -2785,7 +2812,7 @@
    "team": "PHI",
    "pos": "C",
    "slot": "F",
-   "gp": 41,
+   "gp": 42,
    "g": 10,
    "a": 15,
    "pm": -2,
@@ -2826,7 +2853,7 @@
    "team": "MIN",
    "pos": "R",
    "slot": "F",
-   "gp": 40,
+   "gp": 41,
    "g": 13,
    "a": 11,
    "pm": -5,
@@ -2906,19 +2933,6 @@
    "goonFp": 2.5
   },
   {
-   "name": "Drew Commesso",
-   "team": "CHI",
-   "pos": "G",
-   "slot": "G",
-   "gp": 8,
-   "w": 3,
-   "otl": 0,
-   "sv": 177,
-   "gaa": 2.54476,
-   "fp": 33.7,
-   "goonFp": 0
-  },
-  {
    "name": "Pavel Buchnevich",
    "team": "STL",
    "pos": "L",
@@ -2947,32 +2961,45 @@
    "goonFp": 11.5
   },
   {
-   "name": "Tristan Luneau",
-   "team": "ANA",
-   "pos": "D",
-   "slot": "D",
-   "gp": 41,
-   "g": 6,
-   "a": 17,
-   "pm": 9,
-   "pim": 10,
-   "gwg": 0,
-   "fp": 33.5,
-   "goonFp": 2.5
-  },
-  {
-   "name": "Tyler Toffoli",
-   "team": "SJS",
-   "pos": "C",
+   "name": "Bobby Brink",
+   "team": "MIN",
+   "pos": "R",
    "slot": "F",
    "gp": 42,
-   "g": 12,
-   "a": 11,
-   "pm": -4,
-   "pim": 10,
-   "gwg": 0,
-   "fp": 33.0,
-   "goonFp": 2.5
+   "g": 9,
+   "a": 13,
+   "pm": 3,
+   "pim": 14,
+   "gwg": 1,
+   "fp": 33.5,
+   "goonFp": 3.5
+  },
+  {
+   "name": "Tyson Foerster",
+   "team": "PHI",
+   "pos": "R",
+   "slot": "F",
+   "gp": 41,
+   "g": 11,
+   "a": 10,
+   "pm": 1,
+   "pim": 20,
+   "gwg": 1,
+   "fp": 33.5,
+   "goonFp": 5.0
+  },
+  {
+   "name": "Laurent Brossoit",
+   "team": "ANA",
+   "pos": "G",
+   "slot": "G",
+   "gp": 9,
+   "w": 6,
+   "otl": 1,
+   "sv": 205,
+   "gaa": 3.02822,
+   "fp": 33.5,
+   "goonFp": 0
   },
   {
    "name": "Gabriel Landeskog",
@@ -2993,7 +3020,7 @@
    "team": "NJD",
    "pos": "L",
    "slot": "F",
-   "gp": 36,
+   "gp": 37,
    "g": 4,
    "a": 22,
    "pm": 4,
@@ -3087,32 +3114,18 @@
    "goonFp": 3.5
   },
   {
-   "name": "James Hagens",
-   "team": "BOS",
+   "name": "Tyler Toffoli",
+   "team": "SJS",
    "pos": "C",
    "slot": "F",
-   "gp": 32,
-   "g": 9,
+   "gp": 43,
+   "g": 12,
    "a": 11,
-   "pm": 7,
-   "pim": 4,
+   "pm": -6,
+   "pim": 10,
    "gwg": 0,
-   "fp": 32.5,
-   "goonFp": 1.0
-  },
-  {
-   "name": "Sidney Crosby",
-   "team": "PIT",
-   "pos": "C",
-   "slot": "F",
-   "gp": 40,
-   "g": 14,
-   "a": 14,
-   "pm": -22,
-   "pim": 22,
-   "gwg": 1,
    "fp": 32.0,
-   "goonFp": 5.5
+   "goonFp": 2.5
   },
   {
    "name": "K'Andre Miller",
@@ -3129,6 +3142,34 @@
    "goonFp": 4.0
   },
   {
+   "name": "James Hagens",
+   "team": "BOS",
+   "pos": "C",
+   "slot": "F",
+   "gp": 33,
+   "g": 9,
+   "a": 11,
+   "pm": 6,
+   "pim": 4,
+   "gwg": 0,
+   "fp": 32.0,
+   "goonFp": 1.0
+  },
+  {
+   "name": "Sidney Crosby",
+   "team": "PIT",
+   "pos": "C",
+   "slot": "F",
+   "gp": 41,
+   "g": 14,
+   "a": 14,
+   "pm": -23,
+   "pim": 22,
+   "gwg": 1,
+   "fp": 31.5,
+   "goonFp": 5.5
+  },
+  {
    "name": "Viktor Arvidsson",
    "team": "DET",
    "pos": "L",
@@ -3141,6 +3182,20 @@
    "gwg": 1,
    "fp": 31.5,
    "goonFp": 2.0
+  },
+  {
+   "name": "Nils Hoglander",
+   "team": "NSH",
+   "pos": "L",
+   "slot": "F",
+   "gp": 41,
+   "g": 8,
+   "a": 6,
+   "pm": 17,
+   "pim": 12,
+   "gwg": 1,
+   "fp": 31.5,
+   "goonFp": 3.0
   },
   {
    "name": "Tye Kartye",
@@ -3185,20 +3240,6 @@
    "goonFp": 3.0
   },
   {
-   "name": "Erik Karlsson",
-   "team": "PIT",
-   "pos": "D",
-   "slot": "D",
-   "gp": 40,
-   "g": 6,
-   "a": 27,
-   "pm": -18,
-   "pim": 14,
-   "gwg": 1,
-   "fp": 31.0,
-   "goonFp": 3.5
-  },
-  {
    "name": "Jaccob Slavin",
    "team": "CAR",
    "pos": "D",
@@ -3241,25 +3282,25 @@
    "goonFp": 2.5
   },
   {
-   "name": "Bobby Brink",
-   "team": "MIN",
-   "pos": "R",
+   "name": "Anton Lundell",
+   "team": "FLA",
+   "pos": "C",
    "slot": "F",
-   "gp": 41,
-   "g": 8,
-   "a": 13,
-   "pm": 2,
-   "pim": 14,
-   "gwg": 1,
+   "gp": 40,
+   "g": 12,
+   "a": 8,
+   "pm": -6,
+   "pim": 19,
+   "gwg": 2,
    "fp": 31.0,
-   "goonFp": 3.5
+   "goonFp": 4.75
   },
   {
    "name": "Roman Kantserov",
    "team": "CHI",
    "pos": "R",
    "slot": "F",
-   "gp": 38,
+   "gp": 39,
    "g": 15,
    "a": 12,
    "pm": -24,
@@ -3283,18 +3324,32 @@
    "goonFp": 1.0
   },
   {
-   "name": "Tyson Foerster",
-   "team": "PHI",
-   "pos": "R",
-   "slot": "F",
-   "gp": 40,
-   "g": 10,
-   "a": 10,
-   "pm": 1,
-   "pim": 20,
-   "gwg": 0,
+   "name": "Erik Karlsson",
+   "team": "PIT",
+   "pos": "D",
+   "slot": "D",
+   "gp": 41,
+   "g": 6,
+   "a": 27,
+   "pm": -19,
+   "pim": 14,
+   "gwg": 1,
    "fp": 30.5,
-   "goonFp": 5.0
+   "goonFp": 3.5
+  },
+  {
+   "name": "Frank Nazar",
+   "team": "CHI",
+   "pos": "C",
+   "slot": "F",
+   "gp": 37,
+   "g": 15,
+   "a": 11,
+   "pm": -23,
+   "pim": 27,
+   "gwg": 1,
+   "fp": 30.5,
+   "goonFp": 6.75
   },
   {
    "name": "Juraj Slafkovsk\u00fd",
@@ -3465,20 +3520,6 @@
    "goonFp": 3.5
   },
   {
-   "name": "Nils Hoglander",
-   "team": "NSH",
-   "pos": "L",
-   "slot": "F",
-   "gp": 40,
-   "g": 7,
-   "a": 6,
-   "pm": 17,
-   "pim": 12,
-   "gwg": 1,
-   "fp": 29.5,
-   "goonFp": 3.0
-  },
-  {
    "name": "Thomas Harley",
    "team": "DAL",
    "pos": "D",
@@ -3519,6 +3560,20 @@
    "gwg": 0,
    "fp": 29.0,
    "goonFp": 0.0
+  },
+  {
+   "name": "Danila Yurov",
+   "team": "MIN",
+   "pos": "R",
+   "slot": "F",
+   "gp": 36,
+   "g": 10,
+   "a": 5,
+   "pm": 6,
+   "pim": 13,
+   "gwg": 1,
+   "fp": 29.0,
+   "goonFp": 3.25
   },
   {
    "name": "Gavin McKenna",
@@ -3581,7 +3636,7 @@
    "team": "NJD",
    "pos": "C",
    "slot": "F",
-   "gp": 39,
+   "gp": 40,
    "g": 8,
    "a": 8,
    "pm": 5,
@@ -3591,18 +3646,18 @@
    "goonFp": 1.0
   },
   {
-   "name": "Anton Lundell",
-   "team": "FLA",
-   "pos": "C",
+   "name": "Judd Caulfield",
+   "team": "ANA",
+   "pos": "R",
    "slot": "F",
-   "gp": 39,
-   "g": 11,
-   "a": 8,
-   "pm": -7,
-   "pim": 19,
-   "gwg": 2,
+   "gp": 40,
+   "g": 10,
+   "a": 10,
+   "pm": -5,
+   "pim": 6,
+   "gwg": 1,
    "fp": 28.5,
-   "goonFp": 4.75
+   "goonFp": 1.5
   },
   {
    "name": "Oliver Kapanen",
@@ -3617,19 +3672,6 @@
    "gwg": 0,
    "fp": 28.5,
    "goonFp": 2.0
-  },
-  {
-   "name": "Laurent Brossoit",
-   "team": "ANA",
-   "pos": "G",
-   "slot": "G",
-   "gp": 8,
-   "w": 5,
-   "otl": 1,
-   "sv": 174,
-   "gaa": 3.28444,
-   "fp": 28.4,
-   "goonFp": 0
   },
   {
    "name": "Ilya Nabokov",
@@ -3671,6 +3713,34 @@
    "gwg": 0,
    "fp": 28.0,
    "goonFp": 8.0
+  },
+  {
+   "name": "Noah Cates",
+   "team": "PHI",
+   "pos": "L",
+   "slot": "F",
+   "gp": 42,
+   "g": 8,
+   "a": 9,
+   "pm": 2,
+   "pim": 15,
+   "gwg": 2,
+   "fp": 28.0,
+   "goonFp": 3.75
+  },
+  {
+   "name": "Jamie Drysdale",
+   "team": "PHI",
+   "pos": "D",
+   "slot": "D",
+   "gp": 42,
+   "g": 3,
+   "a": 19,
+   "pm": 6,
+   "pim": 10,
+   "gwg": 0,
+   "fp": 28.0,
+   "goonFp": 2.5
   },
   {
    "name": "Liam Ohgren",
@@ -3770,18 +3840,18 @@
    "goonFp": 3.0
   },
   {
-   "name": "Jamie Drysdale",
-   "team": "PHI",
-   "pos": "D",
-   "slot": "D",
+   "name": "Marat Khusnutdinov",
+   "team": "BOS",
+   "pos": "C",
+   "slot": "F",
    "gp": 41,
-   "g": 3,
-   "a": 19,
-   "pm": 5,
-   "pim": 10,
-   "gwg": 0,
+   "g": 8,
+   "a": 6,
+   "pm": 7,
+   "pim": 8,
+   "gwg": 2,
    "fp": 27.5,
-   "goonFp": 2.5
+   "goonFp": 2.0
   },
   {
    "name": "Ryan Winterton",
@@ -3798,25 +3868,11 @@
    "goonFp": 3.25
   },
   {
-   "name": "Frank Nazar",
-   "team": "CHI",
-   "pos": "C",
-   "slot": "F",
-   "gp": 36,
-   "g": 15,
-   "a": 9,
-   "pm": -25,
-   "pim": 25,
-   "gwg": 1,
-   "fp": 27.5,
-   "goonFp": 6.25
-  },
-  {
    "name": "Travis Konecny",
    "team": "PHI",
    "pos": "R",
    "slot": "F",
-   "gp": 31,
+   "gp": 32,
    "g": 8,
    "a": 11,
    "pm": -4,
@@ -3866,6 +3922,20 @@
    "gwg": 1,
    "fp": 26.5,
    "goonFp": 6.75
+  },
+  {
+   "name": "Matthew Poitras",
+   "team": "BOS",
+   "pos": "C",
+   "slot": "F",
+   "gp": 35,
+   "g": 8,
+   "a": 6,
+   "pm": 7,
+   "pim": 6,
+   "gwg": 1,
+   "fp": 26.5,
+   "goonFp": 1.5
   },
   {
    "name": "Gabe Perreault",
@@ -3952,46 +4022,18 @@
    "goonFp": 3.0
   },
   {
-   "name": "Matthew Poitras",
-   "team": "BOS",
-   "pos": "C",
-   "slot": "F",
-   "gp": 34,
-   "g": 8,
-   "a": 6,
-   "pm": 6,
-   "pim": 6,
-   "gwg": 1,
-   "fp": 26.0,
-   "goonFp": 1.5
-  },
-  {
-   "name": "Danila Yurov",
+   "name": "Ryan Hartman",
    "team": "MIN",
    "pos": "R",
    "slot": "F",
-   "gp": 35,
-   "g": 9,
-   "a": 5,
-   "pm": 4,
-   "pim": 13,
-   "gwg": 1,
-   "fp": 26.0,
-   "goonFp": 3.25
-  },
-  {
-   "name": "Noah Cates",
-   "team": "PHI",
-   "pos": "L",
-   "slot": "F",
-   "gp": 41,
+   "gp": 42,
    "g": 7,
-   "a": 9,
-   "pm": 1,
-   "pim": 15,
-   "gwg": 2,
+   "a": 12,
+   "pm": -1,
+   "pim": 19,
+   "gwg": 0,
    "fp": 25.5,
-   "goonFp": 3.75
+   "goonFp": 4.75
   },
   {
    "name": "Kirill Marchenko",
@@ -4036,6 +4078,20 @@
    "goonFp": 2.0
   },
   {
+   "name": "Alexander Kerfoot",
+   "team": "NSH",
+   "pos": "C",
+   "slot": "F",
+   "gp": 41,
+   "g": 6,
+   "a": 12,
+   "pm": 0,
+   "pim": 10,
+   "gwg": 1,
+   "fp": 25.0,
+   "goonFp": 2.5
+  },
+  {
    "name": "Shea Theodore",
    "team": "VGK",
    "pos": "D",
@@ -4048,34 +4104,6 @@
    "gwg": 1,
    "fp": 25.0,
    "goonFp": 2.0
-  },
-  {
-   "name": "Ryan Hartman",
-   "team": "MIN",
-   "pos": "R",
-   "slot": "F",
-   "gp": 41,
-   "g": 7,
-   "a": 12,
-   "pm": -2,
-   "pim": 19,
-   "gwg": 0,
-   "fp": 25.0,
-   "goonFp": 4.75
-  },
-  {
-   "name": "Ross Colton",
-   "team": "NSH",
-   "pos": "C",
-   "slot": "F",
-   "gp": 39,
-   "g": 10,
-   "a": 4,
-   "pm": -4,
-   "pim": 14,
-   "gwg": 3,
-   "fp": 25.0,
-   "goonFp": 3.5
   },
   {
    "name": "Jonatan Berggren",
@@ -4092,18 +4120,18 @@
    "goonFp": 3.0
   },
   {
-   "name": "Marat Khusnutdinov",
-   "team": "BOS",
-   "pos": "C",
-   "slot": "F",
-   "gp": 40,
-   "g": 7,
-   "a": 6,
-   "pm": 6,
-   "pim": 8,
-   "gwg": 2,
+   "name": "Stian Solberg",
+   "team": "ANA",
+   "pos": "D",
+   "slot": "D",
+   "gp": 20,
+   "g": 4,
+   "a": 10,
+   "pm": 14,
+   "pim": 10,
+   "gwg": 0,
    "fp": 25.0,
-   "goonFp": 2.0
+   "goonFp": 2.5
   },
   {
    "name": "Charlie Lindgren",
@@ -4123,7 +4151,7 @@
    "team": "FLA",
    "pos": "C",
    "slot": "F",
-   "gp": 38,
+   "gp": 39,
    "g": 5,
    "a": 8,
    "pm": 9,
@@ -4131,6 +4159,20 @@
    "gwg": 2,
    "fp": 24.5,
    "goonFp": 1.5
+  },
+  {
+   "name": "Ross Colton",
+   "team": "NSH",
+   "pos": "C",
+   "slot": "F",
+   "gp": 40,
+   "g": 10,
+   "a": 4,
+   "pm": -5,
+   "pim": 14,
+   "gwg": 3,
+   "fp": 24.5,
+   "goonFp": 3.5
   },
   {
    "name": "Josh Norris",
@@ -4173,20 +4215,6 @@
    "gwg": 1,
    "fp": 24.5,
    "goonFp": 5.25
-  },
-  {
-   "name": "Judd Caulfield",
-   "team": "ANA",
-   "pos": "R",
-   "slot": "F",
-   "gp": 39,
-   "g": 9,
-   "a": 9,
-   "pm": -7,
-   "pim": 6,
-   "gwg": 1,
-   "fp": 24.5,
-   "goonFp": 1.5
   },
   {
    "name": "Moritz Seider",
@@ -4245,6 +4273,20 @@
    "goonFp": 1.5
   },
   {
+   "name": "Shane Wright",
+   "team": "NSH",
+   "pos": "C",
+   "slot": "F",
+   "gp": 41,
+   "g": 6,
+   "a": 7,
+   "pm": 7,
+   "pim": 12,
+   "gwg": 2,
+   "fp": 24.5,
+   "goonFp": 3.0
+  },
+  {
    "name": "Brayden McNabb",
    "team": "VGK",
    "pos": "D",
@@ -4299,6 +4341,20 @@
    "gwg": 2,
    "fp": 24.0,
    "goonFp": 3.5
+  },
+  {
+   "name": "Kiefer Sherwood",
+   "team": "SJS",
+   "pos": "L",
+   "slot": "F",
+   "gp": 36,
+   "g": 8,
+   "a": 8,
+   "pm": -2,
+   "pim": 51,
+   "gwg": 1,
+   "fp": 24.0,
+   "goonFp": 12.75
   },
   {
    "name": "Yegor Sharangovich",
@@ -4361,28 +4417,28 @@
    "team": "MIN",
    "pos": "C",
    "slot": "F",
-   "gp": 40,
+   "gp": 41,
    "g": 7,
    "a": 6,
    "pm": 5,
-   "pim": 32,
+   "pim": 34,
    "gwg": 1,
    "fp": 23.5,
-   "goonFp": 8.0
+   "goonFp": 8.5
   },
   {
-   "name": "Charlie McAvoy",
-   "team": "BOS",
-   "pos": "D",
-   "slot": "D",
-   "gp": 34,
-   "g": 4,
-   "a": 20,
-   "pm": -9,
-   "pim": 38,
-   "gwg": 0,
+   "name": "Mason Marchment",
+   "team": "SJS",
+   "pos": "L",
+   "slot": "F",
+   "gp": 42,
+   "g": 10,
+   "a": 10,
+   "pm": -19,
+   "pim": 39,
+   "gwg": 3,
    "fp": 23.5,
-   "goonFp": 9.5
+   "goonFp": 9.75
   },
   {
    "name": "Artem Zub",
@@ -4399,48 +4455,6 @@
    "goonFp": 5.0
   },
   {
-   "name": "Shane Wright",
-   "team": "NSH",
-   "pos": "C",
-   "slot": "F",
-   "gp": 40,
-   "g": 6,
-   "a": 6,
-   "pm": 7,
-   "pim": 10,
-   "gwg": 2,
-   "fp": 23.5,
-   "goonFp": 2.5
-  },
-  {
-   "name": "Stian Solberg",
-   "team": "ANA",
-   "pos": "D",
-   "slot": "D",
-   "gp": 19,
-   "g": 4,
-   "a": 10,
-   "pm": 11,
-   "pim": 10,
-   "gwg": 0,
-   "fp": 23.5,
-   "goonFp": 2.5
-  },
-  {
-   "name": "Ben Kindel",
-   "team": "PIT",
-   "pos": "C",
-   "slot": "F",
-   "gp": 37,
-   "g": 7,
-   "a": 15,
-   "pm": -13,
-   "pim": 6,
-   "gwg": 1,
-   "fp": 23.5,
-   "goonFp": 1.5
-  },
-  {
    "name": "Mikael Backlund",
    "team": "CGY",
    "pos": "C",
@@ -4449,6 +4463,20 @@
    "g": 7,
    "a": 11,
    "pm": -4,
+   "pim": 8,
+   "gwg": 0,
+   "fp": 23.0,
+   "goonFp": 2.0
+  },
+  {
+   "name": "Jared Spurgeon",
+   "team": "MIN",
+   "pos": "D",
+   "slot": "D",
+   "gp": 33,
+   "g": 3,
+   "a": 11,
+   "pm": 12,
    "pim": 8,
    "gwg": 0,
    "fp": 23.0,
@@ -4497,32 +4525,18 @@
    "goonFp": 3.5
   },
   {
-   "name": "Alexander Kerfoot",
-   "team": "NSH",
+   "name": "Teuvo Teravainen",
+   "team": "CHI",
    "pos": "C",
    "slot": "F",
-   "gp": 40,
-   "g": 5,
-   "a": 12,
-   "pm": 0,
-   "pim": 10,
+   "gp": 35,
+   "g": 6,
+   "a": 11,
+   "pm": -2,
+   "pim": 4,
    "gwg": 1,
    "fp": 23.0,
-   "goonFp": 2.5
-  },
-  {
-   "name": "Aleksander Barkov",
-   "team": "FLA",
-   "pos": "C",
-   "slot": "F",
-   "gp": 18,
-   "g": 5,
-   "a": 11,
-   "pm": 4,
-   "pim": 8,
-   "gwg": 0,
-   "fp": 23.0,
-   "goonFp": 2.0
+   "goonFp": 1.0
   },
   {
    "name": "Jake Evans",
@@ -4537,6 +4551,20 @@
    "gwg": 3,
    "fp": 23.0,
    "goonFp": 1.0
+  },
+  {
+   "name": "Charlie McAvoy",
+   "team": "BOS",
+   "pos": "D",
+   "slot": "D",
+   "gp": 35,
+   "g": 4,
+   "a": 20,
+   "pm": -10,
+   "pim": 38,
+   "gwg": 0,
+   "fp": 23.0,
+   "goonFp": 9.5
   },
   {
    "name": "Barrett Hayton",
@@ -4581,6 +4609,20 @@
    "goonFp": 3.0
   },
   {
+   "name": "Oliver Moore",
+   "team": "CHI",
+   "pos": "C",
+   "slot": "F",
+   "gp": 37,
+   "g": 8,
+   "a": 7,
+   "pm": -4,
+   "pim": 10,
+   "gwg": 2,
+   "fp": 23.0,
+   "goonFp": 2.5
+  },
+  {
    "name": "Dmitri Simashev",
    "team": "UTA",
    "pos": "D",
@@ -4623,11 +4665,25 @@
    "goonFp": 3.5
   },
   {
+   "name": "Aleksander Barkov",
+   "team": "FLA",
+   "pos": "C",
+   "slot": "F",
+   "gp": 19,
+   "g": 5,
+   "a": 11,
+   "pm": 3,
+   "pim": 8,
+   "gwg": 0,
+   "fp": 22.5,
+   "goonFp": 2.0
+  },
+  {
    "name": "Nick Robertson",
    "team": "PIT",
    "pos": "L",
    "slot": "F",
-   "gp": 29,
+   "gp": 30,
    "g": 7,
    "a": 5,
    "pm": 3,
@@ -4679,20 +4735,6 @@
    "goonFp": 3.0
   },
   {
-   "name": "Teuvo Teravainen",
-   "team": "CHI",
-   "pos": "C",
-   "slot": "F",
-   "gp": 34,
-   "g": 6,
-   "a": 10,
-   "pm": -2,
-   "pim": 4,
-   "gwg": 1,
-   "fp": 22.0,
-   "goonFp": 1.0
-  },
-  {
    "name": "Oliver Bjorkstrand",
    "team": "NYR",
    "pos": "R",
@@ -4707,18 +4749,18 @@
    "goonFp": 1.25
   },
   {
-   "name": "Mason Marchment",
-   "team": "SJS",
-   "pos": "L",
-   "slot": "F",
+   "name": "Niko Mikkola",
+   "team": "FLA",
+   "pos": "D",
+   "slot": "D",
    "gp": 41,
-   "g": 10,
-   "a": 9,
-   "pm": -20,
-   "pim": 39,
-   "gwg": 3,
+   "g": 4,
+   "a": 7,
+   "pm": 12,
+   "pim": 22,
+   "gwg": 1,
    "fp": 22.0,
-   "goonFp": 9.75
+   "goonFp": 5.5
   },
   {
    "name": "Linus Karlsson",
@@ -4735,6 +4777,20 @@
    "goonFp": 5.5
   },
   {
+   "name": "Trevor Zegras",
+   "team": "PHI",
+   "pos": "C",
+   "slot": "F",
+   "gp": 42,
+   "g": 7,
+   "a": 13,
+   "pm": -12,
+   "pim": 34,
+   "gwg": 1,
+   "fp": 22.0,
+   "goonFp": 8.5
+  },
+  {
    "name": "Tyler Kleven",
    "team": "OTT",
    "pos": "D",
@@ -4749,25 +4805,81 @@
    "goonFp": 6.75
   },
   {
-   "name": "Ville Koivunen",
-   "team": "PIT",
-   "pos": "R",
-   "slot": "F",
-   "gp": 36,
+   "name": "Adam Wilsby",
+   "team": "NSH",
+   "pos": "D",
+   "slot": "D",
+   "gp": 41,
+   "g": 3,
+   "a": 14,
+   "pm": 4,
+   "pim": 12,
+   "gwg": 0,
+   "fp": 22.0,
+   "goonFp": 3.0
+  },
+  {
+   "name": "Mason Lohrei",
+   "team": "BOS",
+   "pos": "D",
+   "slot": "D",
+   "gp": 40,
    "g": 4,
-   "a": 13,
-   "pm": 0,
+   "a": 11,
+   "pm": 2,
+   "pim": 4,
+   "gwg": 2,
+   "fp": 22.0,
+   "goonFp": 1.0
+  },
+  {
+   "name": "Michael Misa",
+   "team": "SJS",
+   "pos": "C",
+   "slot": "F",
+   "gp": 41,
+   "g": 7,
+   "a": 12,
+   "pm": -10,
    "pim": 10,
    "gwg": 1,
    "fp": 22.0,
    "goonFp": 2.5
   },
   {
+   "name": "Ben Kindel",
+   "team": "PIT",
+   "pos": "C",
+   "slot": "F",
+   "gp": 38,
+   "g": 7,
+   "a": 15,
+   "pm": -16,
+   "pim": 6,
+   "gwg": 1,
+   "fp": 22.0,
+   "goonFp": 1.5
+  },
+  {
+   "name": "Dmitry Orlov",
+   "team": "SJS",
+   "pos": "D",
+   "slot": "D",
+   "gp": 44,
+   "g": 4,
+   "a": 21,
+   "pm": -15,
+   "pim": 12,
+   "gwg": 0,
+   "fp": 21.5,
+   "goonFp": 3.0
+  },
+  {
    "name": "Dougie Hamilton",
    "team": "NJD",
    "pos": "D",
    "slot": "D",
-   "gp": 41,
+   "gp": 42,
    "g": 3,
    "a": 15,
    "pm": 1,
@@ -4795,7 +4907,7 @@
    "team": "NSH",
    "pos": "R",
    "slot": "F",
-   "gp": 33,
+   "gp": 34,
    "g": 10,
    "a": 5,
    "pm": -9,
@@ -4823,7 +4935,7 @@
    "team": "NJD",
    "pos": "D",
    "slot": "D",
-   "gp": 41,
+   "gp": 42,
    "g": 1,
    "a": 13,
    "pm": 13,
@@ -4889,20 +5001,6 @@
    "goonFp": 3.0
   },
   {
-   "name": "Kiefer Sherwood",
-   "team": "SJS",
-   "pos": "L",
-   "slot": "F",
-   "gp": 35,
-   "g": 7,
-   "a": 8,
-   "pm": -3,
-   "pim": 51,
-   "gwg": 1,
-   "fp": 21.5,
-   "goonFp": 12.75
-  },
-  {
    "name": "Jesperi Kotkaniemi",
    "team": "CAR",
    "pos": "C",
@@ -4917,18 +5015,18 @@
    "goonFp": 2.5
   },
   {
-   "name": "Trevor Zegras",
-   "team": "PHI",
+   "name": "Connor Dewar",
+   "team": "PIT",
    "pos": "C",
    "slot": "F",
    "gp": 41,
-   "g": 7,
-   "a": 13,
-   "pm": -13,
-   "pim": 32,
-   "gwg": 1,
+   "g": 3,
+   "a": 12,
+   "pm": 7,
+   "pim": 6,
+   "gwg": 0,
    "fp": 21.5,
-   "goonFp": 8.0
+   "goonFp": 1.5
   },
   {
    "name": "Ilya Mikheyev",
@@ -4957,48 +5055,6 @@
    "gwg": 0,
    "fp": 21.5,
    "goonFp": 1.0
-  },
-  {
-   "name": "Adam Wilsby",
-   "team": "NSH",
-   "pos": "D",
-   "slot": "D",
-   "gp": 40,
-   "g": 3,
-   "a": 14,
-   "pm": 3,
-   "pim": 12,
-   "gwg": 0,
-   "fp": 21.5,
-   "goonFp": 3.0
-  },
-  {
-   "name": "Mason Lohrei",
-   "team": "BOS",
-   "pos": "D",
-   "slot": "D",
-   "gp": 39,
-   "g": 4,
-   "a": 11,
-   "pm": 1,
-   "pim": 4,
-   "gwg": 2,
-   "fp": 21.5,
-   "goonFp": 1.0
-  },
-  {
-   "name": "Dmitry Orlov",
-   "team": "SJS",
-   "pos": "D",
-   "slot": "D",
-   "gp": 43,
-   "g": 4,
-   "a": 21,
-   "pm": -16,
-   "pim": 12,
-   "gwg": 0,
-   "fp": 21.0,
-   "goonFp": 3.0
   },
   {
    "name": "MacKenzie Weegar",
@@ -5085,11 +5141,25 @@
    "goonFp": 5.75
   },
   {
+   "name": "Ville Koivunen",
+   "team": "PIT",
+   "pos": "R",
+   "slot": "F",
+   "gp": 37,
+   "g": 4,
+   "a": 13,
+   "pm": -2,
+   "pim": 10,
+   "gwg": 1,
+   "fp": 21.0,
+   "goonFp": 2.5
+  },
+  {
    "name": "Sandis Vilmanis",
    "team": "FLA",
    "pos": "L",
    "slot": "F",
-   "gp": 36,
+   "gp": 37,
    "g": 5,
    "a": 7,
    "pm": 4,
@@ -5097,20 +5167,6 @@
    "gwg": 2,
    "fp": 21.0,
    "goonFp": 3.5
-  },
-  {
-   "name": "Michael Misa",
-   "team": "SJS",
-   "pos": "C",
-   "slot": "F",
-   "gp": 40,
-   "g": 7,
-   "a": 11,
-   "pm": -10,
-   "pim": 10,
-   "gwg": 1,
-   "fp": 21.0,
-   "goonFp": 2.5
   },
   {
    "name": "Alex Ovechkin",
@@ -5131,7 +5187,7 @@
    "team": "ANA",
    "pos": "L",
    "slot": "F",
-   "gp": 41,
+   "gp": 42,
    "g": 7,
    "a": 9,
    "pm": -5,
@@ -5155,20 +5211,6 @@
    "goonFp": 7.0
   },
   {
-   "name": "Jacob Trouba",
-   "team": "SJS",
-   "pos": "D",
-   "slot": "D",
-   "gp": 39,
-   "g": 5,
-   "a": 12,
-   "pm": -3,
-   "pim": 33,
-   "gwg": 0,
-   "fp": 20.5,
-   "goonFp": 8.25
-  },
-  {
    "name": "Darren Raddysh",
    "team": "TOR",
    "pos": "D",
@@ -5181,20 +5223,6 @@
    "gwg": 0,
    "fp": 20.5,
    "goonFp": 3.5
-  },
-  {
-   "name": "Niko Mikkola",
-   "team": "FLA",
-   "pos": "D",
-   "slot": "D",
-   "gp": 40,
-   "g": 4,
-   "a": 6,
-   "pm": 11,
-   "pim": 22,
-   "gwg": 1,
-   "fp": 20.5,
-   "goonFp": 5.5
   },
   {
    "name": "Charle-Edouard D'Astous",
@@ -5267,20 +5295,6 @@
    "goonFp": 1.0
   },
   {
-   "name": "Aaron Ekblad",
-   "team": "FLA",
-   "pos": "D",
-   "slot": "D",
-   "gp": 38,
-   "g": 3,
-   "a": 12,
-   "pm": 2,
-   "pim": 28,
-   "gwg": 1,
-   "fp": 20.0,
-   "goonFp": 7.0
-  },
-  {
    "name": "Alex Iafallo",
    "team": "WPG",
    "pos": "L",
@@ -5309,6 +5323,20 @@
    "goonFp": 4.75
   },
   {
+   "name": "Jayden Struble",
+   "team": "NSH",
+   "pos": "D",
+   "slot": "D",
+   "gp": 40,
+   "g": 6,
+   "a": 5,
+   "pm": 4,
+   "pim": 9,
+   "gwg": 1,
+   "fp": 20.0,
+   "goonFp": 2.25
+  },
+  {
    "name": "Drew Doughty",
    "team": "LAK",
    "pos": "D",
@@ -5321,20 +5349,6 @@
    "gwg": 1,
    "fp": 19.5,
    "goonFp": 7.5
-  },
-  {
-   "name": "Jared Spurgeon",
-   "team": "MIN",
-   "pos": "D",
-   "slot": "D",
-   "gp": 32,
-   "g": 2,
-   "a": 10,
-   "pm": 11,
-   "pim": 8,
-   "gwg": 0,
-   "fp": 19.5,
-   "goonFp": 2.0
   },
   {
    "name": "Jean-Gabriel Pageau",
@@ -5351,18 +5365,18 @@
    "goonFp": 1.0
   },
   {
-   "name": "Alexander Wennberg",
+   "name": "Jacob Trouba",
    "team": "SJS",
-   "pos": "C",
-   "slot": "F",
-   "gp": 31,
-   "g": 4,
-   "a": 13,
-   "pm": -3,
-   "pim": 10,
+   "pos": "D",
+   "slot": "D",
+   "gp": 40,
+   "g": 5,
+   "a": 12,
+   "pm": -5,
+   "pim": 33,
    "gwg": 0,
    "fp": 19.5,
-   "goonFp": 2.5
+   "goonFp": 8.25
   },
   {
    "name": "Jared McCann",
@@ -5407,20 +5421,6 @@
    "goonFp": 5.0
   },
   {
-   "name": "Jayden Struble",
-   "team": "NSH",
-   "pos": "D",
-   "slot": "D",
-   "gp": 39,
-   "g": 6,
-   "a": 4,
-   "pm": 5,
-   "pim": 9,
-   "gwg": 1,
-   "fp": 19.5,
-   "goonFp": 2.25
-  },
-  {
    "name": "Noah Ostlund",
    "team": "BUF",
    "pos": "C",
@@ -5433,6 +5433,34 @@
    "gwg": 1,
    "fp": 19.5,
    "goonFp": 2.0
+  },
+  {
+   "name": "Alexander Wennberg",
+   "team": "SJS",
+   "pos": "C",
+   "slot": "F",
+   "gp": 32,
+   "g": 4,
+   "a": 13,
+   "pm": -4,
+   "pim": 10,
+   "gwg": 0,
+   "fp": 19.0,
+   "goonFp": 2.5
+  },
+  {
+   "name": "Aaron Ekblad",
+   "team": "FLA",
+   "pos": "D",
+   "slot": "D",
+   "gp": 39,
+   "g": 3,
+   "a": 12,
+   "pm": 0,
+   "pim": 28,
+   "gwg": 1,
+   "fp": 19.0,
+   "goonFp": 7.0
   },
   {
    "name": "Filip Hronek",
@@ -5467,7 +5495,7 @@
    "team": "PHI",
    "pos": "R",
    "slot": "F",
-   "gp": 26,
+   "gp": 27,
    "g": 7,
    "a": 6,
    "pm": -2,
@@ -5519,20 +5547,6 @@
    "goonFp": 2.75
   },
   {
-   "name": "Gustav Forsling",
-   "team": "FLA",
-   "pos": "D",
-   "slot": "D",
-   "gp": 39,
-   "g": 4,
-   "a": 6,
-   "pm": 7,
-   "pim": 14,
-   "gwg": 1,
-   "fp": 18.5,
-   "goonFp": 3.5
-  },
-  {
    "name": "Mathew Barzal",
    "team": "NYI",
    "pos": "C",
@@ -5575,18 +5589,18 @@
    "goonFp": 2.5
   },
   {
-   "name": "Connor Dewar",
-   "team": "PIT",
+   "name": "Ryan Poehling",
+   "team": "ANA",
    "pos": "C",
    "slot": "F",
-   "gp": 40,
-   "g": 3,
-   "a": 10,
-   "pm": 5,
-   "pim": 6,
-   "gwg": 0,
+   "gp": 20,
+   "g": 5,
+   "a": 6,
+   "pm": 3,
+   "pim": 4,
+   "gwg": 1,
    "fp": 18.5,
-   "goonFp": 1.5
+   "goonFp": 1.0
   },
   {
    "name": "Pavel Dorofeyev",
@@ -5603,6 +5617,20 @@
    "goonFp": 0.5
   },
   {
+   "name": "Matt Kiersted",
+   "team": "MIN",
+   "pos": "D",
+   "slot": "D",
+   "gp": 28,
+   "g": 1,
+   "a": 6,
+   "pm": 19,
+   "pim": 6,
+   "gwg": 1,
+   "fp": 18.5,
+   "goonFp": 1.5
+  },
+  {
    "name": "Ryker Evans",
    "team": "SEA",
    "pos": "D",
@@ -5615,20 +5643,6 @@
    "gwg": 0,
    "fp": 18.5,
    "goonFp": 5.0
-  },
-  {
-   "name": "Sam Rinzel",
-   "team": "CHI",
-   "pos": "D",
-   "slot": "D",
-   "gp": 37,
-   "g": 4,
-   "a": 18,
-   "pm": -17,
-   "pim": 24,
-   "gwg": 1,
-   "fp": 18.5,
-   "goonFp": 6.0
   },
   {
    "name": "Justin Hryckowian",
@@ -5658,11 +5672,25 @@
    "goonFp": 0
   },
   {
+   "name": "Gustav Forsling",
+   "team": "FLA",
+   "pos": "D",
+   "slot": "D",
+   "gp": 40,
+   "g": 4,
+   "a": 6,
+   "pm": 6,
+   "pim": 14,
+   "gwg": 1,
+   "fp": 18.0,
+   "goonFp": 3.5
+  },
+  {
    "name": "Evan Rodrigues",
    "team": "NJD",
    "pos": "C",
    "slot": "F",
-   "gp": 39,
+   "gp": 40,
    "g": 8,
    "a": 7,
    "pm": -10,
@@ -5700,20 +5728,6 @@
    "goonFp": 4.5
   },
   {
-   "name": "Matt Kiersted",
-   "team": "MIN",
-   "pos": "D",
-   "slot": "D",
-   "gp": 27,
-   "g": 1,
-   "a": 6,
-   "pm": 18,
-   "pim": 6,
-   "gwg": 1,
-   "fp": 18.0,
-   "goonFp": 1.5
-  },
-  {
    "name": "Olen Zellweger",
    "team": "BUF",
    "pos": "D",
@@ -5728,18 +5742,18 @@
    "goonFp": 4.0
   },
   {
-   "name": "Rutger McGroarty",
-   "team": "PIT",
-   "pos": "R",
-   "slot": "F",
-   "gp": 24,
-   "g": 6,
-   "a": 7,
-   "pm": -2,
-   "pim": 15,
-   "gwg": 0,
+   "name": "Sam Rinzel",
+   "team": "CHI",
+   "pos": "D",
+   "slot": "D",
+   "gp": 38,
+   "g": 4,
+   "a": 18,
+   "pm": -18,
+   "pim": 24,
+   "gwg": 1,
    "fp": 18.0,
-   "goonFp": 3.75
+   "goonFp": 6.0
   },
   {
    "name": "Erik Cernak",
@@ -5840,20 +5854,6 @@
    "goonFp": 2.75
   },
   {
-   "name": "Kris Letang",
-   "team": "PIT",
-   "pos": "D",
-   "slot": "D",
-   "gp": 40,
-   "g": 3,
-   "a": 14,
-   "pm": -6,
-   "pim": 16,
-   "gwg": 0,
-   "fp": 17.0,
-   "goonFp": 4.0
-  },
-  {
    "name": "Chris Kreider",
    "team": "MTL",
    "pos": "L",
@@ -5866,20 +5866,6 @@
    "gwg": 1,
    "fp": 17.0,
    "goonFp": 1.5
-  },
-  {
-   "name": "Brady Skjei",
-   "team": "NSH",
-   "pos": "D",
-   "slot": "D",
-   "gp": 40,
-   "g": 1,
-   "a": 16,
-   "pm": -2,
-   "pim": 4,
-   "gwg": 0,
-   "fp": 17.0,
-   "goonFp": 1.0
   },
   {
    "name": "Chandler Stephenson",
@@ -5910,46 +5896,32 @@
    "goonFp": 9.25
   },
   {
-   "name": "Ryan Poehling",
-   "team": "ANA",
+   "name": "Eetu Luostarinen",
+   "team": "FLA",
    "pos": "C",
    "slot": "F",
-   "gp": 19,
-   "g": 5,
+   "gp": 41,
+   "g": 6,
    "a": 5,
-   "pm": 2,
-   "pim": 4,
-   "gwg": 1,
-   "fp": 17.0,
-   "goonFp": 1.0
-  },
-  {
-   "name": "Nikita Nesterenko",
-   "team": "ANA",
-   "pos": "C",
-   "slot": "F",
-   "gp": 39,
-   "g": 7,
-   "a": 4,
-   "pm": -2,
-   "pim": 8,
+   "pm": 0,
+   "pim": 32,
    "gwg": 0,
    "fp": 17.0,
-   "goonFp": 2.0
+   "goonFp": 8.0
   },
   {
-   "name": "Oliver Moore",
-   "team": "CHI",
-   "pos": "C",
+   "name": "Rutger McGroarty",
+   "team": "PIT",
+   "pos": "R",
    "slot": "F",
-   "gp": 36,
+   "gp": 25,
    "g": 6,
    "a": 7,
-   "pm": -6,
-   "pim": 10,
-   "gwg": 1,
+   "pm": -4,
+   "pim": 15,
+   "gwg": 0,
    "fp": 17.0,
-   "goonFp": 2.5
+   "goonFp": 3.75
   },
   {
    "name": "Ryan Strome",
@@ -5964,6 +5936,20 @@
    "gwg": 1,
    "fp": 16.5,
    "goonFp": 4.0
+  },
+  {
+   "name": "Brady Skjei",
+   "team": "NSH",
+   "pos": "D",
+   "slot": "D",
+   "gp": 41,
+   "g": 1,
+   "a": 16,
+   "pm": -3,
+   "pim": 4,
+   "gwg": 0,
+   "fp": 16.5,
+   "goonFp": 1.0
   },
   {
    "name": "Nick Paul",
@@ -5984,7 +5970,7 @@
    "team": "CHI",
    "pos": "L",
    "slot": "F",
-   "gp": 34,
+   "gp": 35,
    "g": 9,
    "a": 8,
    "pm": -21,
@@ -5992,20 +5978,6 @@
    "gwg": 1,
    "fp": 16.5,
    "goonFp": 4.0
-  },
-  {
-   "name": "Samuel Girard",
-   "team": "PIT",
-   "pos": "D",
-   "slot": "D",
-   "gp": 34,
-   "g": 5,
-   "a": 8,
-   "pm": -3,
-   "pim": 14,
-   "gwg": 0,
-   "fp": 16.5,
-   "goonFp": 3.5
   },
   {
    "name": "Owen Tippett",
@@ -6022,20 +5994,6 @@
    "goonFp": 2.75
   },
   {
-   "name": "Eetu Luostarinen",
-   "team": "FLA",
-   "pos": "C",
-   "slot": "F",
-   "gp": 40,
-   "g": 6,
-   "a": 5,
-   "pm": -1,
-   "pim": 30,
-   "gwg": 0,
-   "fp": 16.5,
-   "goonFp": 7.5
-  },
-  {
    "name": "Nils Lundkvist",
    "team": "DAL",
    "pos": "D",
@@ -6050,16 +6008,16 @@
    "goonFp": 6.0
   },
   {
-   "name": "Hendrix Lapierre",
-   "team": "PIT",
+   "name": "Nikita Nesterenko",
+   "team": "ANA",
    "pos": "C",
    "slot": "F",
-   "gp": 32,
-   "g": 6,
-   "a": 6,
-   "pm": -5,
+   "gp": 40,
+   "g": 7,
+   "a": 4,
+   "pm": -3,
    "pim": 8,
-   "gwg": 1,
+   "gwg": 0,
    "fp": 16.5,
    "goonFp": 2.0
   },
@@ -6105,6 +6063,20 @@
    "goonFp": 0
   },
   {
+   "name": "Brad Marchand",
+   "team": "FLA",
+   "pos": "L",
+   "slot": "F",
+   "gp": 19,
+   "g": 3,
+   "a": 10,
+   "pm": 0,
+   "pim": 20,
+   "gwg": 0,
+   "fp": 16.0,
+   "goonFp": 5.0
+  },
+  {
    "name": "Victor Hedman",
    "team": "TBL",
    "pos": "D",
@@ -6133,11 +6105,25 @@
    "goonFp": 2.5
   },
   {
+   "name": "Samuel Girard",
+   "team": "PIT",
+   "pos": "D",
+   "slot": "D",
+   "gp": 35,
+   "g": 5,
+   "a": 8,
+   "pm": -4,
+   "pim": 14,
+   "gwg": 0,
+   "fp": 16.0,
+   "goonFp": 3.5
+  },
+  {
    "name": "Porter Martone",
    "team": "PHI",
    "pos": "R",
    "slot": "F",
-   "gp": 38,
+   "gp": 39,
    "g": 4,
    "a": 10,
    "pm": -6,
@@ -6145,6 +6131,20 @@
    "gwg": 1,
    "fp": 16.0,
    "goonFp": 10.75
+  },
+  {
+   "name": "Kris Letang",
+   "team": "PIT",
+   "pos": "D",
+   "slot": "D",
+   "gp": 41,
+   "g": 3,
+   "a": 14,
+   "pm": -9,
+   "pim": 16,
+   "gwg": 0,
+   "fp": 15.5,
+   "goonFp": 4.0
   },
   {
    "name": "Ryan McDonagh",
@@ -6189,6 +6189,20 @@
    "goonFp": 2.75
   },
   {
+   "name": "Hendrix Lapierre",
+   "team": "PIT",
+   "pos": "C",
+   "slot": "F",
+   "gp": 33,
+   "g": 6,
+   "a": 6,
+   "pm": -7,
+   "pim": 8,
+   "gwg": 1,
+   "fp": 15.5,
+   "goonFp": 2.0
+  },
+  {
    "name": "Fedor Svechkov",
    "team": "COL",
    "pos": "C",
@@ -6201,6 +6215,20 @@
    "gwg": 0,
    "fp": 15.5,
    "goonFp": 7.25
+  },
+  {
+   "name": "Patrick Kane",
+   "team": "CHI",
+   "pos": "R",
+   "slot": "F",
+   "gp": 24,
+   "g": 3,
+   "a": 16,
+   "pm": -14,
+   "pim": 18,
+   "gwg": 0,
+   "fp": 15.0,
+   "goonFp": 4.5
   },
   {
    "name": "Kyle Palmieri",
@@ -6263,7 +6291,7 @@
    "team": "PHI",
    "pos": "C",
    "slot": "F",
-   "gp": 41,
+   "gp": 42,
    "g": 3,
    "a": 10,
    "pm": -2,
@@ -6271,6 +6299,34 @@
    "gwg": 0,
    "fp": 15.0,
    "goonFp": 2.0
+  },
+  {
+   "name": "Ryan Donato",
+   "team": "CHI",
+   "pos": "C",
+   "slot": "F",
+   "gp": 39,
+   "g": 6,
+   "a": 8,
+   "pm": -12,
+   "pim": 13,
+   "gwg": 1,
+   "fp": 15.0,
+   "goonFp": 3.25
+  },
+  {
+   "name": "Kaedan Korczak",
+   "team": "PIT",
+   "pos": "D",
+   "slot": "D",
+   "gp": 41,
+   "g": 0,
+   "a": 16,
+   "pm": -2,
+   "pim": 20,
+   "gwg": 0,
+   "fp": 15.0,
+   "goonFp": 5.0
   },
   {
    "name": "Philip Tomasino",
@@ -6315,20 +6371,6 @@
    "goonFp": 3.5
   },
   {
-   "name": "Brad Marchand",
-   "team": "FLA",
-   "pos": "L",
-   "slot": "F",
-   "gp": 18,
-   "g": 3,
-   "a": 9,
-   "pm": -1,
-   "pim": 18,
-   "gwg": 0,
-   "fp": 14.5,
-   "goonFp": 4.5
-  },
-  {
    "name": "Zach Bogosian",
    "team": "MIN",
    "pos": "D",
@@ -6361,7 +6403,7 @@
    "team": "MIN",
    "pos": "D",
    "slot": "D",
-   "gp": 39,
+   "gp": 40,
    "g": 1,
    "a": 12,
    "pm": 1,
@@ -6413,48 +6455,6 @@
    "goonFp": 3.5
   },
   {
-   "name": "Mark Kastelic",
-   "team": "BOS",
-   "pos": "C",
-   "slot": "F",
-   "gp": 40,
-   "g": 5,
-   "a": 6,
-   "pm": -3,
-   "pim": 81,
-   "gwg": 0,
-   "fp": 14.5,
-   "goonFp": 20.25
-  },
-  {
-   "name": "Declan Chisholm",
-   "team": "NJD",
-   "pos": "D",
-   "slot": "D",
-   "gp": 38,
-   "g": 4,
-   "a": 4,
-   "pm": 5,
-   "pim": 23,
-   "gwg": 0,
-   "fp": 14.5,
-   "goonFp": 5.75
-  },
-  {
-   "name": "Kaedan Korczak",
-   "team": "PIT",
-   "pos": "D",
-   "slot": "D",
-   "gp": 40,
-   "g": 0,
-   "a": 16,
-   "pm": -3,
-   "pim": 20,
-   "gwg": 0,
-   "fp": 14.5,
-   "goonFp": 5.0
-  },
-  {
    "name": "Pavel Mintyukov",
    "team": "ANA",
    "pos": "D",
@@ -6467,6 +6467,20 @@
    "gwg": 0,
    "fp": 14.5,
    "goonFp": 3.25
+  },
+  {
+   "name": "Atley Calvert",
+   "team": "PIT",
+   "pos": "C",
+   "slot": "F",
+   "gp": 14,
+   "g": 4,
+   "a": 3,
+   "pm": 7,
+   "pim": 2,
+   "gwg": 0,
+   "fp": 14.5,
+   "goonFp": 0.5
   },
   {
    "name": "Konsta Helenius",
@@ -6542,7 +6556,7 @@
    "team": "NJD",
    "pos": "R",
    "slot": "F",
-   "gp": 26,
+   "gp": 27,
    "g": 6,
    "a": 5,
    "pm": -8,
@@ -6580,25 +6594,11 @@
    "goonFp": 5.5
   },
   {
-   "name": "Tanner Jeannot",
-   "team": "BOS",
-   "pos": "L",
-   "slot": "F",
-   "gp": 39,
-   "g": 3,
-   "a": 6,
-   "pm": 4,
-   "pim": 49,
-   "gwg": 0,
-   "fp": 14.0,
-   "goonFp": 12.25
-  },
-  {
    "name": "Cody Glass",
    "team": "NJD",
    "pos": "C",
    "slot": "F",
-   "gp": 34,
+   "gp": 35,
    "g": 3,
    "a": 6,
    "pm": 4,
@@ -6620,6 +6620,20 @@
    "gwg": 0,
    "fp": 14.0,
    "goonFp": 6.5
+  },
+  {
+   "name": "Declan Chisholm",
+   "team": "NJD",
+   "pos": "D",
+   "slot": "D",
+   "gp": 39,
+   "g": 4,
+   "a": 4,
+   "pm": 4,
+   "pim": 23,
+   "gwg": 0,
+   "fp": 14.0,
+   "goonFp": 5.75
   },
   {
    "name": "Logan O'Connor",
@@ -6696,7 +6710,7 @@
    "team": "PHI",
    "pos": "D",
    "slot": "D",
-   "gp": 41,
+   "gp": 42,
    "g": 4,
    "a": 9,
    "pm": -7,
@@ -6720,6 +6734,34 @@
    "goonFp": 11.75
   },
   {
+   "name": "Mark Kastelic",
+   "team": "BOS",
+   "pos": "C",
+   "slot": "F",
+   "gp": 41,
+   "g": 5,
+   "a": 6,
+   "pm": -5,
+   "pim": 81,
+   "gwg": 0,
+   "fp": 13.5,
+   "goonFp": 20.25
+  },
+  {
+   "name": "Brock Faber",
+   "team": "MIN",
+   "pos": "D",
+   "slot": "D",
+   "gp": 21,
+   "g": 2,
+   "a": 7,
+   "pm": 5,
+   "pim": 0,
+   "gwg": 0,
+   "fp": 13.5,
+   "goonFp": 0.0
+  },
+  {
    "name": "Bobby McMann",
    "team": "SEA",
    "pos": "C",
@@ -6728,6 +6770,20 @@
    "g": 5,
    "a": 7,
    "pm": -7,
+   "pim": 8,
+   "gwg": 0,
+   "fp": 13.5,
+   "goonFp": 2.0
+  },
+  {
+   "name": "Frederic Brunet",
+   "team": "BOS",
+   "pos": "D",
+   "slot": "D",
+   "gp": 26,
+   "g": 2,
+   "a": 9,
+   "pm": 1,
    "pim": 8,
    "gwg": 0,
    "fp": 13.5,
@@ -6752,7 +6808,7 @@
    "team": "CHI",
    "pos": "C",
    "slot": "F",
-   "gp": 37,
+   "gp": 38,
    "g": 7,
    "a": 10,
    "pm": -23,
@@ -6789,32 +6845,18 @@
    "goonFp": 0
   },
   {
-   "name": "Patrick Kane",
-   "team": "CHI",
-   "pos": "R",
-   "slot": "F",
-   "gp": 23,
-   "g": 2,
-   "a": 16,
-   "pm": -14,
-   "pim": 18,
+   "name": "Olli Maatta",
+   "team": "MIN",
+   "pos": "D",
+   "slot": "D",
+   "gp": 26,
+   "g": 1,
+   "a": 5,
+   "pm": 12,
+   "pim": 6,
    "gwg": 0,
    "fp": 13.0,
-   "goonFp": 4.5
-  },
-  {
-   "name": "Ryan Donato",
-   "team": "CHI",
-   "pos": "C",
-   "slot": "F",
-   "gp": 38,
-   "g": 6,
-   "a": 7,
-   "pm": -14,
-   "pim": 13,
-   "gwg": 1,
-   "fp": 13.0,
-   "goonFp": 3.25
+   "goonFp": 1.5
   },
   {
    "name": "Logan Stanley",
@@ -6825,6 +6867,20 @@
    "g": 1,
    "a": 9,
    "pm": 4,
+   "pim": 49,
+   "gwg": 0,
+   "fp": 13.0,
+   "goonFp": 12.25
+  },
+  {
+   "name": "Tanner Jeannot",
+   "team": "BOS",
+   "pos": "L",
+   "slot": "F",
+   "gp": 40,
+   "g": 3,
+   "a": 6,
+   "pm": 2,
    "pim": 49,
    "gwg": 0,
    "fp": 13.0,
@@ -6859,20 +6915,6 @@
    "goonFp": 3.0
   },
   {
-   "name": "Brock Faber",
-   "team": "MIN",
-   "pos": "D",
-   "slot": "D",
-   "gp": 20,
-   "g": 2,
-   "a": 7,
-   "pm": 4,
-   "pim": 0,
-   "gwg": 0,
-   "fp": 13.0,
-   "goonFp": 0.0
-  },
-  {
    "name": "Ben Meyers",
    "team": "SEA",
    "pos": "C",
@@ -6901,20 +6943,6 @@
    "goonFp": 18.5
   },
   {
-   "name": "Olli Maatta",
-   "team": "MIN",
-   "pos": "D",
-   "slot": "D",
-   "gp": 25,
-   "g": 1,
-   "a": 5,
-   "pm": 11,
-   "pim": 6,
-   "gwg": 0,
-   "fp": 12.5,
-   "goonFp": 1.5
-  },
-  {
    "name": "Sean Monahan",
    "team": "CBJ",
    "pos": "C",
@@ -6933,7 +6961,7 @@
    "team": "PHI",
    "pos": "D",
    "slot": "D",
-   "gp": 25,
+   "gp": 26,
    "g": 3,
    "a": 4,
    "pm": 5,
@@ -6971,32 +6999,18 @@
    "goonFp": 2.0
   },
   {
-   "name": "Jack Drury",
-   "team": "NSH",
-   "pos": "C",
+   "name": "Elmer Soderblom",
+   "team": "PIT",
+   "pos": "L",
    "slot": "F",
-   "gp": 40,
-   "g": 5,
-   "a": 6,
-   "pm": -7,
-   "pim": 19,
+   "gp": 12,
+   "g": 4,
+   "a": 3,
+   "pm": 3,
+   "pim": 2,
    "gwg": 0,
    "fp": 12.5,
-   "goonFp": 4.75
-  },
-  {
-   "name": "Adam Edstrom",
-   "team": "NSH",
-   "pos": "C",
-   "slot": "F",
-   "gp": 40,
-   "g": 6,
-   "a": 3,
-   "pm": -7,
-   "pim": 27,
-   "gwg": 1,
-   "fp": 12.5,
-   "goonFp": 6.75
+   "goonFp": 0.5
   },
   {
    "name": "Lenni Hameenaho",
@@ -7058,7 +7072,7 @@
    "team": "SJS",
    "pos": "D",
    "slot": "D",
-   "gp": 42,
+   "gp": 43,
    "g": 1,
    "a": 8,
    "pm": 2,
@@ -7110,6 +7124,20 @@
    "goonFp": 2.75
   },
   {
+   "name": "Jack Drury",
+   "team": "NSH",
+   "pos": "C",
+   "slot": "F",
+   "gp": 41,
+   "g": 5,
+   "a": 6,
+   "pm": -8,
+   "pim": 21,
+   "gwg": 0,
+   "fp": 12.0,
+   "goonFp": 5.25
+  },
+  {
    "name": "Jack St. Ivany",
    "team": "WSH",
    "pos": "D",
@@ -7124,6 +7152,20 @@
    "goonFp": 1.5
   },
   {
+   "name": "Adam Edstrom",
+   "team": "NSH",
+   "pos": "C",
+   "slot": "F",
+   "gp": 41,
+   "g": 6,
+   "a": 3,
+   "pm": -8,
+   "pim": 27,
+   "gwg": 1,
+   "fp": 12.0,
+   "goonFp": 6.75
+  },
+  {
    "name": "Kaiden Guhle",
    "team": "MTL",
    "pos": "D",
@@ -7136,6 +7178,20 @@
    "gwg": 1,
    "fp": 12.0,
    "goonFp": 5.25
+  },
+  {
+   "name": "Wyatt Kaiser",
+   "team": "CHI",
+   "pos": "D",
+   "slot": "D",
+   "gp": 36,
+   "g": 4,
+   "a": 9,
+   "pm": -14,
+   "pim": 44,
+   "gwg": 2,
+   "fp": 12.0,
+   "goonFp": 11.0
   },
   {
    "name": "Simon Edvinsson",
@@ -7296,7 +7352,7 @@
    "team": "ANA",
    "pos": "D",
    "slot": "D",
-   "gp": 21,
+   "gp": 22,
    "g": 3,
    "a": 5,
    "pm": 1,
@@ -7304,20 +7360,6 @@
    "gwg": 0,
    "fp": 11.5,
    "goonFp": 3.75
-  },
-  {
-   "name": "Frederic Brunet",
-   "team": "BOS",
-   "pos": "D",
-   "slot": "D",
-   "gp": 25,
-   "g": 1,
-   "a": 9,
-   "pm": 1,
-   "pim": 8,
-   "gwg": 0,
-   "fp": 11.5,
-   "goonFp": 2.0
   },
   {
    "name": "Quinn Finley",
@@ -7334,18 +7376,18 @@
    "goonFp": 0.0
   },
   {
-   "name": "Collin Graf",
-   "team": "SJS",
-   "pos": "R",
+   "name": "Marcus Foligno",
+   "team": "MIN",
+   "pos": "L",
    "slot": "F",
-   "gp": 41,
+   "gp": 28,
    "g": 3,
-   "a": 7,
-   "pm": -5,
-   "pim": 9,
-   "gwg": 1,
-   "fp": 11.5,
-   "goonFp": 2.25
+   "a": 3,
+   "pm": 4,
+   "pim": 22,
+   "gwg": 0,
+   "fp": 11.0,
+   "goonFp": 5.5
   },
   {
    "name": "Frank Vatrano",
@@ -7432,20 +7474,6 @@
    "goonFp": 0.5
   },
   {
-   "name": "Wyatt Kaiser",
-   "team": "CHI",
-   "pos": "D",
-   "slot": "D",
-   "gp": 35,
-   "g": 4,
-   "a": 9,
-   "pm": -16,
-   "pim": 44,
-   "gwg": 2,
-   "fp": 11.0,
-   "goonFp": 11.0
-  },
-  {
    "name": "Jonathan Castagna",
    "team": "CGY",
    "pos": "C",
@@ -7458,6 +7486,20 @@
    "gwg": 1,
    "fp": 11.0,
    "goonFp": 4.0
+  },
+  {
+   "name": "Collin Graf",
+   "team": "SJS",
+   "pos": "R",
+   "slot": "F",
+   "gp": 42,
+   "g": 3,
+   "a": 7,
+   "pm": -6,
+   "pim": 9,
+   "gwg": 1,
+   "fp": 11.0,
+   "goonFp": 2.25
   },
   {
    "name": "Jonas Johansson",
@@ -7529,32 +7571,18 @@
    "goonFp": 1.25
   },
   {
-   "name": "Atley Calvert",
-   "team": "PIT",
-   "pos": "C",
+   "name": "Sam Colangelo",
+   "team": "ANA",
+   "pos": "R",
    "slot": "F",
-   "gp": 13,
-   "g": 3,
-   "a": 2,
-   "pm": 5,
-   "pim": 2,
+   "gp": 28,
+   "g": 2,
+   "a": 7,
+   "pm": -1,
+   "pim": 17,
    "gwg": 0,
    "fp": 10.5,
-   "goonFp": 0.5
-  },
-  {
-   "name": "Marcus Foligno",
-   "team": "MIN",
-   "pos": "L",
-   "slot": "F",
-   "gp": 27,
-   "g": 3,
-   "a": 3,
-   "pm": 2,
-   "pim": 22,
-   "gwg": 0,
-   "fp": 10.0,
-   "goonFp": 5.5
+   "goonFp": 4.25
   },
   {
    "name": "Zach Hyman",
@@ -7659,7 +7687,7 @@
    "team": "MIN",
    "pos": "L",
    "slot": "F",
-   "gp": 25,
+   "gp": 26,
    "g": 2,
    "a": 3,
    "pm": 5,
@@ -7794,20 +7822,6 @@
    "goonFp": 0.5
   },
   {
-   "name": "Andrew Mangiapane",
-   "team": "CHI",
-   "pos": "L",
-   "slot": "F",
-   "gp": 24,
-   "g": 4,
-   "a": 3,
-   "pm": -6,
-   "pim": 24,
-   "gwg": 1,
-   "fp": 9.0,
-   "goonFp": 6.0
-  },
-  {
    "name": "Noah Hanifin",
    "team": "VGK",
    "pos": "D",
@@ -7826,7 +7840,7 @@
    "team": "ANA",
    "pos": "L",
    "slot": "F",
-   "gp": 24,
+   "gp": 25,
    "g": 4,
    "a": 3,
    "pm": -4,
@@ -7878,20 +7892,6 @@
    "goonFp": 5.0
   },
   {
-   "name": "Sam Colangelo",
-   "team": "ANA",
-   "pos": "R",
-   "slot": "F",
-   "gp": 27,
-   "g": 2,
-   "a": 6,
-   "pm": -2,
-   "pim": 17,
-   "gwg": 0,
-   "fp": 9.0,
-   "goonFp": 4.25
-  },
-  {
    "name": "Owen Beck",
    "team": "MTL",
    "pos": "C",
@@ -7938,14 +7938,14 @@
    "team": "SJS",
    "pos": "D",
    "slot": "D",
-   "gp": 25,
+   "gp": 26,
    "g": 2,
    "a": 6,
    "pm": -4,
-   "pim": 10,
+   "pim": 12,
    "gwg": 1,
    "fp": 9.0,
-   "goonFp": 2.5
+   "goonFp": 3.0
   },
   {
    "name": "Dmitry Kulikov",
@@ -8004,6 +8004,20 @@
    "goonFp": 5.0
   },
   {
+   "name": "Andrew Mangiapane",
+   "team": "CHI",
+   "pos": "L",
+   "slot": "F",
+   "gp": 25,
+   "g": 4,
+   "a": 3,
+   "pm": -7,
+   "pim": 24,
+   "gwg": 1,
+   "fp": 8.5,
+   "goonFp": 6.0
+  },
+  {
    "name": "Ivan Provorov",
    "team": "CBJ",
    "pos": "D",
@@ -8036,7 +8050,7 @@
    "team": "PIT",
    "pos": "D",
    "slot": "D",
-   "gp": 28,
+   "gp": 29,
    "g": 2,
    "a": 4,
    "pm": 1,
@@ -8046,18 +8060,18 @@
    "goonFp": 0.0
   },
   {
-   "name": "Elmer Soderblom",
-   "team": "PIT",
-   "pos": "L",
-   "slot": "F",
-   "gp": 11,
-   "g": 3,
-   "a": 2,
+   "name": "Simon Benoit",
+   "team": "PHI",
+   "pos": "D",
+   "slot": "D",
+   "gp": 26,
+   "g": 1,
+   "a": 6,
    "pm": 1,
-   "pim": 2,
+   "pim": 29,
    "gwg": 0,
    "fp": 8.5,
-   "goonFp": 0.5
+   "goonFp": 7.25
   },
   {
    "name": "Gage Goncalves",
@@ -8106,7 +8120,7 @@
    "team": "CHI",
    "pos": "C",
    "slot": "F",
-   "gp": 35,
+   "gp": 36,
    "g": 3,
    "a": 6,
    "pm": -7,
@@ -8114,6 +8128,20 @@
    "gwg": 0,
    "fp": 8.5,
    "goonFp": 3.0
+  },
+  {
+   "name": "Reid Schaefer",
+   "team": "NSH",
+   "pos": "L",
+   "slot": "F",
+   "gp": 28,
+   "g": 3,
+   "a": 4,
+   "pm": -3,
+   "pim": 11,
+   "gwg": 0,
+   "fp": 8.5,
+   "goonFp": 2.75
   },
   {
    "name": "Max Sasson",
@@ -8142,20 +8170,6 @@
    "gwg": 0,
    "fp": 8.5,
    "goonFp": 2.0
-  },
-  {
-   "name": "Sam Dickinson",
-   "team": "SJS",
-   "pos": "D",
-   "slot": "D",
-   "gp": 39,
-   "g": 2,
-   "a": 6,
-   "pm": -3,
-   "pim": 18,
-   "gwg": 0,
-   "fp": 8.5,
-   "goonFp": 4.5
   },
   {
    "name": "Luke Schenn",
@@ -8274,14 +8288,14 @@
    "team": "PHI",
    "pos": "C",
    "slot": "F",
-   "gp": 37,
+   "gp": 38,
    "g": 3,
    "a": 3,
    "pm": -4,
-   "pim": 12,
+   "pim": 14,
    "gwg": 1,
    "fp": 8.0,
-   "goonFp": 3.0
+   "goonFp": 3.5
   },
   {
    "name": "Josh Mahura",
@@ -8296,20 +8310,6 @@
    "gwg": 0,
    "fp": 8.0,
    "goonFp": 5.25
-  },
-  {
-   "name": "Jonathan Aspirot",
-   "team": "BOS",
-   "pos": "D",
-   "slot": "D",
-   "gp": 17,
-   "g": 3,
-   "a": 2,
-   "pm": 0,
-   "pim": 27,
-   "gwg": 0,
-   "fp": 8.0,
-   "goonFp": 6.75
   },
   {
    "name": "Egor Chinakhov",
@@ -8354,6 +8354,20 @@
    "goonFp": 1.0
   },
   {
+   "name": "Sam Dickinson",
+   "team": "SJS",
+   "pos": "D",
+   "slot": "D",
+   "gp": 40,
+   "g": 2,
+   "a": 6,
+   "pm": -4,
+   "pim": 18,
+   "gwg": 0,
+   "fp": 8.0,
+   "goonFp": 4.5
+  },
+  {
    "name": "Ryan Pulock",
    "team": "NYI",
    "pos": "D",
@@ -8382,25 +8396,25 @@
    "goonFp": 2.0
   },
   {
-   "name": "Simon Benoit",
+   "name": "Cam York",
    "team": "PHI",
    "pos": "D",
    "slot": "D",
-   "gp": 25,
-   "g": 1,
-   "a": 5,
-   "pm": 1,
-   "pim": 29,
+   "gp": 34,
+   "g": 3,
+   "a": 4,
+   "pm": -5,
+   "pim": 6,
    "gwg": 0,
    "fp": 7.5,
-   "goonFp": 7.25
+   "goonFp": 1.5
   },
   {
    "name": "Drew Helleson",
    "team": "ANA",
    "pos": "D",
    "slot": "D",
-   "gp": 33,
+   "gp": 34,
    "g": 1,
    "a": 8,
    "pm": -5,
@@ -8408,20 +8422,6 @@
    "gwg": 0,
    "fp": 7.5,
    "goonFp": 4.5
-  },
-  {
-   "name": "Reid Schaefer",
-   "team": "NSH",
-   "pos": "L",
-   "slot": "F",
-   "gp": 27,
-   "g": 3,
-   "a": 3,
-   "pm": -3,
-   "pim": 9,
-   "gwg": 0,
-   "fp": 7.5,
-   "goonFp": 2.25
   },
   {
    "name": "Otto Stenberg",
@@ -8536,20 +8536,6 @@
    "goonFp": 7.25
   },
   {
-   "name": "Nicolas Hague",
-   "team": "NSH",
-   "pos": "D",
-   "slot": "D",
-   "gp": 32,
-   "g": 1,
-   "a": 7,
-   "pm": -4,
-   "pim": 36,
-   "gwg": 0,
-   "fp": 7.0,
-   "goonFp": 9.0
-  },
-  {
    "name": "Sean Durzi",
    "team": "NYR",
    "pos": "D",
@@ -8578,18 +8564,18 @@
    "goonFp": 2.5
   },
   {
-   "name": "Cam York",
-   "team": "PHI",
+   "name": "Jonathan Aspirot",
+   "team": "BOS",
    "pos": "D",
    "slot": "D",
-   "gp": 33,
+   "gp": 18,
    "g": 3,
-   "a": 4,
-   "pm": -6,
-   "pim": 6,
+   "a": 2,
+   "pm": -2,
+   "pim": 29,
    "gwg": 0,
    "fp": 7.0,
-   "goonFp": 1.5
+   "goonFp": 7.25
   },
   {
    "name": "Mitchell Chaffee",
@@ -8666,7 +8652,7 @@
    "team": "SJS",
    "pos": "R",
    "slot": "F",
-   "gp": 23,
+   "gp": 24,
    "g": 3,
    "a": 2,
    "pm": -5,
@@ -8688,6 +8674,20 @@
    "gwg": 0,
    "fp": 6.5,
    "goonFp": 19.75
+  },
+  {
+   "name": "Nicolas Hague",
+   "team": "NSH",
+   "pos": "D",
+   "slot": "D",
+   "gp": 33,
+   "g": 1,
+   "a": 7,
+   "pm": -5,
+   "pim": 38,
+   "gwg": 0,
+   "fp": 6.5,
+   "goonFp": 9.5
   },
   {
    "name": "Filip Hallander",
@@ -8746,20 +8746,6 @@
    "goonFp": 4.5
   },
   {
-   "name": "Cole Smith",
-   "team": "CHI",
-   "pos": "R",
-   "slot": "F",
-   "gp": 38,
-   "g": 3,
-   "a": 6,
-   "pm": -13,
-   "pim": 26,
-   "gwg": 1,
-   "fp": 6.5,
-   "goonFp": 6.5
-  },
-  {
    "name": "Carter Mazur",
    "team": "DET",
    "pos": "L",
@@ -8802,20 +8788,6 @@
    "goonFp": 1.5
   },
   {
-   "name": "Declan Carlile",
-   "team": "PIT",
-   "pos": "D",
-   "slot": "D",
-   "gp": 34,
-   "g": 3,
-   "a": 7,
-   "pm": -13,
-   "pim": 28,
-   "gwg": 0,
-   "fp": 6.5,
-   "goonFp": 7.0
-  },
-  {
    "name": "Ethen Frank",
    "team": "WSH",
    "pos": "R",
@@ -8828,6 +8800,20 @@
    "gwg": 0,
    "fp": 6.5,
    "goonFp": 0.5
+  },
+  {
+   "name": "Uvis Balinskis",
+   "team": "FLA",
+   "pos": "D",
+   "slot": "D",
+   "gp": 24,
+   "g": 1,
+   "a": 3,
+   "pm": 3,
+   "pim": 20,
+   "gwg": 0,
+   "fp": 6.5,
+   "goonFp": 5.0
   },
   {
    "name": "Maksim Tsyplakov",
@@ -8926,6 +8912,20 @@
    "goonFp": 3.0
   },
   {
+   "name": "Cole Smith",
+   "team": "CHI",
+   "pos": "R",
+   "slot": "F",
+   "gp": 39,
+   "g": 3,
+   "a": 6,
+   "pm": -14,
+   "pim": 28,
+   "gwg": 1,
+   "fp": 6.0,
+   "goonFp": 7.0
+  },
+  {
    "name": "Adam Engstrom",
    "team": "MTL",
    "pos": "D",
@@ -8944,7 +8944,7 @@
    "team": "NJD",
    "pos": "C",
    "slot": "F",
-   "gp": 32,
+   "gp": 33,
    "g": 0,
    "a": 7,
    "pm": -2,
@@ -8952,20 +8952,6 @@
    "gwg": 0,
    "fp": 6.0,
    "goonFp": 3.5
-  },
-  {
-   "name": "Uvis Balinskis",
-   "team": "FLA",
-   "pos": "D",
-   "slot": "D",
-   "gp": 23,
-   "g": 1,
-   "a": 3,
-   "pm": 2,
-   "pim": 20,
-   "gwg": 0,
-   "fp": 6.0,
-   "goonFp": 5.0
   },
   {
    "name": "Tyler Myers",
@@ -8976,20 +8962,6 @@
    "g": 1,
    "a": 3,
    "pm": 1,
-   "pim": 12,
-   "gwg": 0,
-   "fp": 5.5,
-   "goonFp": 3.0
-  },
-  {
-   "name": "Bryan Rust",
-   "team": "PIT",
-   "pos": "R",
-   "slot": "F",
-   "gp": 21,
-   "g": 4,
-   "a": 6,
-   "pm": -17,
    "pim": 12,
    "gwg": 0,
    "fp": 5.5,
@@ -9108,6 +9080,20 @@
    "goonFp": 0.0
   },
   {
+   "name": "Declan Carlile",
+   "team": "PIT",
+   "pos": "D",
+   "slot": "D",
+   "gp": 35,
+   "g": 3,
+   "a": 7,
+   "pm": -15,
+   "pim": 28,
+   "gwg": 0,
+   "fp": 5.5,
+   "goonFp": 7.0
+  },
+  {
    "name": "Noah Laba",
    "team": "NYR",
    "pos": "C",
@@ -9220,20 +9206,6 @@
    "goonFp": 0.5
   },
   {
-   "name": "Nick Perbix",
-   "team": "NSH",
-   "pos": "D",
-   "slot": "D",
-   "gp": 34,
-   "g": 2,
-   "a": 4,
-   "pm": -6,
-   "pim": 12,
-   "gwg": 0,
-   "fp": 5.0,
-   "goonFp": 3.0
-  },
-  {
    "name": "Kyle MacLean",
    "team": "NYI",
    "pos": "C",
@@ -9246,20 +9218,6 @@
    "gwg": 2,
    "fp": 5.0,
    "goonFp": 5.5
-  },
-  {
-   "name": "Alex Vlasic",
-   "team": "CHI",
-   "pos": "D",
-   "slot": "D",
-   "gp": 38,
-   "g": 0,
-   "a": 10,
-   "pm": -10,
-   "pim": 10,
-   "gwg": 0,
-   "fp": 5.0,
-   "goonFp": 2.5
   },
   {
    "name": "Yan Kuznetsov",
@@ -9374,6 +9332,20 @@
    "goonFp": 6.75
   },
   {
+   "name": "Nick Perbix",
+   "team": "NSH",
+   "pos": "D",
+   "slot": "D",
+   "gp": 35,
+   "g": 2,
+   "a": 4,
+   "pm": -7,
+   "pim": 12,
+   "gwg": 0,
+   "fp": 4.5,
+   "goonFp": 3.0
+  },
+  {
    "name": "Michael Kesselring",
    "team": "SJS",
    "pos": "D",
@@ -9388,18 +9360,32 @@
    "goonFp": 5.5
   },
   {
-   "name": "Nolan Allan",
-   "team": "SJS",
+   "name": "Alex Vlasic",
+   "team": "CHI",
    "pos": "D",
    "slot": "D",
-   "gp": 17,
-   "g": 3,
-   "a": 1,
-   "pm": -5,
+   "gp": 39,
+   "g": 0,
+   "a": 10,
+   "pm": -11,
    "pim": 10,
    "gwg": 0,
    "fp": 4.5,
    "goonFp": 2.5
+  },
+  {
+   "name": "Nolan Allan",
+   "team": "SJS",
+   "pos": "D",
+   "slot": "D",
+   "gp": 18,
+   "g": 3,
+   "a": 1,
+   "pm": -5,
+   "pim": 12,
+   "gwg": 0,
+   "fp": 4.5,
+   "goonFp": 3.0
   },
   {
    "name": "Noah Warren",
@@ -9458,18 +9444,18 @@
    "goonFp": 2.0
   },
   {
-   "name": "Brenden Dillon",
-   "team": "NJD",
-   "pos": "D",
-   "slot": "D",
-   "gp": 28,
-   "g": 1,
-   "a": 2,
-   "pm": 0,
-   "pim": 52,
+   "name": "Vitali Pinchuk",
+   "team": "NSH",
+   "pos": "C",
+   "slot": "F",
+   "gp": 16,
+   "g": 2,
+   "a": 1,
+   "pm": -1,
+   "pim": 4,
    "gwg": 0,
-   "fp": 4.0,
-   "goonFp": 13.0
+   "fp": 4.5,
+   "goonFp": 1.0
   },
   {
    "name": "Chris Tanev",
@@ -9498,6 +9484,20 @@
    "gwg": 0,
    "fp": 4.0,
    "goonFp": 0.0
+  },
+  {
+   "name": "Bryan Rust",
+   "team": "PIT",
+   "pos": "R",
+   "slot": "F",
+   "gp": 22,
+   "g": 4,
+   "a": 6,
+   "pm": -20,
+   "pim": 12,
+   "gwg": 0,
+   "fp": 4.0,
+   "goonFp": 3.0
   },
   {
    "name": "Radek Faksa",
@@ -9588,7 +9588,7 @@
    "team": "ANA",
    "pos": "L",
    "slot": "F",
-   "gp": 13,
+   "gp": 14,
    "g": 1,
    "a": 1,
    "pm": 2,
@@ -9610,6 +9610,34 @@
    "gwg": 0,
    "fp": 4.0,
    "goonFp": 0.0
+  },
+  {
+   "name": "Brenden Dillon",
+   "team": "NJD",
+   "pos": "D",
+   "slot": "D",
+   "gp": 29,
+   "g": 1,
+   "a": 2,
+   "pm": -1,
+   "pim": 52,
+   "gwg": 0,
+   "fp": 3.5,
+   "goonFp": 13.0
+  },
+  {
+   "name": "Nino Niederreiter",
+   "team": "NSH",
+   "pos": "R",
+   "slot": "F",
+   "gp": 20,
+   "g": 1,
+   "a": 2,
+   "pm": -1,
+   "pim": 6,
+   "gwg": 0,
+   "fp": 3.5,
+   "goonFp": 1.5
   },
   {
    "name": "Jonathan Huberdeau",
@@ -9644,7 +9672,7 @@
    "team": "NJD",
    "pos": "D",
    "slot": "D",
-   "gp": 14,
+   "gp": 15,
    "g": 0,
    "a": 3,
    "pm": 1,
@@ -9742,7 +9770,7 @@
    "team": "SJS",
    "pos": "C",
    "slot": "F",
-   "gp": 10,
+   "gp": 11,
    "g": 1,
    "a": 1,
    "pm": -1,
@@ -10142,34 +10170,6 @@
    "goonFp": 11.0
   },
   {
-   "name": "Nino Niederreiter",
-   "team": "NSH",
-   "pos": "R",
-   "slot": "F",
-   "gp": 19,
-   "g": 1,
-   "a": 1,
-   "pm": -1,
-   "pim": 6,
-   "gwg": 0,
-   "fp": 2.5,
-   "goonFp": 1.5
-  },
-  {
-   "name": "Connor Clifton",
-   "team": "BOS",
-   "pos": "D",
-   "slot": "D",
-   "gp": 26,
-   "g": 0,
-   "a": 5,
-   "pm": -5,
-   "pim": 22,
-   "gwg": 0,
-   "fp": 2.5,
-   "goonFp": 5.5
-  },
-  {
    "name": "Noah Juulsen",
    "team": "COL",
    "pos": "D",
@@ -10254,20 +10254,6 @@
    "goonFp": 3.0
   },
   {
-   "name": "Ivan Ivan",
-   "team": "BOS",
-   "pos": "C",
-   "slot": "F",
-   "gp": 8,
-   "g": 0,
-   "a": 2,
-   "pm": 1,
-   "pim": 2,
-   "gwg": 0,
-   "fp": 2.5,
-   "goonFp": 0.5
-  },
-  {
    "name": "Carter Yakemchuk",
    "team": "OTT",
    "pos": "D",
@@ -10282,18 +10268,18 @@
    "goonFp": 1.5
   },
   {
-   "name": "Vitali Pinchuk",
-   "team": "NSH",
-   "pos": "C",
-   "slot": "F",
-   "gp": 15,
-   "g": 1,
-   "a": 1,
-   "pm": -1,
-   "pim": 4,
-   "gwg": 0,
+   "name": "Artyom Levshunov",
+   "team": "CHI",
+   "pos": "D",
+   "slot": "D",
+   "gp": 38,
+   "g": 2,
+   "a": 4,
+   "pm": -13,
+   "pim": 24,
+   "gwg": 1,
    "fp": 2.5,
-   "goonFp": 1.0
+   "goonFp": 6.0
   },
   {
    "name": "Mads Sogaard",
@@ -10313,14 +10299,14 @@
    "team": "CHI",
    "pos": "D",
    "slot": "D",
-   "gp": 38,
+   "gp": 39,
    "g": 0,
    "a": 2,
    "pm": 0,
-   "pim": 18,
+   "pim": 20,
    "gwg": 0,
    "fp": 2.0,
-   "goonFp": 4.5
+   "goonFp": 5.0
   },
   {
    "name": "Justin Dowling",
@@ -10341,7 +10327,7 @@
    "team": "SJS",
    "pos": "C",
    "slot": "F",
-   "gp": 42,
+   "gp": 43,
    "g": 1,
    "a": 2,
    "pm": -4,
@@ -10363,6 +10349,20 @@
    "gwg": 0,
    "fp": 2.0,
    "goonFp": 11.25
+  },
+  {
+   "name": "Connor Clifton",
+   "team": "BOS",
+   "pos": "D",
+   "slot": "D",
+   "gp": 27,
+   "g": 0,
+   "a": 5,
+   "pm": -6,
+   "pim": 22,
+   "gwg": 0,
+   "fp": 2.0,
+   "goonFp": 5.5
   },
   {
    "name": "Andreas Englund",
@@ -10421,6 +10421,20 @@
    "goonFp": 5.0
   },
   {
+   "name": "Ethan Del Mastro",
+   "team": "CHI",
+   "pos": "D",
+   "slot": "D",
+   "gp": 28,
+   "g": 0,
+   "a": 6,
+   "pm": -8,
+   "pim": 14,
+   "gwg": 0,
+   "fp": 2.0,
+   "goonFp": 3.5
+  },
+  {
    "name": "Tyson Kozak",
    "team": "BUF",
    "pos": "C",
@@ -10463,18 +10477,18 @@
    "goonFp": 0.5
   },
   {
-   "name": "Artyom Levshunov",
-   "team": "CHI",
+   "name": "Oliver Bonk",
+   "team": "PHI",
    "pos": "D",
    "slot": "D",
-   "gp": 37,
-   "g": 2,
-   "a": 4,
-   "pm": -14,
-   "pim": 24,
-   "gwg": 1,
+   "gp": 29,
+   "g": 1,
+   "a": 8,
+   "pm": -16,
+   "pim": 6,
+   "gwg": 0,
    "fp": 2.0,
-   "goonFp": 6.0
+   "goonFp": 1.5
   },
   {
    "name": "Ben Steeves",
@@ -10647,7 +10661,7 @@
    "team": "MIN",
    "pos": "L",
    "slot": "F",
-   "gp": 7,
+   "gp": 8,
    "g": 1,
    "a": 1,
    "pm": -3,
@@ -10693,6 +10707,20 @@
    "g": 0,
    "a": 3,
    "pm": -3,
+   "pim": 2,
+   "gwg": 0,
+   "fp": 1.5,
+   "goonFp": 0.5
+  },
+  {
+   "name": "Ivan Ivan",
+   "team": "BOS",
+   "pos": "C",
+   "slot": "F",
+   "gp": 9,
+   "g": 0,
+   "a": 2,
+   "pm": -1,
    "pim": 2,
    "gwg": 0,
    "fp": 1.5,
@@ -10767,20 +10795,6 @@
    "gwg": 0,
    "fp": 1.5,
    "goonFp": 0.0
-  },
-  {
-   "name": "Bill Zonnon",
-   "team": "PIT",
-   "pos": "R",
-   "slot": "F",
-   "gp": 5,
-   "g": 0,
-   "a": 2,
-   "pm": -1,
-   "pim": 2,
-   "gwg": 0,
-   "fp": 1.5,
-   "goonFp": 0.5
   },
   {
    "name": "Spencer Martin",
@@ -10866,6 +10880,20 @@
    "goonFp": 3.5
   },
   {
+   "name": "Henri Jokiharju",
+   "team": "BOS",
+   "pos": "D",
+   "slot": "D",
+   "gp": 7,
+   "g": 0,
+   "a": 1,
+   "pm": 0,
+   "pim": 4,
+   "gwg": 0,
+   "fp": 1.0,
+   "goonFp": 1.0
+  },
+  {
    "name": "Alexander Romanov",
    "team": "NYI",
    "pos": "D",
@@ -10948,34 +10976,6 @@
    "gwg": 0,
    "fp": 1.0,
    "goonFp": 0.5
-  },
-  {
-   "name": "Oliver Bonk",
-   "team": "PHI",
-   "pos": "D",
-   "slot": "D",
-   "gp": 28,
-   "g": 1,
-   "a": 7,
-   "pm": -16,
-   "pim": 6,
-   "gwg": 0,
-   "fp": 1.0,
-   "goonFp": 1.5
-  },
-  {
-   "name": "Anton Wahlberg",
-   "team": "ANA",
-   "pos": "C",
-   "slot": "F",
-   "gp": 9,
-   "g": 0,
-   "a": 0,
-   "pm": 2,
-   "pim": 4,
-   "gwg": 0,
-   "fp": 1.0,
-   "goonFp": 1.0
   },
   {
    "name": "Dillon Boucher",
@@ -11118,20 +11118,6 @@
    "goonFp": 0.0
   },
   {
-   "name": "Ethan Del Mastro",
-   "team": "CHI",
-   "pos": "D",
-   "slot": "D",
-   "gp": 27,
-   "g": 0,
-   "a": 5,
-   "pm": -9,
-   "pim": 14,
-   "gwg": 0,
-   "fp": 0.5,
-   "goonFp": 3.5
-  },
-  {
    "name": "Taylor Makar",
    "team": "COL",
    "pos": "L",
@@ -11202,6 +11188,20 @@
    "goonFp": 1.0
   },
   {
+   "name": "Anton Wahlberg",
+   "team": "ANA",
+   "pos": "C",
+   "slot": "F",
+   "gp": 10,
+   "g": 0,
+   "a": 0,
+   "pm": 1,
+   "pim": 4,
+   "gwg": 0,
+   "fp": 0.5,
+   "goonFp": 1.0
+  },
+  {
    "name": "Cole McWard",
    "team": "TOR",
    "pos": "D",
@@ -11214,6 +11214,20 @@
    "gwg": 0,
    "fp": 0.5,
    "goonFp": 0.0
+  },
+  {
+   "name": "Bill Zonnon",
+   "team": "PIT",
+   "pos": "R",
+   "slot": "F",
+   "gp": 6,
+   "g": 0,
+   "a": 2,
+   "pm": -3,
+   "pim": 2,
+   "gwg": 0,
+   "fp": 0.5,
+   "goonFp": 0.5
   },
   {
    "name": "James Reimer",
@@ -11240,6 +11254,20 @@
    "gaa": 3.5538,
    "fp": 0.5,
    "goonFp": 0
+  },
+  {
+   "name": "Radko Gudas",
+   "team": "FLA",
+   "pos": "D",
+   "slot": "D",
+   "gp": 23,
+   "g": 0,
+   "a": 1,
+   "pm": -2,
+   "pim": 12,
+   "gwg": 0,
+   "fp": 0.0,
+   "goonFp": 3.0
   },
   {
    "name": "Tyler Pitlick",
@@ -11274,14 +11302,14 @@
    "team": "FLA",
    "pos": "R",
    "slot": "F",
-   "gp": 34,
+   "gp": 35,
    "g": 0,
    "a": 2,
    "pm": -4,
-   "pim": 53,
+   "pim": 55,
    "gwg": 0,
    "fp": 0.0,
-   "goonFp": 13.25
+   "goonFp": 13.75
   },
   {
    "name": "Samuel Blais",
@@ -11788,20 +11816,6 @@
    "goonFp": 0.5
   },
   {
-   "name": "Henri Jokiharju",
-   "team": "BOS",
-   "pos": "D",
-   "slot": "D",
-   "gp": 6,
-   "g": 0,
-   "a": 0,
-   "pm": -1,
-   "pim": 4,
-   "gwg": 0,
-   "fp": -0.5,
-   "goonFp": 1.0
-  },
-  {
    "name": "Cameron Crotty",
    "team": "VAN",
    "pos": "D",
@@ -12002,7 +12016,7 @@
    "team": "PHI",
    "pos": "L",
    "slot": "F",
-   "gp": 10,
+   "gp": 11,
    "g": 0,
    "a": 0,
    "pm": -1,
@@ -12108,20 +12122,6 @@
    "gwg": 0,
    "fp": -1.0,
    "goonFp": 0.0
-  },
-  {
-   "name": "Radko Gudas",
-   "team": "FLA",
-   "pos": "D",
-   "slot": "D",
-   "gp": 22,
-   "g": 0,
-   "a": 1,
-   "pm": -4,
-   "pim": 12,
-   "gwg": 0,
-   "fp": -1.0,
-   "goonFp": 3.0
   },
   {
    "name": "Dylan McIlrath",
@@ -12656,20 +12656,6 @@
    "goonFp": 1.0
   },
   {
-   "name": "Tyson Hinds",
-   "team": "ANA",
-   "pos": "D",
-   "slot": "D",
-   "gp": 17,
-   "g": 0,
-   "a": 2,
-   "pm": -8,
-   "pim": 10,
-   "gwg": 0,
-   "fp": -2.0,
-   "goonFp": 2.5
-  },
-  {
    "name": "Zach Dean",
    "team": "STL",
    "pos": "C",
@@ -12782,18 +12768,18 @@
    "goonFp": 0.0
   },
   {
-   "name": "Luke Glendening",
-   "team": "CHI",
-   "pos": "C",
-   "slot": "F",
+   "name": "Tyson Hinds",
+   "team": "ANA",
+   "pos": "D",
+   "slot": "D",
    "gp": 18,
    "g": 0,
-   "a": 0,
-   "pm": -7,
-   "pim": 2,
+   "a": 2,
+   "pm": -9,
+   "pim": 10,
    "gwg": 0,
-   "fp": -3.5,
-   "goonFp": 0.5
+   "fp": -2.5,
+   "goonFp": 2.5
   },
   {
    "name": "Bokondji Imama",
@@ -12808,6 +12794,20 @@
    "gwg": 0,
    "fp": -3.5,
    "goonFp": 13.75
+  },
+  {
+   "name": "Luke Glendening",
+   "team": "CHI",
+   "pos": "C",
+   "slot": "F",
+   "gp": 19,
+   "g": 0,
+   "a": 0,
+   "pm": -8,
+   "pim": 2,
+   "gwg": 0,
+   "fp": -4.0,
+   "goonFp": 0.5
   },
   {
    "name": "Max Jones",
